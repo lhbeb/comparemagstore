@@ -1,0 +1,7 @@
+{
+  "task_id": "task-checkout-fixes",
+  "task_description": "Fix all 23 security and data integrity issues in Stripe checkout flow (3 CRITICAL, 8 HIGH, 12 MEDIUM)",
+  "status": "pending",
+  "feature_order": ["FEAT-001", "FEAT-002", "FEAT-003", "FEAT-004"],
+  "blocked_reason": null
+}

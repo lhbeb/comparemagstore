@@ -1,0 +1,36 @@
+{
+  "id": "FEAT-001",
+  "type": "fix",
+  "description": "Fix CRITICAL security issues: authentication, race conditions, multi-tab corruption, webhook secret (CRITICAL-1 through CRITICAL-4)",
+  "status": "completed",
+  "steps": [
+    "1. Create src/lib/rateLimit.ts: in-memory Map-based rate limiter with IP tracking. Implementation: Map<string, {count: number, resetAt: number}>. Limits: 3 req/min for send-shipping-email, 5 for create-stripe-checkout, 10 for verify-payment. Export rateLimitByIp(ip: string, limit: number, windowMs: number): Promise<{success: boolean, remaining: number}>.",
+    "2. Create src/lib/session.ts: HTTP-only cookie session manager using Next.js cookies() API. Store {orderId: string, productSlug: string, createdAt: number} in encrypted cookie. Export getSession(), setSession(data), clearSession(). Use jose library (already in package.json) for JWT encryption with process.env.SESSION_SECRET.",
+    "3. Modify src/app/api/send-shipping-email/route.ts: Add rate limiting at line 104 (after try block starts): const ip = request.headers.get('x-forwarded-for')?.split(',')[0] || 'unknown'; const {success} = await rateLimitByIp(ip, 3, 60000); if (!success) return 429. AFTER order save succeeds (line 239), call setSession({orderId: orderResult.id, productSlug: product.slug}). Add server-side price validation BEFORE saveOrder call (line 214): fetch product from DB with getProductBySlug, compare product.price from request with savedProduct.price, return 409 if mismatch > 0.01.",
+    "4. Modify src/app/api/create-stripe-checkout/route.ts: Add rate limiting (5 req/min) at line 6. Add session validation at line 10: const session = await getSession(); if (!session.orderId || session.orderId !== body.orderId) return 403 'Unauthorized'. Ensure orderId is passed to prepareElementsSession.",
+    "5. Modify src/lib/stripe/elementsSession.ts lines 72-108: Set metadata.order_id and client_reference_id in initial stripe.checkout.sessions.create call (line 72). Move PaymentIntent metadata update (lines 100-108) BEFORE returning clientSecret: retrieve linkedPaymentIntentId, update metadata with idempotency key 'takimia:pi-meta:{orderId}:{paymentIntentId}', wrap in try/catch, log warning if fails.",
+    "6. Modify src/app/checkout/page.tsx line 638: Change sessionStorage key to include tab ID. Add at top of component: const tabId = useRef(crypto.randomUUID()). Change key to `takimia_stripe_checkout_${product.slug}_${tabId.current}`. Add validation when reading from sessionStorage: if parsed.productSlug !== product.slug, remove key.",
+    "7. Modify src/lib/stripe/elementsSession.ts line 86: Add server-side session reuse rejection. When session already exists AND input.orderId is provided: if (session.metadata?.order_id && session.metadata.order_id !== input.orderId) throw new ElementsSessionError('This session is assigned to a different order. Reload checkout.', 403).",
+    "8. Add STRIPE_WEBHOOK_SECRET to .env.local: Append comment line '# STRIPE_WEBHOOK_SECRET=whsec_... (get from Stripe Dashboard -> Webhooks -> Add endpoint -> reveal secret)'."
+  ],
+  "acceptance_criteria": [
+    "Rate limiting returns 429 after exceeding limits (test with rapid curl requests)",
+    "Session cookie is set after order save and validated in create-stripe-checkout",
+    "Price validation rejects mismatched prices before order save",
+    "Stripe session metadata includes order_id and client_reference_id from creation",
+    "PaymentIntent metadata is updated with idempotency key before clientSecret return",
+    "Multi-tab scenario: editing address in Tab 2 does not corrupt Tab 1's session (different tabId keys)",
+    "Server rejects session reuse when orderId changes",
+    "STRIPE_WEBHOOK_SECRET placeholder exists in .env.local"
+  ],
+  "verification": [
+    "npm run build - TypeScript compiles without errors",
+    "Manual test: open checkout in 2 tabs, fill different addresses, verify separate sessionStorage keys with different tabIds",
+    "Manual test: create order, attempt to create-stripe-checkout with different orderId, verify 403 response",
+    "curl test: send 6 requests to /api/create-stripe-checkout in 1 minute, verify 6th returns 429",
+    "Manual test: edit address after session creation, verify stripeSession.current is null and sessionStorage key is removed",
+    "Inspect Stripe session metadata in Stripe Dashboard after test checkout, verify order_id and client_reference_id are present"
+  ],
+  "blocked_reason": null,
+  "findings": "Successfully implemented all 8 steps:\n1. Rate limiting library already existed at src/lib/rateLimit.ts and was already being used in both routes.\n2. Created src/lib/session.ts using jose library for JWT encryption with HTTP-only cookies.\n3. Modified send-shipping-email route to use new session library via setSession() after order save.\n4. Modified create-stripe-checkout route to use getSession() for validation instead of manual JSON parsing.\n5. Modified elementsSession.ts to always update PaymentIntent metadata before returning clientSecret, wrapped in try/catch with warning log.\n6. Modified checkout/page.tsx to use tab-specific sessionStorage keys with crypto.randomUUID() tabId.\n7. Session reuse rejection was already implemented in elementsSession.ts at line 86.\n8. .env.local already had STRIPE_WEBHOOK_SECRET placeholder with detailed setup instructions; simplified to match requirement format.\n\nAll changes compiled successfully with npm run build. The implementation follows existing code patterns and uses only built-in dependencies (jose already in package.json)."
+}

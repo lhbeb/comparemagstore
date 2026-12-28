@@ -1,0 +1,61 @@
+{
+  "name": "Takimia · Direct Stripe Hosted Checkout",
+  "flow": [
+    {
+      "id": 1,
+      "module": "gateway:CustomWebHook",
+      "version": 1,
+      "parameters": {"hook": 3101408, "maxResults": 1},
+      "mapper": {},
+      "metadata": {"designer": {"x": 0, "y": 0}}
+    },
+    {
+      "id": 2,
+      "module": "http:MakeRequest",
+      "version": 4,
+      "parameters": {"authenticationType": "noAuth", "tlsType": ""},
+      "mapper": {
+        "url": "https://api.stripe.com/v1/checkout/sessions",
+        "method": "post",
+        "headers": [
+          {"name": "Authorization", "value": "Bearer {{1.stripe_secret_key}}"},
+          {"name": "Idempotency-Key", "value": "{{1.payment_token}}"}
+        ],
+        "contentType": "custom",
+        "parseResponse": true,
+        "stopOnHttpError": true,
+        "timeout": "12",
+        "allowRedirects": false,
+        "shareCookies": false,
+        "requestCompressedContent": true,
+        "contentTypeValue": "application/x-www-form-urlencoded",
+        "rawBodyContent": "{{1.stripe_form}}"
+      },
+      "metadata": {"designer": {"x": 450, "y": 0}}
+    },
+    {
+      "id": 3,
+      "module": "gateway:WebhookRespond",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "status": "303",
+        "body": "",
+        "headers": [
+          {"key": "Location", "value": "{{2.data.url}}"},
+          {"key": "Cache-Control", "value": "no-store"},
+          {"key": "Referrer-Policy", "value": "no-referrer"}
+        ]
+      },
+      "metadata": {"designer": {"x": 900, "y": 0}}
+    }
+  ],
+  "metadata": {
+    "instant": true,
+    "version": 1,
+    "scenario": {"roundtrips": 1, "maxErrors": 3, "autoCommit": true, "autoCommitTriggerLast": true, "sequential": false, "confidential": true, "dataloss": false, "dlq": false, "freshVariables": false},
+    "designer": {"orphans": []},
+    "zone": "us2.make.com",
+    "notes": []
+  }
+}

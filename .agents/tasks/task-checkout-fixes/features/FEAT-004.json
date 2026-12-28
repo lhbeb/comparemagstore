@@ -1,0 +1,38 @@
+{
+  "id": "FEAT-004",
+  "type": "fix",
+  "description": "Fix MEDIUM priority issues 7-12 and remaining LOW issues: viewport remount, webhook errors, checkoutId validation, normalization mutation, Google Ads attribution, address matching (MEDIUM-7 through MEDIUM-12, plus key LOW items)",
+  "status": "pending",
+  "steps": [
+    "1. Modify src/app/checkout/CheckoutShippingStep.tsx lines 898-906: Fix viewport remount issue. Change useState initial value from 'null' to 'true' (default desktop): 'const [isDesktopPaymentViewport, setIsDesktopPaymentViewport] = useState<boolean>(true);'. This prevents the null → true/false transition remount.",
+    "2. Modify src/app/api/webhooks/stripe/route.ts lines 56-58: Differentiate transient vs permanent webhook errors. In catch block, check if error is transient (timeout, ECONNREFUSED, 503) with 'error instanceof Error && (error.message.includes('timeout') || error.message.includes('ECONNREFUSED') || error.message.includes('503'))'. Return 500 for transient (Stripe retries), 200 for permanent (Stripe does not retry).",
+    "3. Modify src/lib/stripe/elementsSession.ts idempotency key generation: The checkoutId validation at line 40 already checks UUID format. No code change needed. Document that checkoutId is client-generated and idempotency is scoped per checkoutId. Consider adding server-side generation in future if collision risk increases.",
+    "4. Verify src/lib/shipping.ts normalizeShippingData returns new object (does not mutate input). If it mutates, refactor to return new object with spread operator: 'return { fullName: ..., email: ..., ... }' instead of modifying input parameter.",
+    "5. Modify src/app/api/send-shipping-email/route.ts line 110: Add server-side Google Ads attribution validation. Import and use sanitizeGoogleAdsAttribution function (already exists based on line 110 reference). Validate GCLID format with regex '/^(Cj|EAIa)[a-zA-Z0-9_-]{50,150}$/' if present, discard if invalid.",
+    "6. Modify src/lib/stripe/paymentConfirmation.ts lines 33-37 and 41: Fix case-sensitive address matching. In isStateMatch, add .toUpperCase() to both rA and rB results: 'return Boolean(rA && rB && rA.toUpperCase() === rB.toUpperCase())'. In isZipMatch, handle Canadian postal codes: 'const len = countryCode === 'CA' ? 3 : 5; return zA.slice(0, len) === zB.slice(0, len);'.",
+    "7. Remove LOW-priority console.log PII (already covered in FEAT-003 step 4).",
+    "8. Add generic error messages for client-facing errors in src/lib/stripe/elementsSession.ts and paymentConfirmation.ts. Replace technical error messages like 'A different payment already paid this order; review for a duplicate charge' with 'This order has already been completed. Contact support if you believe this is an error.'."
+  ],
+  "acceptance_criteria": [
+    "StripeElementsCheckout does not remount on initial viewport detection (desktop default)",
+    "Webhook handler returns 500 for transient errors (Stripe retries) and 200 for permanent errors (Stripe does not retry)",
+    "checkoutId idempotency is documented; no collision issues observed in testing",
+    "normalizeShippingData returns new object without mutating input parameter",
+    "Invalid GCLID format is rejected or discarded server-side",
+    "State matching is case-insensitive (California matches california)",
+    "Canadian postal code matching works (first 3 chars instead of 5)",
+    "Client-facing error messages do not expose internal details"
+  ],
+  "verification": [
+    "npm run build - no errors",
+    "Manual test: open checkout on desktop, verify StripeElementsCheckout mounts only once (check React DevTools or console logs)",
+    "Stripe CLI webhook test: trigger event, simulate transient error (disconnect network), verify 500 response and Stripe retries",
+    "Code review: verify normalizeShippingData in src/lib/shipping.ts returns new object",
+    "curl test: POST to /api/send-shipping-email with invalid GCLID 'invalid123', verify it is discarded",
+    "Manual test: save order with state 'California', create Stripe session with state 'california', verify address match succeeds",
+    "Manual test: save order with Canadian postal code 'K1A 0B1', create session with 'K1A0B1', verify match succeeds",
+    "Code review: grep for technical error messages in elementsSession.ts and paymentConfirmation.ts, verify all are user-friendly"
+  ],
+  "blocked_reason": null,
+  "findings": ""
+}

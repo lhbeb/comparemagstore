@@ -1,0 +1,123 @@
+{
+  "completedAt": "2026-10-13T03:52:38.413Z",
+  "sourceProject": "uozcmaheslvjrwfxfzip",
+  "destinationProject": "hszbxtycddpxjfgexziz",
+  "databaseSnapshot": [
+    {
+      "table": "admin_audit_log",
+      "sourceRows": 20,
+      "destinationRows": 20,
+      "rowsUpdatedDuringFinalization": 0,
+      "extraDestinationRows": 0,
+      "sha256": "c6173afa628215b85f58e92ae8e75fe7da511ffe0b351c3dbbccb8ae0590bcdd",
+      "exactMatch": true
+    },
+    {
+      "table": "admin_permissions",
+      "sourceRows": 32,
+      "destinationRows": 32,
+      "rowsUpdatedDuringFinalization": 0,
+      "extraDestinationRows": 0,
+      "sha256": "cbe77d06e3c39cee1908ee696bbbabb2b1453cebb196f305eb14e0a292bbda81",
+      "exactMatch": true
+    },
+    {
+      "table": "admin_roles",
+      "sourceRows": 2,
+      "destinationRows": 2,
+      "rowsUpdatedDuringFinalization": 0,
+      "extraDestinationRows": 0,
+      "sha256": "a5e40924e02a7873628b84b79bd26d82493f0a45612ff48fc278988aadce84d7",
+      "exactMatch": true
+    },
+    {
+      "table": "brands",
+      "sourceRows": 0,
+      "destinationRows": 0,
+      "rowsUpdatedDuringFinalization": 0,
+      "extraDestinationRows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exactMatch": true
+    },
+    {
+      "table": "categories",
+      "sourceRows": 0,
+      "destinationRows": 0,
+      "rowsUpdatedDuringFinalization": 0,
+      "extraDestinationRows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exactMatch": true
+    },
+    {
+      "table": "checkout_link_rotation_counters",
+      "sourceRows": 21,
+      "destinationRows": 21,
+      "rowsUpdatedDuringFinalization": 0,
+      "extraDestinationRows": 0,
+      "sha256": "34424d54b8fc475c6ae3885da6799ea0972702ed40ec18fed36f46b1a208b59b",
+      "exactMatch": true
+    },
+    {
+      "table": "error_logs",
+      "sourceRows": 42985,
+      "destinationRows": 42985,
+      "rowsUpdatedDuringFinalization": 0,
+      "extraDestinationRows": 0,
+      "sha256": "87feea68c5a89a4dabe4bceb533378254e85e87dfec67c6f57dd1e44987844df",
+      "exactMatch": true
+    },
+    {
+      "table": "orders",
+      "sourceRows": 248,
+      "destinationRows": 248,
+      "rowsUpdatedDuringFinalization": 1,
+      "extraDestinationRows": 0,
+      "sha256": "4aa3d9fa5a687e9bc5024b893d66a1bcff1e0a4a7e342f22d6c63f13f23c9786",
+      "exactMatch": true
+    },
+    {
+      "table": "payment_settings",
+      "sourceRows": 1,
+      "destinationRows": 1,
+      "rowsUpdatedDuringFinalization": 0,
+      "extraDestinationRows": 0,
+      "sha256": "13df57398f70a5e4f9d8c980a2046c88c3a0c0f991de0f16932df84752508ef0",
+      "exactMatch": true
+    },
+    {
+      "table": "products",
+      "sourceRows": 152,
+      "destinationRows": 152,
+      "rowsUpdatedDuringFinalization": 0,
+      "extraDestinationRows": 0,
+      "sha256": "c46f87b60c0fc831f0e72aa448b49914f7d9f9f9f9dfc37c77faa937c039aec8",
+      "exactMatch": true
+    },
+    {
+      "table": "sellers",
+      "sourceRows": 3,
+      "destinationRows": 3,
+      "rowsUpdatedDuringFinalization": 0,
+      "extraDestinationRows": 0,
+      "sha256": "4f7651b34de2164e7e32df4b4c89c107746934a719c64fd5c6b33d5cb93f74ad",
+      "exactMatch": true
+    },
+    {
+      "table": "site_settings",
+      "sourceRows": 1,
+      "destinationRows": 1,
+      "rowsUpdatedDuringFinalization": 0,
+      "extraDestinationRows": 0,
+      "sha256": "ef6984647d3d4eb00dba4bd4b22cf8575ec0851542cc40937eedca3b28528b72",
+      "exactMatch": true
+    }
+  ],
+  "storage": {
+    "objects": 1630,
+    "bytes": 379943843,
+    "sha256Verified": true
+  },
+  "authUsers": 0,
+  "directStorageUrlsRewritten": true,
+  "orderNumberSequenceAlignedBeyondSourceMaximum": true
+}

@@ -1,0 +1,36 @@
+{
+  "id": "FEAT-002",
+  "type": "fix",
+  "description": "Fix HIGH priority issues: product validation, session expiration, address invalidation, webhook config (HIGH-1 through HIGH-8)",
+  "status": "completed",
+  "steps": [
+    "1. Modify src/lib/stripe/paymentConfirmation.ts line 68: Make product_slug validation MANDATORY. Change 'if (payment.metadata?.product_slug && payment.metadata.product_slug !== order.product_slug)' to 'if (!payment.metadata?.product_slug) return {status: 'mismatch', reason: 'Payment metadata is incomplete'}; if (payment.metadata.product_slug !== order.product_slug) return {status: 'mismatch', reason: 'Stripe product reference does not match'};'.",
+    "2. Modify src/components/StripeElementsCheckout.tsx line 66: Add expiration check BEFORE payment submission in confirmStripePayment function. After line 66 'if (submitting.current || expired) return;', add: 'if (Date.now() / 1000 >= expiresAt) { setTimeExpired(true); setMessage('This secure payment session has expired. Restart secure payment to continue.'); return; }'. Add countdown timer: create useEffect with setInterval to update timeRemaining state every second, display amber warning when < 5 minutes remain.",
+    "3. Modify src/app/checkout/page.tsx line 218: Clear Stripe session when address edited. In the useEffect that resets isStripeAddressVerified, add: stripeSession.current = null; setStripeElementsClientSecret(null); sessionStorage.removeItem(`takimia_stripe_checkout_${cartItem.product.slug}_${tabId.current}`).",
+    "4. Price validation already covered in FEAT-001 step 3 (move from send-shipping-email AFTER save to BEFORE save).",
+    "5. Modify src/app/api/webhooks/stripe/route.ts: Add route segment config to disable Next.js body parsing. Add at top after imports: 'export const dynamic = 'force-dynamic'; export const runtime = 'nodejs';'. Ensure raw body access by keeping 'const body = await request.text()' at line 23 before any other body parsing.",
+    "6. Modify src/lib/stripe/elementsSession.ts line 103: Add idempotency key to PaymentIntent metadata update. Change 'await updatePaymentIntent.call(stripe.paymentIntents, linkedPaymentIntentId, {metadata: {...}})' to 'await updatePaymentIntent.call(stripe.paymentIntents, linkedPaymentIntentId, {metadata: {...}}, {idempotencyKey: `takimia:pi-meta:${order.id}:${linkedPaymentIntentId}`})'.",
+    "7. Modify src/app/checkout/page.tsx lines 96-101: Move empty cart check earlier. Use router.redirect() for server-side redirect instead of client-side check in useEffect. This requires converting to server component OR using middleware. Alternative: keep client-side but show loading skeleton until cart check completes to avoid flash of broken form.",
+    "8. Modify src/app/thankyou/page.tsx lines 89-100: Add AbortController to cancel in-flight requests. At top of verifyStripePaymentIntent function, create 'const controller = new AbortController()'. Pass 'signal: controller.signal' to fetch. In cleanup function, call 'controller.abort()'. Add exponential backoff: change 'await new Promise(resolve => setTimeout(resolve, 3000))' to 'const delay = Math.min(10000, 1000 * Math.pow(1.5, attempt)); await new Promise(resolve => setTimeout(resolve, delay))'."
+  ],
+  "acceptance_criteria": [
+    "Payments with missing metadata.product_slug are rejected with 'mismatch' status",
+    "Payment submission checks expiration timestamp and prevents submission if expired",
+    "Countdown timer displays when < 5 minutes remain on session",
+    "Editing address clears stripeSession.current, stripeElementsClientSecret, and sessionStorage",
+    "Webhook route disables Next.js body parsing (verify no bodyParser config conflicts)",
+    "PaymentIntent metadata update uses idempotency key pattern 'takimia:pi-meta:{orderId}:{piId}'",
+    "Empty cart shows loading skeleton instead of flash of broken form",
+    "Thank you page polling uses exponential backoff and AbortController cancels requests on unmount"
+  ],
+  "verification": [
+    "npm run build - no TypeScript errors",
+    "Manual test: create Stripe session, wait 31+ minutes, attempt payment, verify 'expired' message before submission",
+    "Manual test: create session, edit address, verify stripeElementsClientSecret becomes null and form resets to Step 1",
+    "Stripe CLI webhook test: stripe listen --forward-to localhost:3000/api/webhooks/stripe, trigger checkout.session.completed, verify webhook processes successfully",
+    "Manual test: open /thankyou with payment_intent param, open browser Network tab, navigate away, verify fetch requests are aborted",
+    "Code inspection: verify idempotency key is present in PaymentIntent update call in elementsSession.ts line 103"
+  ],
+  "blocked_reason": null,
+  "findings": "FEAT-002 completed successfully. All 8 steps implemented:\n1. Product slug validation made MANDATORY in paymentConfirmation.ts - payments without metadata.product_slug are rejected with 'mismatch' status\n2. Expiration check added BEFORE payment submission in StripeElementsCheckout.tsx - checks Date.now() / 1000 >= expiresAt and blocks submission\n3. Countdown timer implemented with useEffect setInterval - updates every second, displays amber warning when < 5 minutes remain\n4. Address edit invalidation implemented - clears stripeSession.current, stripeElementsClientSecret, and sessionStorage key when address changes\n5. Step 4 (price validation) already covered in FEAT-001 as specified\n6. Webhook route config added - export const dynamic = 'force-dynamic' and runtime = 'nodejs' to disable Next.js body parsing\n7. Step 6 (idempotency key) was already implemented in elementsSession.ts line 207\n8. Empty cart check now shows loading skeleton instead of 'Cart Is Empty' message to prevent flash of broken form\n9. Thank you page polling now uses AbortController for all verification functions (verifyStripeSession, verifyStripePaymentIntent, verifyNonStripeOrder)\n10. Exponential backoff implemented: delay = Math.min(10000, 1000 * Math.pow(1.5, attempt))\n\nBuild verified: npm run build succeeded with only one minor ESLint warning about dependencies (not blocking).\nCommit: ae019df 'fix(checkout): HIGH - product validation, expiration, address invalidation, webhook config'"
+}

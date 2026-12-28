@@ -1,0 +1,1764 @@
+{
+  "audit_generated_at": "2026-10-13T01:58:46.601Z",
+  "source": "Live Supabase REST, Auth Admin, and Storage APIs; secrets and row contents excluded.",
+  "project_ref": "uozcmaheslvjrwfxfzip",
+  "public_schema": {
+    "tables": [
+      {
+        "name": "admin_audit_log",
+        "row_count": 20,
+        "anonymous_rows_visible": 0,
+        "required_columns": [
+          "id",
+          "admin_email",
+          "action"
+        ],
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "format": "uuid",
+            "primary_key": true,
+            "foreign_key": null,
+            "description": "This is a Primary Key."
+          },
+          {
+            "name": "admin_id",
+            "type": "string",
+            "format": "uuid",
+            "primary_key": false,
+            "foreign_key": [
+              "admin_roles",
+              "id"
+            ],
+            "description": "This is a Foreign Key to `admin_roles.id`."
+          },
+          {
+            "name": "admin_email",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "action",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "resource_type",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "resource_id",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "details",
+            "type": null,
+            "format": "jsonb",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "ip_address",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "user_agent",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          }
+        ]
+      },
+      {
+        "name": "admin_permissions",
+        "row_count": 32,
+        "anonymous_rows_visible": 0,
+        "required_columns": [
+          "id",
+          "permission_key",
+          "permission_name",
+          "required_role",
+          "category"
+        ],
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "format": "uuid",
+            "primary_key": true,
+            "foreign_key": null,
+            "description": "This is a Primary Key."
+          },
+          {
+            "name": "permission_key",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "permission_name",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "required_role",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          }
+        ]
+      },
+      {
+        "name": "admin_roles",
+        "row_count": 2,
+        "anonymous_rows_visible": 0,
+        "required_columns": [
+          "id",
+          "email",
+          "role",
+          "password_hash"
+        ],
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "format": "uuid",
+            "primary_key": true,
+            "foreign_key": null,
+            "description": "This is a Primary Key."
+          },
+          {
+            "name": "email",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "role",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "password_hash",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "updated_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "last_login",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "is_active",
+            "type": "boolean",
+            "format": "boolean",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "created_by",
+            "type": "string",
+            "format": "uuid",
+            "primary_key": false,
+            "foreign_key": [
+              "admin_roles",
+              "id"
+            ],
+            "description": "This is a Foreign Key to `admin_roles.id`."
+          },
+          {
+            "name": "metadata",
+            "type": null,
+            "format": "jsonb",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          }
+        ]
+      },
+      {
+        "name": "brands",
+        "row_count": 0,
+        "anonymous_rows_visible": 0,
+        "required_columns": [
+          "id",
+          "name",
+          "slug"
+        ],
+        "columns": [
+          {
+            "name": "id",
+            "type": "integer",
+            "format": "integer",
+            "primary_key": true,
+            "foreign_key": null,
+            "description": "This is a Primary Key."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "slug",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          }
+        ]
+      },
+      {
+        "name": "categories",
+        "row_count": 0,
+        "anonymous_rows_visible": 0,
+        "required_columns": [
+          "id",
+          "name",
+          "slug"
+        ],
+        "columns": [
+          {
+            "name": "id",
+            "type": "integer",
+            "format": "integer",
+            "primary_key": true,
+            "foreign_key": null,
+            "description": "This is a Primary Key."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "slug",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          }
+        ]
+      },
+      {
+        "name": "checkout_link_rotation_counters",
+        "row_count": 21,
+        "anonymous_rows_visible": 0,
+        "required_columns": [
+          "product_slug",
+          "next_index",
+          "updated_at"
+        ],
+        "columns": [
+          {
+            "name": "product_slug",
+            "type": "string",
+            "format": "text",
+            "primary_key": true,
+            "foreign_key": [
+              "products",
+              "slug"
+            ],
+            "description": "This is a Primary Key.\nThis is a Foreign Key to `products.slug`."
+          },
+          {
+            "name": "next_index",
+            "type": "integer",
+            "format": "bigint",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "updated_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          }
+        ]
+      },
+      {
+        "name": "error_logs",
+        "row_count": 42907,
+        "anonymous_rows_visible": 0,
+        "required_columns": [
+          "id",
+          "type",
+          "message"
+        ],
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "format": "uuid",
+            "primary_key": true,
+            "foreign_key": null,
+            "description": "This is a Primary Key."
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "message",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "stack",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "route",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "context",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "user_agent",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "extra",
+            "type": null,
+            "format": "jsonb",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "resolved",
+            "type": "boolean",
+            "format": "boolean",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "resolved_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "resolved_note",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          }
+        ]
+      },
+      {
+        "name": "orders",
+        "row_count": 242,
+        "anonymous_rows_visible": 242,
+        "required_columns": [
+          "id",
+          "product_slug",
+          "product_title",
+          "product_price",
+          "customer_name",
+          "customer_email",
+          "shipping_address",
+          "shipping_city",
+          "shipping_state",
+          "shipping_zip",
+          "full_order_data"
+        ],
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "format": "uuid",
+            "primary_key": true,
+            "foreign_key": null,
+            "description": "This is a Primary Key."
+          },
+          {
+            "name": "product_slug",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "product_title",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "product_price",
+            "type": "number",
+            "format": "numeric",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "customer_name",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "customer_email",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "customer_phone",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "shipping_address",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "shipping_address_line_2",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "shipping_city",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "shipping_state",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "shipping_zip",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "shipping_country",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "shipping_country_code",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "full_order_data",
+            "type": null,
+            "format": "jsonb",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "email_sent",
+            "type": "boolean",
+            "format": "boolean",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "email_error",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "email_retry_count",
+            "type": "integer",
+            "format": "integer",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "next_retry_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "checkout_flow",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "payment_provider",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "stripe_checkout_session_id",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "stripe_payment_intent_id",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "stripe_payment_status",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "paid_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "payment_last_error",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "checkout_expires_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "is_converted",
+            "type": "boolean",
+            "format": "boolean",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "seller_payee_email",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "payout_status",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "payout_sent_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "payout_batch_id",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "order_number",
+            "type": "integer",
+            "format": "integer",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "updated_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          }
+        ]
+      },
+      {
+        "name": "payment_settings",
+        "row_count": 1,
+        "anonymous_rows_visible": 0,
+        "required_columns": [
+          "id",
+          "provider",
+          "publishable_key",
+          "secret_key",
+          "is_active",
+          "mode"
+        ],
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "format": "uuid",
+            "primary_key": true,
+            "foreign_key": null,
+            "description": "This is a Primary Key."
+          },
+          {
+            "name": "provider",
+            "type": "string",
+            "format": "character varying",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "publishable_key",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "secret_key",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "is_active",
+            "type": "boolean",
+            "format": "boolean",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "mode",
+            "type": "string",
+            "format": "character varying",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "payee_email",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "updated_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "updated_by",
+            "type": "string",
+            "format": "character varying",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          }
+        ]
+      },
+      {
+        "name": "products",
+        "row_count": 150,
+        "anonymous_rows_visible": 150,
+        "required_columns": [
+          "id",
+          "slug",
+          "title",
+          "description",
+          "price",
+          "images",
+          "condition",
+          "category",
+          "brand",
+          "payee_email",
+          "checkout_link"
+        ],
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "format": "text",
+            "primary_key": true,
+            "foreign_key": null,
+            "description": "This is a Primary Key."
+          },
+          {
+            "name": "slug",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "price",
+            "type": "number",
+            "format": "numeric",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "rating",
+            "type": "number",
+            "format": "numeric",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "review_count",
+            "type": "integer",
+            "format": "integer",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "images",
+            "type": "array",
+            "format": "text[]",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "condition",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "brand",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "payee_email",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "currency",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "checkout_link",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "checkout_flow",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "reviews",
+            "type": null,
+            "format": "jsonb",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "meta",
+            "type": null,
+            "format": "jsonb",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "in_stock",
+            "type": "boolean",
+            "format": "boolean",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "is_featured",
+            "type": "boolean",
+            "format": "boolean",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "listed_by",
+            "type": "string",
+            "format": "character varying",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": "The user who listed this product"
+          },
+          {
+            "name": "collections",
+            "type": "array",
+            "format": "text[]",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": "Array of collection tags (e.g., electronics, entertainment, hobbies-collectibles, featured)"
+          },
+          {
+            "name": "seller_id",
+            "type": "string",
+            "format": "uuid",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "original_price",
+            "type": "number",
+            "format": "numeric",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "published",
+            "type": "boolean",
+            "format": "boolean",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "updated_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          }
+        ]
+      },
+      {
+        "name": "sellers",
+        "row_count": 3,
+        "anonymous_rows_visible": 3,
+        "required_columns": [
+          "id",
+          "name",
+          "username"
+        ],
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "format": "uuid",
+            "primary_key": true,
+            "foreign_key": null,
+            "description": "This is a Primary Key."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "username",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "bio",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "avatar_url",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "location",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "member_since",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "reviews",
+            "type": null,
+            "format": "jsonb",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "updated_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          }
+        ]
+      },
+      {
+        "name": "site_settings",
+        "row_count": 1,
+        "anonymous_rows_visible": 0,
+        "required_columns": [
+          "key",
+          "enabled",
+          "updated_at"
+        ],
+        "columns": [
+          {
+            "name": "key",
+            "type": "string",
+            "format": "text",
+            "primary_key": true,
+            "foreign_key": null,
+            "description": "This is a Primary Key."
+          },
+          {
+            "name": "enabled",
+            "type": "boolean",
+            "format": "boolean",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "updated_at",
+            "type": "string",
+            "format": "timestamp with time zone",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          },
+          {
+            "name": "updated_by",
+            "type": "string",
+            "format": "text",
+            "primary_key": false,
+            "foreign_key": null,
+            "description": null
+          }
+        ]
+      }
+    ],
+    "exposed_rpc_functions": [
+      {
+        "name": "claim_checkout_link_rotation_index",
+        "summary": null,
+        "required_arguments": [
+          "p_product_slug"
+        ],
+        "arguments": [
+          {
+            "name": "p_product_slug",
+            "type": "string",
+            "format": "text"
+          }
+        ]
+      },
+      {
+        "name": "log_admin_action",
+        "summary": "Logs an admin action to the audit trail",
+        "required_arguments": [
+          "p_admin_email",
+          "p_action"
+        ],
+        "arguments": [
+          {
+            "name": "p_action",
+            "type": "string",
+            "format": "text"
+          },
+          {
+            "name": "p_admin_email",
+            "type": "string",
+            "format": "text"
+          },
+          {
+            "name": "p_details",
+            "type": null,
+            "format": "jsonb"
+          },
+          {
+            "name": "p_ip_address",
+            "type": "string",
+            "format": "text"
+          },
+          {
+            "name": "p_resource_id",
+            "type": "string",
+            "format": "text"
+          },
+          {
+            "name": "p_resource_type",
+            "type": "string",
+            "format": "text"
+          },
+          {
+            "name": "p_status",
+            "type": "string",
+            "format": "text"
+          },
+          {
+            "name": "p_user_agent",
+            "type": "string",
+            "format": "text"
+          }
+        ]
+      },
+      {
+        "name": "check_admin_permission",
+        "summary": "Checks if an admin has permission to perform an action",
+        "required_arguments": [
+          "p_admin_email",
+          "p_permission_key"
+        ],
+        "arguments": [
+          {
+            "name": "p_admin_email",
+            "type": "string",
+            "format": "text"
+          },
+          {
+            "name": "p_permission_key",
+            "type": "string",
+            "format": "text"
+          }
+        ]
+      }
+    ],
+    "exposed_view_count": 0
+  },
+  "auth": {
+    "userCount": 0,
+    "error": null
+  },
+  "verified_relationships": [
+    {
+      "from": "checkout_link_rotation_counters.product_slug",
+      "to": "products.slug",
+      "enforced": true,
+      "on_delete": "CASCADE"
+    },
+    {
+      "from": "admin_audit_log.admin_id",
+      "to": "admin_roles.id",
+      "enforced": true,
+      "on_delete": "SET NULL"
+    },
+    {
+      "from": "admin_roles.created_by",
+      "to": "admin_roles.id",
+      "enforced": true,
+      "on_delete": null
+    },
+    {
+      "from": "products.seller_id",
+      "to": "sellers.id",
+      "enforced": false,
+      "note": "Values currently resolve, but PostgREST reports no live FK relationship."
+    },
+    {
+      "from": "orders.product_slug",
+      "to": "products.slug",
+      "enforced": false
+    }
+  ],
+  "live_data_profile": {
+    "products": {
+      "checkoutFlow": {
+        "buymeacoffee": 150
+      },
+      "stock": {
+        "true": 135,
+        "false": 15
+      },
+      "published": {
+        "false": 80,
+        "true": 70
+      },
+      "currency": {
+        "USD": 150
+      },
+      "category": {
+        "Coffee Makers": 25,
+        "Lawn Mowers": 18,
+        "Espresso Machines": 12,
+        "Video Game Consoles": 10,
+        "Outdoor Storage Sheds": 8,
+        "Ranges": 5,
+        "Coffee Makers & Brewers": 4,
+        "electric": 3,
+        "Gaming Consoles": 3,
+        "Home Appliances": 3,
+        "Refrigerators": 3,
+        "Snow Blowers": 3,
+        "Cameras": 2,
+        "cars": 2,
+        "Dishwashers": 2,
+        "Electric Bikes": 2,
+        "Frozen Drink Makers": 2,
+        "Log Splitters": 2,
+        "Portable Power Stations": 2,
+        "Video Games & Consoles": 2,
+        "Washers": 2,
+        " breadcrumb Electronics": 1,
+        " Electronics": 1,
+        " Video Game Consoles": 1,
+        " Video Games & Consoles": 1,
+        "coffee machine": 1,
+        "Drives, Storage & Blank Media": 1,
+        "Electric Ranges": 1,
+        "Electronics": 1,
+        "Equipment Trailers": 1,
+        "Gas Ranges": 1,
+        "Gazebos & Pergolas": 1,
+        "Go-Karts": 1,
+        "GoKarts": 1,
+        "Grills & Smokers": 1,
+        "Grills and Smokers": 1,
+        "Ice Cream Makers": 1,
+        "jura": 1,
+        "Kayak Trailers": 1,
+        "Kayaks": 1,
+        "Laundry Centers": 1,
+        "Lawn Mower Accessories": 1,
+        "lawn mowers": 1,
+        "Monitors": 1,
+        "Motorcycle Trailers": 1,
+        "Off Road ": 1,
+        "Office Electronics": 1,
+        "Outdoor Canopies and Gazebos": 1,
+        "Outdoor Playsets": 1,
+        "Outdoor Power Equipment": 1,
+        "PHONE": 1,
+        "Pressure Washers": 1,
+        "Shipping Containers": 1,
+        "Treadmills": 1,
+        "Washer and Dryer Sets": 1,
+        "Winches & Towing Accessories": 1
+      },
+      "productsWithoutSeller": 0,
+      "productsWithUnknownSeller": 0,
+      "productsWithoutImages": 0,
+      "productsWithoutMeta": 0,
+      "gmcEnabled": {
+        "true": 123,
+        "false": 26,
+        "(unset)": 1
+      }
+    },
+    "orders": {
+      "status": {
+        "completed": 232,
+        "pending_payment": 10
+      },
+      "checkoutFlow": {
+        "buymeacoffee": 237,
+        "stripe": 5
+      },
+      "paymentProvider": {
+        "buymeacoffee": 237,
+        "stripe": 5
+      },
+      "stripePaymentStatus": {
+        "null": 239,
+        "requires_payment_method": 3
+      },
+      "converted": {
+        "false": 216,
+        "true": 26
+      },
+      "payoutStatus": {
+        "pending": 242
+      },
+      "emailSent": {
+        "true": 237,
+        "false": 5
+      }
+    },
+    "admins": {
+      "roles": {
+        "SUPER_ADMIN": 2
+      },
+      "active": {
+        "true": 2
+      }
+    },
+    "errors": {
+      "types": {
+        "client": 42907
+      },
+      "resolved": {
+        "false": 42907
+      }
+    },
+    "site_settings": [
+      {
+        "key": "clearance_banner_enabled",
+        "enabled": true
+      }
+    ],
+    "payment_settings": [
+      {
+        "provider": "stripe",
+        "is_active": true,
+        "mode": "test"
+      }
+    ],
+    "seller_usernames": [
+      "bernady-krzysztof",
+      "paul-verwork",
+      "takimia"
+    ],
+    "categories": [],
+    "brands": [],
+    "permissions": [
+      {
+        "permission_key": "products.view",
+        "required_role": "REGULAR_ADMIN",
+        "category": "products"
+      },
+      {
+        "permission_key": "products.create",
+        "required_role": "REGULAR_ADMIN",
+        "category": "products"
+      },
+      {
+        "permission_key": "products.edit",
+        "required_role": "REGULAR_ADMIN",
+        "category": "products"
+      },
+      {
+        "permission_key": "products.delete",
+        "required_role": "SUPER_ADMIN",
+        "category": "products"
+      },
+      {
+        "permission_key": "products.publish",
+        "required_role": "REGULAR_ADMIN",
+        "category": "products"
+      },
+      {
+        "permission_key": "orders.view",
+        "required_role": "REGULAR_ADMIN",
+        "category": "orders"
+      },
+      {
+        "permission_key": "orders.edit",
+        "required_role": "REGULAR_ADMIN",
+        "category": "orders"
+      },
+      {
+        "permission_key": "orders.cancel",
+        "required_role": "REGULAR_ADMIN",
+        "category": "orders"
+      },
+      {
+        "permission_key": "orders.refund",
+        "required_role": "SUPER_ADMIN",
+        "category": "orders"
+      },
+      {
+        "permission_key": "orders.delete",
+        "required_role": "SUPER_ADMIN",
+        "category": "orders"
+      },
+      {
+        "permission_key": "users.view",
+        "required_role": "SUPER_ADMIN",
+        "category": "users"
+      },
+      {
+        "permission_key": "users.edit",
+        "required_role": "SUPER_ADMIN",
+        "category": "users"
+      },
+      {
+        "permission_key": "users.delete",
+        "required_role": "SUPER_ADMIN",
+        "category": "users"
+      },
+      {
+        "permission_key": "users.ban",
+        "required_role": "SUPER_ADMIN",
+        "category": "users"
+      },
+      {
+        "permission_key": "admins.view",
+        "required_role": "SUPER_ADMIN",
+        "category": "admins"
+      },
+      {
+        "permission_key": "admins.create",
+        "required_role": "SUPER_ADMIN",
+        "category": "admins"
+      },
+      {
+        "permission_key": "admins.edit",
+        "required_role": "SUPER_ADMIN",
+        "category": "admins"
+      },
+      {
+        "permission_key": "admins.delete",
+        "required_role": "SUPER_ADMIN",
+        "category": "admins"
+      },
+      {
+        "permission_key": "admins.change_role",
+        "required_role": "SUPER_ADMIN",
+        "category": "admins"
+      },
+      {
+        "permission_key": "settings.view",
+        "required_role": "SUPER_ADMIN",
+        "category": "settings"
+      },
+      {
+        "permission_key": "settings.edit",
+        "required_role": "SUPER_ADMIN",
+        "category": "settings"
+      },
+      {
+        "permission_key": "settings.email",
+        "required_role": "SUPER_ADMIN",
+        "category": "settings"
+      },
+      {
+        "permission_key": "settings.payment",
+        "required_role": "SUPER_ADMIN",
+        "category": "settings"
+      },
+      {
+        "permission_key": "analytics.view",
+        "required_role": "REGULAR_ADMIN",
+        "category": "analytics"
+      },
+      {
+        "permission_key": "analytics.export",
+        "required_role": "REGULAR_ADMIN",
+        "category": "analytics"
+      },
+      {
+        "permission_key": "reports.view",
+        "required_role": "REGULAR_ADMIN",
+        "category": "reports"
+      },
+      {
+        "permission_key": "reports.export",
+        "required_role": "SUPER_ADMIN",
+        "category": "reports"
+      },
+      {
+        "permission_key": "audit.view",
+        "required_role": "SUPER_ADMIN",
+        "category": "audit"
+      },
+      {
+        "permission_key": "audit.export",
+        "required_role": "SUPER_ADMIN",
+        "category": "audit"
+      },
+      {
+        "permission_key": "database.backup",
+        "required_role": "SUPER_ADMIN",
+        "category": "database"
+      },
+      {
+        "permission_key": "database.restore",
+        "required_role": "SUPER_ADMIN",
+        "category": "database"
+      },
+      {
+        "permission_key": "database.export",
+        "required_role": "SUPER_ADMIN",
+        "category": "database"
+      }
+    ]
+  },
+  "storage": [
+    {
+      "bucket": {
+        "id": "product-images",
+        "name": "product-images",
+        "public": true,
+        "type": "STANDARD",
+        "file_size_limit": 52428800,
+        "allowed_mime_types": [
+          "image/jpeg",
+          "image/png",
+          "image/webp",
+          "image/jpg",
+          "image/gif",
+          "image/avif",
+          "video/mp4"
+        ],
+        "created_at": "2026-08-17T14:14:41.594Z",
+        "updated_at": "2026-08-17T14:14:41.594Z"
+      },
+      "object_count": 1616,
+      "total_bytes": 379092253,
+      "referenced_object_count": 1125,
+      "unreferenced_object_count": 491,
+      "mime_types": {
+        "image/jpeg": 887,
+        "image/webp": 521,
+        "image/png": 184,
+        "image/avif": 23,
+        "image/gif": 1
+      },
+      "missing_referenced_objects": []
+    }
+  ]
+}

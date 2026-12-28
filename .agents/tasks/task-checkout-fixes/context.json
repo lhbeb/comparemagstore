@@ -1,0 +1,26 @@
+{
+  "project_type": "Next.js 15 app (App Router) with TypeScript, Stripe embedded checkout, Supabase backend",
+  "language": "TypeScript (React server components + client components)",
+  "build_system": "Next.js (next build), npm scripts",
+  "test_framework": "Node.js built-in test runner (node --test for Stripe tests in tests/ directory)",
+  "build_command": "npm run build",
+  "test_command": "npm run test:stripe && npm run test:stripe-checker && npm run test:stripe-ui",
+  "verification_instructions": "1. Run npm run build to verify TypeScript compilation. 2. Run all Stripe tests: npm run test:stripe, npm run test:stripe-checker, npm run test:stripe-ui. 3. Manually test checkout flow in browser: fill address, create Stripe session, verify address edit clears session, verify sessionStorage keys are tab-specific. 4. Test webhook signature verification with Stripe CLI: stripe listen --forward-to localhost:3000/api/webhooks/stripe. 5. Verify rate limiting by making rapid requests to protected endpoints.",
+  "snapshot_or_generated_files": null,
+  "environment_constraints": "1. MUST NOT add external dependencies (no @upstash/ratelimit, no external rate limit libraries). 2. STRIPE_WEBHOOK_SECRET is missing from .env.local and must be added as placeholder with setup instructions. 3. All rate limiting must use in-memory Map-based implementation. 4. Session management uses HTTP-only cookies (implement with Next.js cookies() API). 5. Never restart dev server on port 9001 if running. 6. No interactive git commands (no -i flags).",
+  "contribution_requirements": "1. Follow existing code style: async/await, explicit error handling with try/catch. 2. Maintain existing API contracts: all endpoints must return same JSON structure. 3. Security fixes MUST NOT break existing functionality. 4. All PII removal must preserve non-PII debug logs (orderId, productSlug are OK). 5. TypeScript strict mode enabled: all new code must have proper types.",
+  "key_patterns": "1. Error handling pattern: ElementsSessionError class with status codes in src/lib/stripe/elementsSession.ts. 2. Supabase queries use supabaseAdmin client from src/lib/supabase/server.ts. 3. Stripe objects use 'server-only' import guard at top of files. 4. Client components marked with 'use client' directive. 5. Rate limiting should follow pattern: check limit → reject with 429 → log attempt. 6. Session validation: matchesSavedStripeAddress in src/lib/stripe/paymentConfirmation.ts line 29.",
+  "relevant_files": [
+    "src/app/api/create-stripe-checkout/route.ts",
+    "src/app/api/send-shipping-email/route.ts",
+    "src/app/api/webhooks/stripe/route.ts",
+    "src/app/api/verify-payment/route.ts",
+    "src/lib/stripe/elementsSession.ts",
+    "src/lib/stripe/paymentConfirmation.ts",
+    "src/components/StripeElementsCheckout.tsx",
+    "src/app/checkout/page.tsx",
+    "src/app/thankyou/page.tsx",
+    ".env.local"
+  ],
+  "directory_structure": "src/app/ contains Next.js App Router routes (api/ for API routes, checkout/ and thankyou/ for pages). src/lib/ contains business logic (stripe/ for Stripe-specific, supabase/ for database, shipping.ts for address utils). src/components/ contains React components. tests/ contains test files. .env.local contains environment variables."
+}

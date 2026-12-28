@@ -1,0 +1,3908 @@
+{
+  "version": 2,
+  "storeDomain": "orders.takimia.com",
+  "source": "product-page-source",
+  "fetchedAt": "2026-10-24T22:42:40.134Z",
+  "pages": {
+    "https://orders.takimia.com/products/10-x-14-ft-wall-mounted-lean-to-gazebo-with-polycarbonate-roof-grey": {
+      "fetchedAt": "2026-10-24T22:39:26.331Z",
+      "sourceUrl": "https://orders.takimia.com/products/10-x-14-ft-wall-mounted-lean-to-gazebo-with-polycarbonate-roof-grey",
+      "product": {
+        "id": 8357285036101,
+        "title": "10 x 14 ft. Wall-Mounted Lean-To Gazebo with Polycarbonate Roof, Grey",
+        "handle": "10-x-14-ft-wall-mounted-lean-to-gazebo-with-polycarbonate-roof-grey",
+        "sourceUrl": "https://orders.takimia.com/products/10-x-14-ft-wall-mounted-lean-to-gazebo-with-polycarbonate-roof-grey",
+        "sourceEvidence": {
+          "offerVariantId": "46118150963269",
+          "formVariantId": "46118150963269",
+          "productId": "8357285036101",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118150963269,
+            "title": "Default Title",
+            "sku": "TAKIMIA-10-X-14-FT-WALL-MOUNTED-LEAN-T",
+            "price": "1040.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/16-000-lb-gvwr-lowbed-equipment-float-trailer": {
+      "fetchedAt": "2026-10-24T22:39:27.459Z",
+      "sourceUrl": "https://orders.takimia.com/products/16-000-lb-gvwr-lowbed-equipment-float-trailer",
+      "product": {
+        "id": 8357285101637,
+        "title": "16,000 lb GVWR Lowbed Equipment Float Trailer",
+        "handle": "16-000-lb-gvwr-lowbed-equipment-float-trailer",
+        "sourceUrl": "https://orders.takimia.com/products/16-000-lb-gvwr-lowbed-equipment-float-trailer",
+        "sourceEvidence": {
+          "offerVariantId": "46118151094341",
+          "formVariantId": "46118151094341",
+          "productId": "8357285101637",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118151094341,
+            "title": "Default Title",
+            "sku": "TAKIMIA-16-000-LB-GVWR-LOWBED-EQUIPMEN",
+            "price": "651.25",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/20-ft-single-use-steel-container-with-glass-windows-and-ac": {
+      "fetchedAt": "2026-10-24T22:39:28.329Z",
+      "sourceUrl": "https://orders.takimia.com/products/20-ft-single-use-steel-container-with-glass-windows-and-ac",
+      "product": {
+        "id": 8357285134405,
+        "title": "20 ft. Single-Use Steel Container with Glass Windows and AC",
+        "handle": "20-ft-single-use-steel-container-with-glass-windows-and-ac",
+        "sourceUrl": "https://orders.takimia.com/products/20-ft-single-use-steel-container-with-glass-windows-and-ac",
+        "sourceEvidence": {
+          "offerVariantId": "46118151192645",
+          "formVariantId": "46118151192645",
+          "productId": "8357285134405",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118151192645,
+            "title": "Default Title",
+            "sku": "TAKIMIA-20-FT-SINGLE-USE-STEEL-CONTAIN",
+            "price": "951.99",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/2025-discovery-low-profile-touring-motorcycle-trailer-26-cu-ft": {
+      "fetchedAt": "2026-10-24T22:39:29.580Z",
+      "sourceUrl": "https://orders.takimia.com/products/2025-discovery-low-profile-touring-motorcycle-trailer-26-cu-ft",
+      "product": {
+        "id": 8357285167173,
+        "title": "2025 Discovery Low-Profile Touring Motorcycle Trailer, 26 cu. ft.",
+        "handle": "2025-discovery-low-profile-touring-motorcycle-trailer-26-cu-ft",
+        "sourceUrl": "https://orders.takimia.com/products/2025-discovery-low-profile-touring-motorcycle-trailer-26-cu-ft",
+        "sourceEvidence": {
+          "offerVariantId": "46118151225413",
+          "formVariantId": "46118151225413",
+          "productId": "8357285167173",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118151225413,
+            "title": "Default Title",
+            "sku": "TAKIMIA-2025-DISCOVERY-LOW-PROFILE-TOU",
+            "price": "674.50",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/212cc-4-stroke-off-road-go-kart-with-cvt-automatic-transmission-hydraulic-disc-brakes-electric-start-and-pull-start-neutral-forward-reverse-8-inch-all-terrain-tires-led-headlight-black-beast": {
+      "fetchedAt": "2026-10-24T22:39:30.879Z",
+      "sourceUrl": "https://orders.takimia.com/products/212cc-4-stroke-off-road-go-kart-with-cvt-automatic-transmission-hydraulic-disc-brakes-electric-start-and-pull-start-neutral-forward-reverse-8-inch-all-terrain-tires-led-headlight-black-beast",
+      "product": {
+        "id": 8357285199941,
+        "title": "212cc 4 Stroke Off Road Go Kart With CVT Automatic Transmission Hydraulic Disc Brakes Electric Start And Pull Start Neutral Forward Reverse 8 Inch All Terrain Tires LED Headlight Black Beast",
+        "handle": "212cc-4-stroke-off-road-go-kart-with-cvt-automatic-transmission-hydraulic-disc-brakes-electric-start-and-pull-start-neutral-forward-reverse-8-inch-all-terrain-tires-led-headlight-black-beast",
+        "sourceUrl": "https://orders.takimia.com/products/212cc-4-stroke-off-road-go-kart-with-cvt-automatic-transmission-hydraulic-disc-brakes-electric-start-and-pull-start-neutral-forward-reverse-8-inch-all-terrain-tires-led-headlight-black-beast",
+        "sourceEvidence": {
+          "offerVariantId": "46118151389253",
+          "formVariantId": "46118151389253",
+          "productId": "8357285199941",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118151389253,
+            "title": "Default Title",
+            "sku": "TAKIMIA-212CC-4-STROKE-OFF-ROAD-GO-KAR",
+            "price": "589.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/30-inch-mini-rider-bagger": {
+      "fetchedAt": "2026-10-24T22:39:32.096Z",
+      "sourceUrl": "https://orders.takimia.com/products/30-inch-mini-rider-bagger",
+      "product": {
+        "id": 8357285265477,
+        "title": "30-Inch Mini Rider Bagger",
+        "handle": "30-inch-mini-rider-bagger",
+        "sourceUrl": "https://orders.takimia.com/products/30-inch-mini-rider-bagger",
+        "sourceEvidence": {
+          "offerVariantId": "46118151454789",
+          "formVariantId": "46118151454789",
+          "productId": "8357285265477",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118151454789,
+            "title": "Default Title",
+            "sku": "TAKIMIA-30-INCH-MINI-RIDER-BAGGER",
+            "price": "230.18",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/4-ft-x-3-91-ft-portable-fabric-storage-shed-with-steel-frame": {
+      "fetchedAt": "2026-10-24T22:39:33.370Z",
+      "sourceUrl": "https://orders.takimia.com/products/4-ft-x-3-91-ft-portable-fabric-storage-shed-with-steel-frame",
+      "product": {
+        "id": 8357285331013,
+        "title": "4 ft. x 3.91 ft. Portable Fabric Storage Shed with Steel Frame",
+        "handle": "4-ft-x-3-91-ft-portable-fabric-storage-shed-with-steel-frame",
+        "sourceUrl": "https://orders.takimia.com/products/4-ft-x-3-91-ft-portable-fabric-storage-shed-with-steel-frame",
+        "sourceEvidence": {
+          "offerVariantId": "46118151651397",
+          "formVariantId": "46118151651397",
+          "productId": "8357285331013",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118151651397,
+            "title": "Default Title",
+            "sku": "TAKIMIA-4-FT-X-3-91-FT-PORTABLE-FABRIC",
+            "price": "175.31",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/40v-16-cordless-battery-push-lawn-mower-w-4-0ah-battery-charger-lm1604": {
+      "fetchedAt": "2026-10-24T22:39:34.772Z",
+      "sourceUrl": "https://orders.takimia.com/products/40v-16-cordless-battery-push-lawn-mower-w-4-0ah-battery-charger-lm1604",
+      "product": {
+        "id": 8357285363781,
+        "title": "40V 16\" Cordless Battery Push Lawn Mower w/ 4.0Ah Battery & Charger, LM1604",
+        "handle": "40v-16-cordless-battery-push-lawn-mower-w-4-0ah-battery-charger-lm1604",
+        "sourceUrl": "https://orders.takimia.com/products/40v-16-cordless-battery-push-lawn-mower-w-4-0ah-battery-charger-lm1604",
+        "sourceEvidence": {
+          "offerVariantId": "46118151684165",
+          "formVariantId": "46118151684165",
+          "productId": "8357285363781",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118151684165,
+            "title": "Default Title",
+            "sku": "TAKIMIA-40V-16-CORDLESS-BATTERY-PUSH-L",
+            "price": "200.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/alienware-aw2726dm-27-inch-qhd-gaming-monitor-ips-display-16-9-displayport-hdmi-3-year-dell-warranty": {
+      "fetchedAt": "2026-10-24T22:39:36.344Z",
+      "sourceUrl": "https://orders.takimia.com/products/alienware-aw2726dm-27-inch-qhd-gaming-monitor-ips-display-16-9-displayport-hdmi-3-year-dell-warranty",
+      "product": {
+        "id": 8357285429317,
+        "title": "Alienware AW2726DM 27-Inch QHD Gaming Monitor – IPS Display, 16:9, DisplayPort, HDMI, 3-Year Dell Warranty",
+        "handle": "alienware-aw2726dm-27-inch-qhd-gaming-monitor-ips-display-16-9-displayport-hdmi-3-year-dell-warranty",
+        "sourceUrl": "https://orders.takimia.com/products/alienware-aw2726dm-27-inch-qhd-gaming-monitor-ips-display-16-9-displayport-hdmi-3-year-dell-warranty",
+        "sourceEvidence": {
+          "offerVariantId": "46118151749701",
+          "formVariantId": "46118151749701",
+          "productId": "8357285429317",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118151749701,
+            "title": "Default Title",
+            "sku": "TAKIMIA-ALIENWARE-AW2726DM-27-INCH-QHD",
+            "price": "215.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/actbest-all-terrain-mountain-electric-bike-1400w": {
+      "fetchedAt": "2026-10-24T22:39:37.159Z",
+      "sourceUrl": "https://orders.takimia.com/products/actbest-all-terrain-mountain-electric-bike-1400w",
+      "product": {
+        "id": 8357285396549,
+        "title": "ACTBEST All-Terrain Mountain Electric Bike, 1400W",
+        "handle": "actbest-all-terrain-mountain-electric-bike-1400w",
+        "sourceUrl": "https://orders.takimia.com/products/actbest-all-terrain-mountain-electric-bike-1400w",
+        "sourceEvidence": {
+          "offerVariantId": "46118151716933",
+          "formVariantId": "46118151716933",
+          "productId": "8357285396549",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118151716933,
+            "title": "Default Title",
+            "sku": "TAKIMIA-ACTBEST-ALL-TERRAIN-MOUNTAIN-E",
+            "price": "270.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/amyet-g60-electric-bike": {
+      "fetchedAt": "2026-10-24T22:39:38.364Z",
+      "sourceUrl": "https://orders.takimia.com/products/amyet-g60-electric-bike",
+      "product": {
+        "id": 8357285494853,
+        "title": "Amyet G60 Electric Bike",
+        "handle": "amyet-g60-electric-bike",
+        "sourceUrl": "https://orders.takimia.com/products/amyet-g60-electric-bike",
+        "sourceEvidence": {
+          "offerVariantId": "46118151848005",
+          "formVariantId": "46118151848005",
+          "productId": "8357285494853",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118151848005,
+            "title": "Default Title",
+            "sku": "TAKIMIA-AMYET-G60-ELECTRIC-BIKE",
+            "price": "230.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/apple-vision-pro-2024-m2-10-core-gpu-16gb-ram-256gb-storage": {
+      "fetchedAt": "2026-10-24T22:39:39.639Z",
+      "sourceUrl": "https://orders.takimia.com/products/apple-vision-pro-2024-m2-10-core-gpu-16gb-ram-256gb-storage",
+      "product": {
+        "id": 8357285527621,
+        "title": "Apple Vision Pro (2024) – M2 10-Core GPU – 16GB RAM 256GB Storage",
+        "handle": "apple-vision-pro-2024-m2-10-core-gpu-16gb-ram-256gb-storage",
+        "sourceUrl": "https://orders.takimia.com/products/apple-vision-pro-2024-m2-10-core-gpu-16gb-ram-256gb-storage",
+        "sourceEvidence": {
+          "offerVariantId": "46118151913541",
+          "formVariantId": "46118151913541",
+          "productId": "8357285527621",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118151913541,
+            "title": "Default Title",
+            "sku": "TAKIMIA-APPLE-VISION-PRO-2024-M2-10-CO",
+            "price": "1099.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ascend-12t-sit-on-top-kayak-stable-and-spacious-fishing-and-recreation-kayak": {
+      "fetchedAt": "2026-10-24T22:39:40.906Z",
+      "sourceUrl": "https://orders.takimia.com/products/ascend-12t-sit-on-top-kayak-stable-and-spacious-fishing-and-recreation-kayak",
+      "product": {
+        "id": 8357285560389,
+        "title": "Ascend 12T Sit-On-Top Kayak - Stable and Spacious Fishing and Recreation Kayak",
+        "handle": "ascend-12t-sit-on-top-kayak-stable-and-spacious-fishing-and-recreation-kayak",
+        "sourceUrl": "https://orders.takimia.com/products/ascend-12t-sit-on-top-kayak-stable-and-spacious-fishing-and-recreation-kayak",
+        "sourceEvidence": {
+          "offerVariantId": "46118152011845",
+          "formVariantId": "46118152011845",
+          "productId": "8357285560389",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118152011845,
+            "title": "Default Title",
+            "sku": "TAKIMIA-ASCEND-12T-SIT-ON-TOP-KAYAK-ST",
+            "price": "337.58",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/asus-rog-ally-7in-touch-laptop-ryzen-z2-a-16gb-2tb-ssd-win11-home-w-dkz-hub": {
+      "fetchedAt": "2026-10-24T22:39:42.159Z",
+      "sourceUrl": "https://orders.takimia.com/products/asus-rog-ally-7in-touch-laptop-ryzen-z2-a-16gb-2tb-ssd-win11-home-w-dkz-hub",
+      "product": {
+        "id": 8357285625925,
+        "title": "ASUS ROG Ally 7in Touch Laptop Ryzen Z2 A 16GB 2TB SSD Win11 Home w/DKZ Hub",
+        "handle": "asus-rog-ally-7in-touch-laptop-ryzen-z2-a-16gb-2tb-ssd-win11-home-w-dkz-hub",
+        "sourceUrl": "https://orders.takimia.com/products/asus-rog-ally-7in-touch-laptop-ryzen-z2-a-16gb-2tb-ssd-win11-home-w-dkz-hub",
+        "sourceEvidence": {
+          "offerVariantId": "46118152110149",
+          "formVariantId": "46118152110149",
+          "productId": "8357285625925",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118152110149,
+            "title": "Default Title",
+            "sku": "TAKIMIA-ASUS-ROG-ALLY-7IN-TOUCH-LAPTOP",
+            "price": "320.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/bad-boy-magnum-54-inch-24-hp-gas-zero-turn-lawn-mower": {
+      "fetchedAt": "2026-10-24T22:39:43.434Z",
+      "sourceUrl": "https://orders.takimia.com/products/bad-boy-magnum-54-inch-24-hp-gas-zero-turn-lawn-mower",
+      "product": {
+        "id": 8357285691461,
+        "title": "Bad Boy Magnum 54-Inch 24 HP Gas Zero-Turn Lawn Mower",
+        "handle": "bad-boy-magnum-54-inch-24-hp-gas-zero-turn-lawn-mower",
+        "sourceUrl": "https://orders.takimia.com/products/bad-boy-magnum-54-inch-24-hp-gas-zero-turn-lawn-mower",
+        "sourceEvidence": {
+          "offerVariantId": "46118152306757",
+          "formVariantId": "46118152306757",
+          "productId": "8357285691461",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118152306757,
+            "title": "Default Title",
+            "sku": "TAKIMIA-BAD-BOY-MAGNUM-54-INCH-24-HP-G",
+            "price": "1940.39",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/badland-zxr-12-000-lb-winch-with-wire-rope": {
+      "fetchedAt": "2026-10-24T22:39:44.730Z",
+      "sourceUrl": "https://orders.takimia.com/products/badland-zxr-12-000-lb-winch-with-wire-rope",
+      "product": {
+        "id": 8357285724229,
+        "title": "Badland ZXR 12,000 lb. Winch with Wire Rope",
+        "handle": "badland-zxr-12-000-lb-winch-with-wire-rope",
+        "sourceUrl": "https://orders.takimia.com/products/badland-zxr-12-000-lb-winch-with-wire-rope",
+        "sourceEvidence": {
+          "offerVariantId": "46118153912389",
+          "formVariantId": "46118153912389",
+          "productId": "8357285724229",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118153912389,
+            "title": "Default Title",
+            "sku": "TAKIMIA-BADLAND-ZXR-12-000-LB-WINCH-WI",
+            "price": "207.83",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/bella-pro-12-cup-programmable-coffee-maker-stainless-steel": {
+      "fetchedAt": "2026-10-24T22:39:45.908Z",
+      "sourceUrl": "https://orders.takimia.com/products/bella-pro-12-cup-programmable-coffee-maker-stainless-steel",
+      "product": {
+        "id": 8307677462597,
+        "title": "Bella Pro 12-Cup Programmable Coffee Maker Stainless Steel",
+        "handle": "bella-pro-12-cup-programmable-coffee-maker-stainless-steel",
+        "sourceUrl": "https://orders.takimia.com/products/bella-pro-12-cup-programmable-coffee-maker-stainless-steel",
+        "sourceEvidence": {
+          "offerVariantId": "45885034528837",
+          "formVariantId": "45885034528837",
+          "productId": "8307677462597",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885034528837,
+            "title": "Default Title",
+            "sku": "TAKIMIA-BELLA-PRO-12-CUP-PROGRAMMABLE-",
+            "price": "21.99",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/blackstone-bronco-36-in-griddle-and-vertical-pellet-smoker-combo": {
+      "fetchedAt": "2026-10-24T22:39:47.155Z",
+      "sourceUrl": "https://orders.takimia.com/products/blackstone-bronco-36-in-griddle-and-vertical-pellet-smoker-combo",
+      "product": {
+        "id": 8357285756997,
+        "title": "Blackstone Bronco 36 in. Griddle and Vertical Pellet Smoker Combo",
+        "handle": "blackstone-bronco-36-in-griddle-and-vertical-pellet-smoker-combo",
+        "sourceUrl": "https://orders.takimia.com/products/blackstone-bronco-36-in-griddle-and-vertical-pellet-smoker-combo",
+        "sourceEvidence": {
+          "offerVariantId": "46118154043461",
+          "formVariantId": "46118154043461",
+          "productId": "8357285756997",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118154043461,
+            "title": "Default Title",
+            "sku": "TAKIMIA-BLACKSTONE-BRONCO-36-IN-GRIDDL",
+            "price": "969.23",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/bosch-ascenta-24-in-built-in-dishwasher-white-she3ar72uc": {
+      "fetchedAt": "2026-10-24T22:39:48.448Z",
+      "sourceUrl": "https://orders.takimia.com/products/bosch-ascenta-24-in-built-in-dishwasher-white-she3ar72uc",
+      "product": {
+        "id": 8357285789765,
+        "title": "Bosch Ascenta 24 in. Built-In Dishwasher, White (SHE3AR72UC)",
+        "handle": "bosch-ascenta-24-in-built-in-dishwasher-white-she3ar72uc",
+        "sourceUrl": "https://orders.takimia.com/products/bosch-ascenta-24-in-built-in-dishwasher-white-she3ar72uc",
+        "sourceEvidence": {
+          "offerVariantId": "46118154076229",
+          "formVariantId": "46118154076229",
+          "productId": "8357285789765",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118154076229,
+            "title": "Default Title",
+            "sku": "TAKIMIA-BOSCH-ASCENTA-24-IN-BUILT-IN-D",
+            "price": "277.89",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/boss-industrial-10-ton-electric-log-splitter-2-5-hp-motor-20-5-capacity-dual-action-ed10t20": {
+      "fetchedAt": "2026-10-24T22:39:49.662Z",
+      "sourceUrl": "https://orders.takimia.com/products/boss-industrial-10-ton-electric-log-splitter-2-5-hp-motor-20-5-capacity-dual-action-ed10t20",
+      "product": {
+        "id": 8357285855301,
+        "title": "Boss Industrial 10-Ton Electric Log Splitter – 2.5 HP Motor, 20.5\" Capacity, Dual-Action, ED10T20",
+        "handle": "boss-industrial-10-ton-electric-log-splitter-2-5-hp-motor-20-5-capacity-dual-action-ed10t20",
+        "sourceUrl": "https://orders.takimia.com/products/boss-industrial-10-ton-electric-log-splitter-2-5-hp-motor-20-5-capacity-dual-action-ed10t20",
+        "sourceEvidence": {
+          "offerVariantId": "46118154174533",
+          "formVariantId": "46118154174533",
+          "productId": "8357285855301",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118154174533,
+            "title": "Default Title",
+            "sku": "TAKIMIA-BOSS-INDUSTRIAL-10-TON-ELECTRI",
+            "price": "599.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/breville-bambino-plus-espresso-machine-automatic-milk-frother-compact-espresso-maker-brushed-stainless-steel": {
+      "fetchedAt": "2026-10-24T22:39:50.919Z",
+      "sourceUrl": "https://orders.takimia.com/products/breville-bambino-plus-espresso-machine-automatic-milk-frother-compact-espresso-maker-brushed-stainless-steel",
+      "product": {
+        "id": 8357285888069,
+        "title": "Breville Bambino Plus Espresso Machine – Automatic Milk Frother, Compact Espresso Maker, Brushed Stainless Steel",
+        "handle": "breville-bambino-plus-espresso-machine-automatic-milk-frother-compact-espresso-maker-brushed-stainless-steel",
+        "sourceUrl": "https://orders.takimia.com/products/breville-bambino-plus-espresso-machine-automatic-milk-frother-compact-espresso-maker-brushed-stainless-steel",
+        "sourceEvidence": {
+          "offerVariantId": "46118154240069",
+          "formVariantId": "46118154240069",
+          "productId": "8357285888069",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118154240069,
+            "title": "Default Title",
+            "sku": "TAKIMIA-BREVILLE-BAMBINO-PLUS-ESPRESSO",
+            "price": "239.97",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/breville-barista-express-espresso-machine-15-bar-pump-built-in-burr-grinder-milk-frother-stainless-steel": {
+      "fetchedAt": "2026-10-24T22:39:52.189Z",
+      "sourceUrl": "https://orders.takimia.com/products/breville-barista-express-espresso-machine-15-bar-pump-built-in-burr-grinder-milk-frother-stainless-steel",
+      "product": {
+        "id": 8357285920837,
+        "title": "Breville Barista Express Espresso Machine – 15-Bar Pump, Built-In Burr Grinder & Milk Frother, Stainless Steel",
+        "handle": "breville-barista-express-espresso-machine-15-bar-pump-built-in-burr-grinder-milk-frother-stainless-steel",
+        "sourceUrl": "https://orders.takimia.com/products/breville-barista-express-espresso-machine-15-bar-pump-built-in-burr-grinder-milk-frother-stainless-steel",
+        "sourceEvidence": {
+          "offerVariantId": "46118154338373",
+          "formVariantId": "46118154338373",
+          "productId": "8357285920837",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118154338373,
+            "title": "Default Title",
+            "sku": "TAKIMIA-BREVILLE-BARISTA-EXPRESS-ESPRE",
+            "price": "239.50",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/breville-barista-express-impress-espresso-machine-model-bes876bss1bna1": {
+      "fetchedAt": "2026-10-24T22:39:53.400Z",
+      "sourceUrl": "https://orders.takimia.com/products/breville-barista-express-impress-espresso-machine-model-bes876bss1bna1",
+      "product": {
+        "id": 8357285953605,
+        "title": "Breville Barista Express Impress Espresso Machine - Model BES876BSS1BNA1",
+        "handle": "breville-barista-express-impress-espresso-machine-model-bes876bss1bna1",
+        "sourceUrl": "https://orders.takimia.com/products/breville-barista-express-impress-espresso-machine-model-bes876bss1bna1",
+        "sourceEvidence": {
+          "offerVariantId": "46118154403909",
+          "formVariantId": "46118154403909",
+          "productId": "8357285953605",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118154403909,
+            "title": "Default Title",
+            "sku": "TAKIMIA-BREVILLE-BARISTA-EXPRESS-IMPRE",
+            "price": "335.98",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/breville-the-barista-express-impress-espresso-machine": {
+      "fetchedAt": "2026-10-24T22:39:54.654Z",
+      "sourceUrl": "https://orders.takimia.com/products/breville-the-barista-express-impress-espresso-machine",
+      "product": {
+        "id": 8357285986373,
+        "title": "Breville the Barista Express Impress Espresso Machine",
+        "handle": "breville-the-barista-express-impress-espresso-machine",
+        "sourceUrl": "https://orders.takimia.com/products/breville-the-barista-express-impress-espresso-machine",
+        "sourceEvidence": {
+          "offerVariantId": "46118154436677",
+          "formVariantId": "46118154436677",
+          "productId": "8357285986373",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118154436677,
+            "title": "Default Title",
+            "sku": "TAKIMIA-BREVILLE-THE-BARISTA-EXPRESS-I",
+            "price": "300.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/breville-the-barista-touch-espresso-machine-with-9-bars-of-pressure-bes880bss-milk-frother-and-integrated-grinder-stainless-steel": {
+      "fetchedAt": "2026-10-24T22:39:55.931Z",
+      "sourceUrl": "https://orders.takimia.com/products/breville-the-barista-touch-espresso-machine-with-9-bars-of-pressure-bes880bss-milk-frother-and-integrated-grinder-stainless-steel",
+      "product": {
+        "id": 8357286084677,
+        "title": "Breville the Barista Touch Espresso Machine with 9 Bars of Pressure, BES880BSS Milk Frother and Integrated Grinder - Stainless Steel",
+        "handle": "breville-the-barista-touch-espresso-machine-with-9-bars-of-pressure-bes880bss-milk-frother-and-integrated-grinder-stainless-steel",
+        "sourceUrl": "https://orders.takimia.com/products/breville-the-barista-touch-espresso-machine-with-9-bars-of-pressure-bes880bss-milk-frother-and-integrated-grinder-stainless-steel",
+        "sourceEvidence": {
+          "offerVariantId": "46118154534981",
+          "formVariantId": "46118154534981",
+          "productId": "8357286084677",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118154534981,
+            "title": "Default Title",
+            "sku": "TAKIMIA-BREVILLE-THE-BARISTA-TOUCH-ESP",
+            "price": "349.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/brother-mfc-l8900cdw-business-color-laser-all-in-one-printer": {
+      "fetchedAt": "2026-10-24T22:39:57.225Z",
+      "sourceUrl": "https://orders.takimia.com/products/brother-mfc-l8900cdw-business-color-laser-all-in-one-printer",
+      "product": {
+        "id": 8357286117445,
+        "title": "Brother MFC-L8900CDW Business Color Laser All-in-One Printer",
+        "handle": "brother-mfc-l8900cdw-business-color-laser-all-in-one-printer",
+        "sourceUrl": "https://orders.takimia.com/products/brother-mfc-l8900cdw-business-color-laser-all-in-one-printer",
+        "sourceEvidence": {
+          "offerVariantId": "46118154633285",
+          "formVariantId": "46118154633285",
+          "productId": "8357286117445",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118154633285,
+            "title": "Default Title",
+            "sku": "TAKIMIA-BROTHER-MFC-L8900CDW-BUSINESS-",
+            "price": "275.42",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/canon-eos-r5-mark-ii-8k-mirrorless-camera-with-rf24-105mm-f4-l-is-usm-lens-black": {
+      "fetchedAt": "2026-10-24T22:39:58.441Z",
+      "sourceUrl": "https://orders.takimia.com/products/canon-eos-r5-mark-ii-8k-mirrorless-camera-with-rf24-105mm-f4-l-is-usm-lens-black",
+      "product": {
+        "id": 8357286150213,
+        "title": "Canon EOS R5 Mark II 8K Mirrorless Camera with RF24-105mm F4 L IS USM Lens, Black",
+        "handle": "canon-eos-r5-mark-ii-8k-mirrorless-camera-with-rf24-105mm-f4-l-is-usm-lens-black",
+        "sourceUrl": "https://orders.takimia.com/products/canon-eos-r5-mark-ii-8k-mirrorless-camera-with-rf24-105mm-f4-l-is-usm-lens-black",
+        "sourceEvidence": {
+          "offerVariantId": "46118154731589",
+          "formVariantId": "46118154731589",
+          "productId": "8357286150213",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118154731589,
+            "title": "Default Title",
+            "sku": "TAKIMIA-CANON-EOS-R5-MARK-II-8K-MIRROR",
+            "price": "927.32",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ceramic-cup-with-gold-foil": {
+      "fetchedAt": "2026-10-24T22:39:59.683Z",
+      "sourceUrl": "https://orders.takimia.com/products/ceramic-cup-with-gold-foil",
+      "product": {
+        "id": 8357286182981,
+        "title": "Ceramic Cup with Gold Foil",
+        "handle": "ceramic-cup-with-gold-foil",
+        "sourceUrl": "https://orders.takimia.com/products/ceramic-cup-with-gold-foil",
+        "sourceEvidence": {
+          "offerVariantId": "46118154993733",
+          "formVariantId": "46118154993733",
+          "productId": "8357286182981",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118154993733,
+            "title": "Default Title",
+            "sku": "TAKIMIA-CERAMIC-CUP-WITH-GOLD-FOIL",
+            "price": "2.20",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/champion-100425-34-ton-338cc-gas-log-splitter-horizontal-vertical": {
+      "fetchedAt": "2026-10-24T22:40:00.947Z",
+      "sourceUrl": "https://orders.takimia.com/products/champion-100425-34-ton-338cc-gas-log-splitter-horizontal-vertical",
+      "product": {
+        "id": 8357286215749,
+        "title": "Champion 100425 34-Ton 338cc Gas Log Splitter, Horizontal/Vertical",
+        "handle": "champion-100425-34-ton-338cc-gas-log-splitter-horizontal-vertical",
+        "sourceUrl": "https://orders.takimia.com/products/champion-100425-34-ton-338cc-gas-log-splitter-horizontal-vertical",
+        "sourceEvidence": {
+          "offerVariantId": "46118155026501",
+          "formVariantId": "46118155026501",
+          "productId": "8357286215749",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118155026501,
+            "title": "Default Title",
+            "sku": "TAKIMIA-CHAMPION-100425-34-TON-338CC-G",
+            "price": "445.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/craftsman-t100-36-inch-11-5-hp-gas-riding-mower-cmxgram201302": {
+      "fetchedAt": "2026-10-24T22:40:02.267Z",
+      "sourceUrl": "https://orders.takimia.com/products/craftsman-t100-36-inch-11-5-hp-gas-riding-mower-cmxgram201302",
+      "product": {
+        "id": 8357286248517,
+        "title": "CRAFTSMAN T100 36-Inch 11.5 HP Gas Riding Mower - CMXGRAM201302",
+        "handle": "craftsman-t100-36-inch-11-5-hp-gas-riding-mower-cmxgram201302",
+        "sourceUrl": "https://orders.takimia.com/products/craftsman-t100-36-inch-11-5-hp-gas-riding-mower-cmxgram201302",
+        "sourceEvidence": {
+          "offerVariantId": "46118155059269",
+          "formVariantId": "46118155059269",
+          "productId": "8357286248517",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118155059269,
+            "title": "Default Title",
+            "sku": "TAKIMIA-CRAFTSMAN-T100-36-INCH-11-5-HP",
+            "price": "395.90",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/cub-cadet-cc30e-30-inch-electric-mini-riding-mower": {
+      "fetchedAt": "2026-10-24T22:40:03.467Z",
+      "sourceUrl": "https://orders.takimia.com/products/cub-cadet-cc30e-30-inch-electric-mini-riding-mower",
+      "product": {
+        "id": 8357286281285,
+        "title": "Cub Cadet CC30E 30-Inch Electric Mini Riding Mower",
+        "handle": "cub-cadet-cc30e-30-inch-electric-mini-riding-mower",
+        "sourceUrl": "https://orders.takimia.com/products/cub-cadet-cc30e-30-inch-electric-mini-riding-mower",
+        "sourceEvidence": {
+          "offerVariantId": "46118155092037",
+          "formVariantId": "46118155092037",
+          "productId": "8357286281285",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118155092037,
+            "title": "Default Title",
+            "sku": "TAKIMIA-CUB-CADET-CC30E-30-INCH-ELECTR",
+            "price": "641.01",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/cub-cadet-ultima-series-zt1-42-inch-zero-turn-riding-lawn-mower": {
+      "fetchedAt": "2026-10-24T22:40:04.686Z",
+      "sourceUrl": "https://orders.takimia.com/products/cub-cadet-ultima-series-zt1-42-inch-zero-turn-riding-lawn-mower",
+      "product": {
+        "id": 8357286314053,
+        "title": "Cub Cadet Ultima Series ZT1 42-Inch Zero-Turn Riding Lawn Mower",
+        "handle": "cub-cadet-ultima-series-zt1-42-inch-zero-turn-riding-lawn-mower",
+        "sourceUrl": "https://orders.takimia.com/products/cub-cadet-ultima-series-zt1-42-inch-zero-turn-riding-lawn-mower",
+        "sourceEvidence": {
+          "offerVariantId": "46118155157573",
+          "formVariantId": "46118155157573",
+          "productId": "8357286314053",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118155157573,
+            "title": "Default Title",
+            "sku": "TAKIMIA-CUB-CADET-ULTIMA-SERIES-ZT1-42",
+            "price": "782.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/cub-cadet-ultima-zt1-50-inch-zero-turn-gas-riding-lawn-mower": {
+      "fetchedAt": "2026-10-24T22:40:06.178Z",
+      "sourceUrl": "https://orders.takimia.com/products/cub-cadet-ultima-zt1-50-inch-zero-turn-gas-riding-lawn-mower",
+      "product": {
+        "id": 8357286379589,
+        "title": "Cub Cadet Ultima ZT1 50-Inch Zero-Turn Gas Riding Lawn Mower",
+        "handle": "cub-cadet-ultima-zt1-50-inch-zero-turn-gas-riding-lawn-mower",
+        "sourceUrl": "https://orders.takimia.com/products/cub-cadet-ultima-zt1-50-inch-zero-turn-gas-riding-lawn-mower",
+        "sourceEvidence": {
+          "offerVariantId": "46118155354181",
+          "formVariantId": "46118155354181",
+          "productId": "8357286379589",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118155354181,
+            "title": "Default Title",
+            "sku": "TAKIMIA-CUB-CADET-ULTIMA-ZT1-50-INCH-Z",
+            "price": "970.19",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/de-longhi-classic-espresso-machine-stainless-steel": {
+      "fetchedAt": "2026-10-24T22:40:07.226Z",
+      "sourceUrl": "https://orders.takimia.com/products/de-longhi-classic-espresso-machine-stainless-steel",
+      "product": {
+        "id": 8307677593669,
+        "title": "De'Longhi Classic Espresso Machine, Stainless Steel",
+        "handle": "de-longhi-classic-espresso-machine-stainless-steel",
+        "sourceUrl": "https://orders.takimia.com/products/de-longhi-classic-espresso-machine-stainless-steel",
+        "sourceEvidence": {
+          "offerVariantId": "45885034659909",
+          "formVariantId": "45885034659909",
+          "productId": "8307677593669",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885034659909,
+            "title": "Default Title",
+            "sku": "TAKIMIA-DE-LONGHI-CLASSIC-ESPRESSO-MAC",
+            "price": "166.95",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/de-longhi-com530m-digital-all-in-one-combination-coffee-and-espresso-machine-black-and-stainless-steel": {
+      "fetchedAt": "2026-10-24T22:40:08.436Z",
+      "sourceUrl": "https://orders.takimia.com/products/de-longhi-com530m-digital-all-in-one-combination-coffee-and-espresso-machine-black-and-stainless-steel",
+      "product": {
+        "id": 8357286412357,
+        "title": "De’Longhi COM530M – Digital All-in-One Combination Coffee and Espresso Machine – Black and Stainless Steel",
+        "handle": "de-longhi-com530m-digital-all-in-one-combination-coffee-and-espresso-machine-black-and-stainless-steel",
+        "sourceUrl": "https://orders.takimia.com/products/de-longhi-com530m-digital-all-in-one-combination-coffee-and-espresso-machine-black-and-stainless-steel",
+        "sourceEvidence": {
+          "offerVariantId": "46118155386949",
+          "formVariantId": "46118155386949",
+          "productId": "8357286412357",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118155386949,
+            "title": "Default Title",
+            "sku": "TAKIMIA-DE-LONGHI-COM530M-DIGITAL-ALL-",
+            "price": "179.50",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/de-longhi-magnifica-duo-fully-automatic-coffee-and-espresso-machine-ecam33080sxb-silver": {
+      "fetchedAt": "2026-10-24T22:40:09.752Z",
+      "sourceUrl": "https://orders.takimia.com/products/de-longhi-magnifica-duo-fully-automatic-coffee-and-espresso-machine-ecam33080sxb-silver",
+      "product": {
+        "id": 8357286477893,
+        "title": "De'Longhi Magnifica Duo Fully Automatic Coffee and Espresso Machine, ECAM33080SXB Silver",
+        "handle": "de-longhi-magnifica-duo-fully-automatic-coffee-and-espresso-machine-ecam33080sxb-silver",
+        "sourceUrl": "https://orders.takimia.com/products/de-longhi-magnifica-duo-fully-automatic-coffee-and-espresso-machine-ecam33080sxb-silver",
+        "sourceEvidence": {
+          "offerVariantId": "46118155452485",
+          "formVariantId": "46118155452485",
+          "productId": "8357286477893",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118155452485,
+            "title": "Default Title",
+            "sku": "TAKIMIA-DE-LONGHI-MAGNIFICA-DUO-FULLY-",
+            "price": "489.97",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/de-longhi-rivelia-fully-automatic-espresso-machine-sand-beige-18-one-touch-drinks-built-in-grinder": {
+      "fetchedAt": "2026-10-24T22:40:10.961Z",
+      "sourceUrl": "https://orders.takimia.com/products/de-longhi-rivelia-fully-automatic-espresso-machine-sand-beige-18-one-touch-drinks-built-in-grinder",
+      "product": {
+        "id": 8357286576197,
+        "title": "De'Longhi Rivelia Fully Automatic Espresso Machine, Sand Beige – 18 One-Touch Drinks, Built-In Grinder",
+        "handle": "de-longhi-rivelia-fully-automatic-espresso-machine-sand-beige-18-one-touch-drinks-built-in-grinder",
+        "sourceUrl": "https://orders.takimia.com/products/de-longhi-rivelia-fully-automatic-espresso-machine-sand-beige-18-one-touch-drinks-built-in-grinder",
+        "sourceEvidence": {
+          "offerVariantId": "46118155649093",
+          "formVariantId": "46118155649093",
+          "productId": "8357286576197",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118155649093,
+            "title": "Default Title",
+            "sku": "TAKIMIA-DE-LONGHI-RIVELIA-FULLY-AUTOMA",
+            "price": "299.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/de-longhi-la-specialista-arte-evo-espresso-machine-with-cold-brew-stainless-steel": {
+      "fetchedAt": "2026-10-24T22:40:12.192Z",
+      "sourceUrl": "https://orders.takimia.com/products/de-longhi-la-specialista-arte-evo-espresso-machine-with-cold-brew-stainless-steel",
+      "product": {
+        "id": 8307677626437,
+        "title": "De'Longhi La Specialista Arte Evo Espresso Machine with Cold Brew - Stainless Steel",
+        "handle": "de-longhi-la-specialista-arte-evo-espresso-machine-with-cold-brew-stainless-steel",
+        "sourceUrl": "https://orders.takimia.com/products/de-longhi-la-specialista-arte-evo-espresso-machine-with-cold-brew-stainless-steel",
+        "sourceEvidence": {
+          "offerVariantId": "45885034692677",
+          "formVariantId": "45885034692677",
+          "productId": "8307677626437",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885034692677,
+            "title": "Default Title",
+            "sku": "TAKIMIA-DE-LONGHI-LA-SPECIALISTA-ARTE-",
+            "price": "419.97",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/de-longhi-magnifica-evo-espresso-machine-with-automatic-milk-frother-for-hot-and-iced-lattes-coffee-and-more-silver": {
+      "fetchedAt": "2026-10-24T22:40:13.459Z",
+      "sourceUrl": "https://orders.takimia.com/products/de-longhi-magnifica-evo-espresso-machine-with-automatic-milk-frother-for-hot-and-iced-lattes-coffee-and-more-silver",
+      "product": {
+        "id": 8307677691973,
+        "title": "De'Longhi Magnifica Evo Espresso Machine with Automatic Milk Frother for Hot and Iced Lattes, Coffee and More - Silver",
+        "handle": "de-longhi-magnifica-evo-espresso-machine-with-automatic-milk-frother-for-hot-and-iced-lattes-coffee-and-more-silver",
+        "sourceUrl": "https://orders.takimia.com/products/de-longhi-magnifica-evo-espresso-machine-with-automatic-milk-frother-for-hot-and-iced-lattes-coffee-and-more-silver",
+        "sourceEvidence": {
+          "offerVariantId": "45885034758213",
+          "formVariantId": "45885034758213",
+          "productId": "8307677691973",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885034758213,
+            "title": "Default Title",
+            "sku": "TAKIMIA-DE-LONGHI-MAGNIFICA-EVO-ESPRES",
+            "price": "539.97",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/de-longhi-magnifica-plus-fully-automatic-espresso-machine-silver": {
+      "fetchedAt": "2026-10-24T22:40:14.757Z",
+      "sourceUrl": "https://orders.takimia.com/products/de-longhi-magnifica-plus-fully-automatic-espresso-machine-silver",
+      "product": {
+        "id": 8307677724741,
+        "title": "De'Longhi Magnifica Plus Fully Automatic Espresso Machine - Silver",
+        "handle": "de-longhi-magnifica-plus-fully-automatic-espresso-machine-silver",
+        "sourceUrl": "https://orders.takimia.com/products/de-longhi-magnifica-plus-fully-automatic-espresso-machine-silver",
+        "sourceEvidence": {
+          "offerVariantId": "45885034790981",
+          "formVariantId": "45885034790981",
+          "productId": "8307677724741",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885034790981,
+            "title": "Default Title",
+            "sku": "TAKIMIA-DE-LONGHI-MAGNIFICA-PLUS-FULLY",
+            "price": "779.97",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/de-longhi-magnifica-start-ecam22022b-automatic-coffee-and-espresso-machine-with-manual-milk-frother-black": {
+      "fetchedAt": "2026-10-24T22:40:15.931Z",
+      "sourceUrl": "https://orders.takimia.com/products/de-longhi-magnifica-start-ecam22022b-automatic-coffee-and-espresso-machine-with-manual-milk-frother-black",
+      "product": {
+        "id": 8357286543429,
+        "title": "De'Longhi Magnifica Start ECAM22022B Automatic Coffee and Espresso Machine with Manual Milk Frother - Black",
+        "handle": "de-longhi-magnifica-start-ecam22022b-automatic-coffee-and-espresso-machine-with-manual-milk-frother-black",
+        "sourceUrl": "https://orders.takimia.com/products/de-longhi-magnifica-start-ecam22022b-automatic-coffee-and-espresso-machine-with-manual-milk-frother-black",
+        "sourceEvidence": {
+          "offerVariantId": "46118155616325",
+          "formVariantId": "46118155616325",
+          "productId": "8357286543429",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118155616325,
+            "title": "Default Title",
+            "sku": "TAKIMIA-DE-LONGHI-MAGNIFICA-START-ECAM",
+            "price": "251.98",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/de-longhi-magnifica-start-automatic-coffee-maker-with-lattecrema-hot-black-ecam222-60-bg": {
+      "fetchedAt": "2026-10-24T22:40:17.219Z",
+      "sourceUrl": "https://orders.takimia.com/products/de-longhi-magnifica-start-automatic-coffee-maker-with-lattecrema-hot-black-ecam222-60-bg",
+      "product": {
+        "id": 8357286510661,
+        "title": "De’Longhi Magnifica Start Automatic Coffee Maker with LatteCrema Hot, Black - ECAM222.60.BG",
+        "handle": "de-longhi-magnifica-start-automatic-coffee-maker-with-lattecrema-hot-black-ecam222-60-bg",
+        "sourceUrl": "https://orders.takimia.com/products/de-longhi-magnifica-start-automatic-coffee-maker-with-lattecrema-hot-black-ecam222-60-bg",
+        "sourceEvidence": {
+          "offerVariantId": "46118155518021",
+          "formVariantId": "46118155518021",
+          "productId": "8357286510661",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118155518021,
+            "title": "Default Title",
+            "sku": "TAKIMIA-DE-LONGHI-MAGNIFICA-START-AUTO",
+            "price": "157.41",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/dewalt-2x20v-max-cordless-self-propelled-lawn-mower-dcmwsp244u2-ca-canadian-market-sku": {
+      "fetchedAt": "2026-10-24T22:40:18.493Z",
+      "sourceUrl": "https://orders.takimia.com/products/dewalt-2x20v-max-cordless-self-propelled-lawn-mower-dcmwsp244u2-ca-canadian-market-sku",
+      "product": {
+        "id": 8357286608965,
+        "title": "DEWALT 2x20V MAX Cordless Self-Propelled Lawn Mower DCMWSP244U2-CA - Canadian-Market SKU",
+        "handle": "dewalt-2x20v-max-cordless-self-propelled-lawn-mower-dcmwsp244u2-ca-canadian-market-sku",
+        "sourceUrl": "https://orders.takimia.com/products/dewalt-2x20v-max-cordless-self-propelled-lawn-mower-dcmwsp244u2-ca-canadian-market-sku",
+        "sourceEvidence": {
+          "offerVariantId": "46118155681861",
+          "formVariantId": "46118155681861",
+          "productId": "8357286608965",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118155681861,
+            "title": "Default Title",
+            "sku": "TAKIMIA-DEWALT-2X20V-MAX-CORDLESS-SELF",
+            "price": "121.28",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/dr-power-pro-26-field-and-brush-mower-15-5-hp": {
+      "fetchedAt": "2026-10-24T22:40:19.781Z",
+      "sourceUrl": "https://orders.takimia.com/products/dr-power-pro-26-field-and-brush-mower-15-5-hp",
+      "product": {
+        "id": 8295648165957,
+        "title": "DR Power Pro 26 Field And Brush Mower 15.5 HP",
+        "handle": "dr-power-pro-26-field-and-brush-mower-15-5-hp",
+        "sourceUrl": "https://orders.takimia.com/products/dr-power-pro-26-field-and-brush-mower-15-5-hp",
+        "sourceEvidence": {
+          "offerVariantId": "45798604439621",
+          "formVariantId": "45798604439621",
+          "productId": "8295648165957",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45798604439621,
+            "title": "Default Title",
+            "sku": null,
+            "price": "789.89",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/duramax-sidepro-10-5-x-2-75-ft-vinyl-storage-shed-with-foundation-kit-98001": {
+      "fetchedAt": "2026-10-24T22:40:21.116Z",
+      "sourceUrl": "https://orders.takimia.com/products/duramax-sidepro-10-5-x-2-75-ft-vinyl-storage-shed-with-foundation-kit-98001",
+      "product": {
+        "id": 8357286674501,
+        "title": "DuraMax SidePro 10.5 x 2.75 ft. Vinyl Storage Shed with Foundation Kit (98001)",
+        "handle": "duramax-sidepro-10-5-x-2-75-ft-vinyl-storage-shed-with-foundation-kit-98001",
+        "sourceUrl": "https://orders.takimia.com/products/duramax-sidepro-10-5-x-2-75-ft-vinyl-storage-shed-with-foundation-kit-98001",
+        "sourceEvidence": {
+          "offerVariantId": "46118155747397",
+          "formVariantId": "46118155747397",
+          "productId": "8357286674501",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118155747397,
+            "title": "Default Title",
+            "sku": "TAKIMIA-DURAMAX-SIDEPRO-10-5-X-2-75-FT",
+            "price": "346.01",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ecoflow-delta-3-classic-portable-power-station-1024wh-lifepo4-battery-1800w-ac-output-fast-charging-portable-backup-power": {
+      "fetchedAt": "2026-10-24T22:40:22.297Z",
+      "sourceUrl": "https://orders.takimia.com/products/ecoflow-delta-3-classic-portable-power-station-1024wh-lifepo4-battery-1800w-ac-output-fast-charging-portable-backup-power",
+      "product": {
+        "id": 8357286707269,
+        "title": "EcoFlow DELTA 3 Classic Portable Power Station, 1024Wh LiFePO4 Battery, 1800W AC Output, Fast Charging, Portable Backup Power",
+        "handle": "ecoflow-delta-3-classic-portable-power-station-1024wh-lifepo4-battery-1800w-ac-output-fast-charging-portable-backup-power",
+        "sourceUrl": "https://orders.takimia.com/products/ecoflow-delta-3-classic-portable-power-station-1024wh-lifepo4-battery-1800w-ac-output-fast-charging-portable-backup-power",
+        "sourceEvidence": {
+          "offerVariantId": "46118155812933",
+          "formVariantId": "46118155812933",
+          "productId": "8357286707269",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118155812933,
+            "title": "Default Title",
+            "sku": "TAKIMIA-ECOFLOW-DELTA-3-CLASSIC-PORTAB",
+            "price": "355.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ecolight-kayak-trailer-for-one": {
+      "fetchedAt": "2026-10-24T22:40:23.485Z",
+      "sourceUrl": "https://orders.takimia.com/products/ecolight-kayak-trailer-for-one",
+      "product": {
+        "id": 8357286740037,
+        "title": "EcoLight Kayak Trailer for One",
+        "handle": "ecolight-kayak-trailer-for-one",
+        "sourceUrl": "https://orders.takimia.com/products/ecolight-kayak-trailer-for-one",
+        "sourceEvidence": {
+          "offerVariantId": "46118155878469",
+          "formVariantId": "46118155878469",
+          "productId": "8357286740037",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118155878469,
+            "title": "Default Title",
+            "sku": "TAKIMIA-ECOLIGHT-KAYAK-TRAILER-FOR-ONE",
+            "price": "569.70",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ego-power-lm2114-21-inch-brushless-push-lawn-mower-kit": {
+      "fetchedAt": "2026-10-24T22:40:24.726Z",
+      "sourceUrl": "https://orders.takimia.com/products/ego-power-lm2114-21-inch-brushless-push-lawn-mower-kit",
+      "product": {
+        "id": 8357286772805,
+        "title": "EGO POWER+ LM2114 21-Inch Brushless Push Lawn Mower Kit",
+        "handle": "ego-power-lm2114-21-inch-brushless-push-lawn-mower-kit",
+        "sourceUrl": "https://orders.takimia.com/products/ego-power-lm2114-21-inch-brushless-push-lawn-mower-kit",
+        "sourceEvidence": {
+          "offerVariantId": "46118155911237",
+          "formVariantId": "46118155911237",
+          "productId": "8357286772805",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118155911237,
+            "title": "Default Title",
+            "sku": "TAKIMIA-EGO-POWER-LM2114-21-INCH-BRUSH",
+            "price": "267.30",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ego-power-snt2405-24-inch-two-stage-56v-battery-snow-blower-kit-with-two-7-5ah-batteries-and-charger": {
+      "fetchedAt": "2026-10-24T22:40:26.011Z",
+      "sourceUrl": "https://orders.takimia.com/products/ego-power-snt2405-24-inch-two-stage-56v-battery-snow-blower-kit-with-two-7-5ah-batteries-and-charger",
+      "product": {
+        "id": 8357286805573,
+        "title": "EGO Power+ SNT2405 24-Inch Two-Stage 56V Battery Snow Blower Kit with Two 7.5Ah Batteries and Charger",
+        "handle": "ego-power-snt2405-24-inch-two-stage-56v-battery-snow-blower-kit-with-two-7-5ah-batteries-and-charger",
+        "sourceUrl": "https://orders.takimia.com/products/ego-power-snt2405-24-inch-two-stage-56v-battery-snow-blower-kit-with-two-7-5ah-batteries-and-charger",
+        "sourceEvidence": {
+          "offerVariantId": "46118155944005",
+          "formVariantId": "46118155944005",
+          "productId": "8357286805573",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118155944005,
+            "title": "Default Title",
+            "sku": "TAKIMIA-EGO-POWER-SNT2405-24-INCH-TWO-",
+            "price": "475.16",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/gaggia-anima-prestige-super-automatic-espresso-machine-one-touch-cappuccino-latte-macchiato-stainless-steel": {
+      "fetchedAt": "2026-10-24T22:40:27.288Z",
+      "sourceUrl": "https://orders.takimia.com/products/gaggia-anima-prestige-super-automatic-espresso-machine-one-touch-cappuccino-latte-macchiato-stainless-steel",
+      "product": {
+        "id": 8357286838341,
+        "title": "Gaggia Anima Prestige Super-Automatic Espresso Machine – One-Touch Cappuccino & Latte Macchiato, Stainless Steel",
+        "handle": "gaggia-anima-prestige-super-automatic-espresso-machine-one-touch-cappuccino-latte-macchiato-stainless-steel",
+        "sourceUrl": "https://orders.takimia.com/products/gaggia-anima-prestige-super-automatic-espresso-machine-one-touch-cappuccino-latte-macchiato-stainless-steel",
+        "sourceEvidence": {
+          "offerVariantId": "46118155976773",
+          "formVariantId": "46118155976773",
+          "productId": "8357286838341",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118155976773,
+            "title": "Default Title",
+            "sku": "TAKIMIA-GAGGIA-ANIMA-PRESTIGE-SUPER-AU",
+            "price": "329.40",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/gaggia-classic-pro-e24-espresso-machine-semi-automatic-espresso-maker-with-commercial-style-portafilter-steam-wand-and-stainless-steel-design": {
+      "fetchedAt": "2026-10-24T22:40:28.554Z",
+      "sourceUrl": "https://orders.takimia.com/products/gaggia-classic-pro-e24-espresso-machine-semi-automatic-espresso-maker-with-commercial-style-portafilter-steam-wand-and-stainless-steel-design",
+      "product": {
+        "id": 8357286871109,
+        "title": "Gaggia Classic Pro E24 Espresso Machine, Semi-Automatic Espresso Maker with Commercial-Style Portafilter, Steam Wand and Stainless Steel Design",
+        "handle": "gaggia-classic-pro-e24-espresso-machine-semi-automatic-espresso-maker-with-commercial-style-portafilter-steam-wand-and-stainless-steel-design",
+        "sourceUrl": "https://orders.takimia.com/products/gaggia-classic-pro-e24-espresso-machine-semi-automatic-espresso-maker-with-commercial-style-portafilter-steam-wand-and-stainless-steel-design",
+        "sourceEvidence": {
+          "offerVariantId": "46118156009541",
+          "formVariantId": "46118156009541",
+          "productId": "8357286871109",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118156009541,
+            "title": "Default Title",
+            "sku": "TAKIMIA-GAGGIA-CLASSIC-PRO-E24-ESPRESS",
+            "price": "299.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ge-21-9-cu-ft-garage-ready-top-freezer-refrigerator-stainless-steel": {
+      "fetchedAt": "2026-10-24T22:40:29.768Z",
+      "sourceUrl": "https://orders.takimia.com/products/ge-21-9-cu-ft-garage-ready-top-freezer-refrigerator-stainless-steel",
+      "product": {
+        "id": 8357286903877,
+        "title": "GE 21.9 Cu. Ft. Garage-Ready Top-Freezer Refrigerator, Stainless Steel",
+        "handle": "ge-21-9-cu-ft-garage-ready-top-freezer-refrigerator-stainless-steel",
+        "sourceUrl": "https://orders.takimia.com/products/ge-21-9-cu-ft-garage-ready-top-freezer-refrigerator-stainless-steel",
+        "sourceEvidence": {
+          "offerVariantId": "46118156042309",
+          "formVariantId": "46118156042309",
+          "productId": "8357286903877",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118156042309,
+            "title": "Default Title",
+            "sku": "TAKIMIA-GE-21-9-CU-FT-GARAGE-READY-TOP",
+            "price": "334.65",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ge-25-3-cu-ft-side-by-side-refrigerator-with-external-ice-water-stainless-steel": {
+      "fetchedAt": "2026-10-24T22:40:31.024Z",
+      "sourceUrl": "https://orders.takimia.com/products/ge-25-3-cu-ft-side-by-side-refrigerator-with-external-ice-water-stainless-steel",
+      "product": {
+        "id": 8357286936645,
+        "title": "GE 25.3 Cu. Ft. Side-by-Side Refrigerator with External Ice & Water, Stainless Steel",
+        "handle": "ge-25-3-cu-ft-side-by-side-refrigerator-with-external-ice-water-stainless-steel",
+        "sourceUrl": "https://orders.takimia.com/products/ge-25-3-cu-ft-side-by-side-refrigerator-with-external-ice-water-stainless-steel",
+        "sourceEvidence": {
+          "offerVariantId": "46118156075077",
+          "formVariantId": "46118156075077",
+          "productId": "8357286936645",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118156075077,
+            "title": "Default Title",
+            "sku": "TAKIMIA-GE-25-3-CU-FT-SIDE-BY-SIDE-REF",
+            "price": "483.06",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ge-3-8-cu-ft-washer-and-5-9-cu-ft-electric-dryer-laundry-center-diamond-gray": {
+      "fetchedAt": "2026-10-24T22:40:32.276Z",
+      "sourceUrl": "https://orders.takimia.com/products/ge-3-8-cu-ft-washer-and-5-9-cu-ft-electric-dryer-laundry-center-diamond-gray",
+      "product": {
+        "id": 8357286969413,
+        "title": "GE 3.8 Cu. Ft. Washer and 5.9 Cu. Ft. Electric Dryer Laundry Center, Diamond Gray",
+        "handle": "ge-3-8-cu-ft-washer-and-5-9-cu-ft-electric-dryer-laundry-center-diamond-gray",
+        "sourceUrl": "https://orders.takimia.com/products/ge-3-8-cu-ft-washer-and-5-9-cu-ft-electric-dryer-laundry-center-diamond-gray",
+        "sourceEvidence": {
+          "offerVariantId": "46118156107845",
+          "formVariantId": "46118156107845",
+          "productId": "8357286969413",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118156107845,
+            "title": "Default Title",
+            "sku": "TAKIMIA-GE-3-8-CU-FT-WASHER-AND-5-9-CU",
+            "price": "733.32",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ge-4-2-cu-ft-top-load-agitator-washer-and-7-2-cu-ft-electric-dryer-set-gtw335asnww-and-gtd33easkww": {
+      "fetchedAt": "2026-10-24T22:40:33.543Z",
+      "sourceUrl": "https://orders.takimia.com/products/ge-4-2-cu-ft-top-load-agitator-washer-and-7-2-cu-ft-electric-dryer-set-gtw335asnww-and-gtd33easkww",
+      "product": {
+        "id": 8357287002181,
+        "title": "GE 4.2 cu. ft. Top-Load Agitator Washer and 7.2 cu. ft. Electric Dryer Set - GTW335ASNWW and GTD33EASKWW",
+        "handle": "ge-4-2-cu-ft-top-load-agitator-washer-and-7-2-cu-ft-electric-dryer-set-gtw335asnww-and-gtd33easkww",
+        "sourceUrl": "https://orders.takimia.com/products/ge-4-2-cu-ft-top-load-agitator-washer-and-7-2-cu-ft-electric-dryer-set-gtw335asnww-and-gtd33easkww",
+        "sourceEvidence": {
+          "offerVariantId": "46118156140613",
+          "formVariantId": "46118156140613",
+          "productId": "8357287002181",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118156140613,
+            "title": "Default Title",
+            "sku": "TAKIMIA-GE-4-2-CU-FT-TOP-LOAD-AGITATOR",
+            "price": "623.01",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ge-jgbs61rpss-30-in-freestanding-gas-range-4-8-cu-ft-stainless-steel": {
+      "fetchedAt": "2026-10-24T22:40:34.826Z",
+      "sourceUrl": "https://orders.takimia.com/products/ge-jgbs61rpss-30-in-freestanding-gas-range-4-8-cu-ft-stainless-steel",
+      "product": {
+        "id": 8357287034949,
+        "title": "GE JGBS61RPSS 30 in. Freestanding Gas Range, 4.8 cu. ft., Stainless Steel",
+        "handle": "ge-jgbs61rpss-30-in-freestanding-gas-range-4-8-cu-ft-stainless-steel",
+        "sourceUrl": "https://orders.takimia.com/products/ge-jgbs61rpss-30-in-freestanding-gas-range-4-8-cu-ft-stainless-steel",
+        "sourceEvidence": {
+          "offerVariantId": "46118156173381",
+          "formVariantId": "46118156173381",
+          "productId": "8357287034949",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118156173381,
+            "title": "Default Title",
+            "sku": "TAKIMIA-GE-JGBS61RPSS-30-IN-FREESTANDI",
+            "price": "343.82",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/goplus-superfit-2-in-1-folding-under-desk-treadmill-2-25-hp": {
+      "fetchedAt": "2026-10-24T22:40:36.016Z",
+      "sourceUrl": "https://orders.takimia.com/products/goplus-superfit-2-in-1-folding-under-desk-treadmill-2-25-hp",
+      "product": {
+        "id": 8357287100485,
+        "title": "Goplus SuperFit 2-in-1 Folding Under-Desk Treadmill, 2.25 HP",
+        "handle": "goplus-superfit-2-in-1-folding-under-desk-treadmill-2-25-hp",
+        "sourceUrl": "https://orders.takimia.com/products/goplus-superfit-2-in-1-folding-under-desk-treadmill-2-25-hp",
+        "sourceEvidence": {
+          "offerVariantId": "46118156271685",
+          "formVariantId": "46118156271685",
+          "productId": "8357287100485",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118156271685,
+            "title": "Default Title",
+            "sku": "TAKIMIA-GOPLUS-SUPERFIT-2-IN-1-FOLDING",
+            "price": "150.99",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/greenworks-pro-60v-22-inch-cordless-self-propelled-push-lawn-mower": {
+      "fetchedAt": "2026-10-24T22:40:37.264Z",
+      "sourceUrl": "https://orders.takimia.com/products/greenworks-pro-60v-22-inch-cordless-self-propelled-push-lawn-mower",
+      "product": {
+        "id": 8357287133253,
+        "title": "Greenworks Pro 60V 22-Inch Cordless Self-Propelled Push Lawn Mower",
+        "handle": "greenworks-pro-60v-22-inch-cordless-self-propelled-push-lawn-mower",
+        "sourceUrl": "https://orders.takimia.com/products/greenworks-pro-60v-22-inch-cordless-self-propelled-push-lawn-mower",
+        "sourceEvidence": {
+          "offerVariantId": "46118156304453",
+          "formVariantId": "46118156304453",
+          "productId": "8357287133253",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118156304453,
+            "title": "Default Title",
+            "sku": "TAKIMIA-GREENWORKS-PRO-60V-22-INCH-COR",
+            "price": "274.73",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/hamilton-beach-flexbrew-5-in-1-coffee-maker-hot-or-iced-single-serve-pod-or-coffee-grounds-12-cup-coffee-pot-black": {
+      "fetchedAt": "2026-10-24T22:40:38.543Z",
+      "sourceUrl": "https://orders.takimia.com/products/hamilton-beach-flexbrew-5-in-1-coffee-maker-hot-or-iced-single-serve-pod-or-coffee-grounds-12-cup-coffee-pot-black",
+      "product": {
+        "id": 8307677790277,
+        "title": "Hamilton Beach FlexBrew 5-in-1 Coffee Maker, Hot or Iced, Single Serve Pod or Coffee Grounds, 12-Cup Coffee Pot, Black",
+        "handle": "hamilton-beach-flexbrew-5-in-1-coffee-maker-hot-or-iced-single-serve-pod-or-coffee-grounds-12-cup-coffee-pot-black",
+        "sourceUrl": "https://orders.takimia.com/products/hamilton-beach-flexbrew-5-in-1-coffee-maker-hot-or-iced-single-serve-pod-or-coffee-grounds-12-cup-coffee-pot-black",
+        "sourceEvidence": {
+          "offerVariantId": "45885034856517",
+          "formVariantId": "45885034856517",
+          "productId": "8307677790277",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885034856517,
+            "title": "Default Title",
+            "sku": "TAKIMIA-HAMILTON-BEACH-FLEXBREW-5-IN-1",
+            "price": "79.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/handy-home-meridian-8-10-installed-wood-storage-shed-autumn-brown-shingles-60758-5": {
+      "fetchedAt": "2026-10-24T22:40:39.898Z",
+      "sourceUrl": "https://orders.takimia.com/products/handy-home-meridian-8-10-installed-wood-storage-shed-autumn-brown-shingles-60758-5",
+      "product": {
+        "id": 8357287166021,
+        "title": "Handy Home Meridian 8×10 Installed Wood Storage Shed, Autumn Brown Shingles (60758-5)",
+        "handle": "handy-home-meridian-8-10-installed-wood-storage-shed-autumn-brown-shingles-60758-5",
+        "sourceUrl": "https://orders.takimia.com/products/handy-home-meridian-8-10-installed-wood-storage-shed-autumn-brown-shingles-60758-5",
+        "sourceEvidence": {
+          "offerVariantId": "46118157680709",
+          "formVariantId": "46118157680709",
+          "productId": "8357287166021",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118157680709,
+            "title": "Default Title",
+            "sku": "TAKIMIA-HANDY-HOME-MERIDIAN-8-10-INSTA",
+            "price": "822.51",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/honda-hrx217hya-21-inch-200cc-self-propelled-gas-lawn-mower": {
+      "fetchedAt": "2026-10-24T22:40:41.069Z",
+      "sourceUrl": "https://orders.takimia.com/products/honda-hrx217hya-21-inch-200cc-self-propelled-gas-lawn-mower",
+      "product": {
+        "id": 8357287198789,
+        "title": "Honda HRX217HYA 21-Inch 200cc Self-Propelled Gas Lawn Mower",
+        "handle": "honda-hrx217hya-21-inch-200cc-self-propelled-gas-lawn-mower",
+        "sourceUrl": "https://orders.takimia.com/products/honda-hrx217hya-21-inch-200cc-self-propelled-gas-lawn-mower",
+        "sourceEvidence": {
+          "offerVariantId": "46118157713477",
+          "formVariantId": "46118157713477",
+          "productId": "8357287198789",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118157713477,
+            "title": "Default Title",
+            "sku": "TAKIMIA-HONDA-HRX217HYA-21-INCH-200CC-",
+            "price": "416.78",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/honda-hrx217k5vka-21-inch-self-propelled-gas-lawn-mower-187cc": {
+      "fetchedAt": "2026-10-24T22:40:42.288Z",
+      "sourceUrl": "https://orders.takimia.com/products/honda-hrx217k5vka-21-inch-self-propelled-gas-lawn-mower-187cc",
+      "product": {
+        "id": 8357287231557,
+        "title": "Honda HRX217K5VKA 21-Inch Self-Propelled Gas Lawn Mower, 187cc",
+        "handle": "honda-hrx217k5vka-21-inch-self-propelled-gas-lawn-mower-187cc",
+        "sourceUrl": "https://orders.takimia.com/products/honda-hrx217k5vka-21-inch-self-propelled-gas-lawn-mower-187cc",
+        "sourceEvidence": {
+          "offerVariantId": "46118157746245",
+          "formVariantId": "46118157746245",
+          "productId": "8357287231557",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118157746245,
+            "title": "Default Title",
+            "sku": "TAKIMIA-HONDA-HRX217K5VKA-21-INCH-SELF",
+            "price": "385.01",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/husqvarna-ts-354xd-54-inch-riding-lawn-mower-model-w7w55": {
+      "fetchedAt": "2026-10-24T22:40:43.561Z",
+      "sourceUrl": "https://orders.takimia.com/products/husqvarna-ts-354xd-54-inch-riding-lawn-mower-model-w7w55",
+      "product": {
+        "id": 8357287264325,
+        "title": "Husqvarna TS 354XD 54-Inch Riding Lawn Mower - Model W7W55",
+        "handle": "husqvarna-ts-354xd-54-inch-riding-lawn-mower-model-w7w55",
+        "sourceUrl": "https://orders.takimia.com/products/husqvarna-ts-354xd-54-inch-riding-lawn-mower-model-w7w55",
+        "sourceEvidence": {
+          "offerVariantId": "46118157779013",
+          "formVariantId": "46118157779013",
+          "productId": "8357287264325",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118157779013,
+            "title": "Default Title",
+            "sku": "TAKIMIA-HUSQVARNA-TS-354XD-54-INCH-RID",
+            "price": "647.75",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/jackery-explorer-1000-portable-power-station-with-2-solarsaga-100w-panels": {
+      "fetchedAt": "2026-10-24T22:40:44.866Z",
+      "sourceUrl": "https://orders.takimia.com/products/jackery-explorer-1000-portable-power-station-with-2-solarsaga-100w-panels",
+      "product": {
+        "id": 8357287297093,
+        "title": "Jackery Explorer 1000 Portable Power Station with 2 SolarSaga 100W Panels",
+        "handle": "jackery-explorer-1000-portable-power-station-with-2-solarsaga-100w-panels",
+        "sourceUrl": "https://orders.takimia.com/products/jackery-explorer-1000-portable-power-station-with-2-solarsaga-100w-panels",
+        "sourceEvidence": {
+          "offerVariantId": "46118157811781",
+          "formVariantId": "46118157811781",
+          "productId": "8357287297093",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118157811781,
+            "title": "Default Title",
+            "sku": "TAKIMIA-JACKERY-EXPLORER-1000-PORTABLE",
+            "price": "418.45",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/jura-d6-automatic-coffee-machine-espresso-maker-platinum-one-touch-cappuccino": {
+      "fetchedAt": "2026-10-24T22:40:46.122Z",
+      "sourceUrl": "https://orders.takimia.com/products/jura-d6-automatic-coffee-machine-espresso-maker-platinum-one-touch-cappuccino",
+      "product": {
+        "id": 8357287329861,
+        "title": "JURA D6 Automatic Coffee Machine & Espresso Maker – Platinum, One-Touch Cappuccino",
+        "handle": "jura-d6-automatic-coffee-machine-espresso-maker-platinum-one-touch-cappuccino",
+        "sourceUrl": "https://orders.takimia.com/products/jura-d6-automatic-coffee-machine-espresso-maker-platinum-one-touch-cappuccino",
+        "sourceEvidence": {
+          "offerVariantId": "46118157844549",
+          "formVariantId": "46118157844549",
+          "productId": "8357287329861",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118157844549,
+            "title": "Default Title",
+            "sku": "TAKIMIA-JURA-D6-AUTOMATIC-COFFEE-MACHI",
+            "price": "399.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/jura-e8-automatic-specialty-coffee-machine-with-professional-aroma-grinder-1-9l-water-tank-15-bar-pressure": {
+      "fetchedAt": "2026-10-24T22:40:47.327Z",
+      "sourceUrl": "https://orders.takimia.com/products/jura-e8-automatic-specialty-coffee-machine-with-professional-aroma-grinder-1-9l-water-tank-15-bar-pressure",
+      "product": {
+        "id": 8357287362629,
+        "title": "Jura E8 Automatic Specialty Coffee Machine with Professional Aroma Grinder, 1.9L Water Tank, 15-Bar Pressure",
+        "handle": "jura-e8-automatic-specialty-coffee-machine-with-professional-aroma-grinder-1-9l-water-tank-15-bar-pressure",
+        "sourceUrl": "https://orders.takimia.com/products/jura-e8-automatic-specialty-coffee-machine-with-professional-aroma-grinder-1-9l-water-tank-15-bar-pressure",
+        "sourceEvidence": {
+          "offerVariantId": "46118157877317",
+          "formVariantId": "46118157877317",
+          "productId": "8357287362629",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118157877317,
+            "title": "Default Title",
+            "sku": "TAKIMIA-JURA-E8-AUTOMATIC-SPECIALTY-CO",
+            "price": "750.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/jura-j8-twin-automatic-coffee-machine-diamond-black": {
+      "fetchedAt": "2026-10-24T22:40:48.576Z",
+      "sourceUrl": "https://orders.takimia.com/products/jura-j8-twin-automatic-coffee-machine-diamond-black",
+      "product": {
+        "id": 8357287428165,
+        "title": "JURA J8 Twin Automatic Coffee Machine – Diamond Black",
+        "handle": "jura-j8-twin-automatic-coffee-machine-diamond-black",
+        "sourceUrl": "https://orders.takimia.com/products/jura-j8-twin-automatic-coffee-machine-diamond-black",
+        "sourceEvidence": {
+          "offerVariantId": "46118157942853",
+          "formVariantId": "46118157942853",
+          "productId": "8357287428165",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118157942853,
+            "title": "Default Title",
+            "sku": "TAKIMIA-JURA-J8-TWIN-AUTOMATIC-COFFEE-",
+            "price": "1700.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/jura-j8-twin-extra-cleaning-supplies-barista-level-coffee-at-home-with-dual-spouts-aroma-grinder": {
+      "fetchedAt": "2026-10-24T22:40:50.053Z",
+      "sourceUrl": "https://orders.takimia.com/products/jura-j8-twin-extra-cleaning-supplies-barista-level-coffee-at-home-with-dual-spouts-aroma-grinder",
+      "product": {
+        "id": 8357287395397,
+        "title": "Jura J8 Twin + Extra Cleaning Supplies – Barista-Level Coffee at Home with Dual Spouts & Aroma Grinder",
+        "handle": "jura-j8-twin-extra-cleaning-supplies-barista-level-coffee-at-home-with-dual-spouts-aroma-grinder",
+        "sourceUrl": "https://orders.takimia.com/products/jura-j8-twin-extra-cleaning-supplies-barista-level-coffee-at-home-with-dual-spouts-aroma-grinder",
+        "sourceEvidence": {
+          "offerVariantId": "46118157910085",
+          "formVariantId": "46118157910085",
+          "productId": "8357287395397",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118157910085,
+            "title": "Default Title",
+            "sku": "TAKIMIA-JURA-J8-TWIN-EXTRA-CLEANING-SU",
+            "price": "800.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/jura-z10-automatic-coffee-machine-hot-cold-brew-espresso-maker-built-in-p-r-g-grinder-4-3-color-touchscreen": {
+      "fetchedAt": "2026-10-24T22:40:51.136Z",
+      "sourceUrl": "https://orders.takimia.com/products/jura-z10-automatic-coffee-machine-hot-cold-brew-espresso-maker-built-in-p-r-g-grinder-4-3-color-touchscreen",
+      "product": {
+        "id": 8357287460933,
+        "title": "JURA Z10 Automatic Coffee Machine – Hot & Cold Brew Espresso Maker, Built-In P.R.G. Grinder, 4.3\" Color Touchscreen",
+        "handle": "jura-z10-automatic-coffee-machine-hot-cold-brew-espresso-maker-built-in-p-r-g-grinder-4-3-color-touchscreen",
+        "sourceUrl": "https://orders.takimia.com/products/jura-z10-automatic-coffee-machine-hot-cold-brew-espresso-maker-built-in-p-r-g-grinder-4-3-color-touchscreen",
+        "sourceEvidence": {
+          "offerVariantId": "46118157975621",
+          "formVariantId": "46118157975621",
+          "productId": "8357287460933",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118157975621,
+            "title": "Default Title",
+            "sku": "TAKIMIA-JURA-Z10-AUTOMATIC-COFFEE-MACH",
+            "price": "480.96",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/keter-cortina-9-x-7-ft-graphite-outdoor-storage-shed-250950": {
+      "fetchedAt": "2026-10-24T22:40:52.360Z",
+      "sourceUrl": "https://orders.takimia.com/products/keter-cortina-9-x-7-ft-graphite-outdoor-storage-shed-250950",
+      "product": {
+        "id": 8357287526469,
+        "title": "Keter Cortina 9 x 7 ft. Graphite Outdoor Storage Shed (250950)",
+        "handle": "keter-cortina-9-x-7-ft-graphite-outdoor-storage-shed-250950",
+        "sourceUrl": "https://orders.takimia.com/products/keter-cortina-9-x-7-ft-graphite-outdoor-storage-shed-250950",
+        "sourceEvidence": {
+          "offerVariantId": "46118158041157",
+          "formVariantId": "46118158041157",
+          "productId": "8357287526469",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118158041157,
+            "title": "Default Title",
+            "sku": "TAKIMIA-KETER-CORTINA-9-X-7-FT-GRAPHIT",
+            "price": "485.03",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/keter-factor-8-8-ft-resin-outdoor-storage-shed-taupe-brown-213563": {
+      "fetchedAt": "2026-10-24T22:40:53.611Z",
+      "sourceUrl": "https://orders.takimia.com/products/keter-factor-8-8-ft-resin-outdoor-storage-shed-taupe-brown-213563",
+      "product": {
+        "id": 8357287559237,
+        "title": "Keter Factor 8×8 ft. Resin Outdoor Storage Shed, Taupe-Brown (213563)",
+        "handle": "keter-factor-8-8-ft-resin-outdoor-storage-shed-taupe-brown-213563",
+        "sourceUrl": "https://orders.takimia.com/products/keter-factor-8-8-ft-resin-outdoor-storage-shed-taupe-brown-213563",
+        "sourceEvidence": {
+          "offerVariantId": "46118158106693",
+          "formVariantId": "46118158106693",
+          "productId": "8357287559237",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118158106693,
+            "title": "Default Title",
+            "sku": "TAKIMIA-KETER-FACTOR-8-8-FT-RESIN-OUTD",
+            "price": "509.21",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/keurig-k-duo-essentials-hot-and-iced-single-serve-k-cup-pod-coffee-maker-and-carafe-moonlight-grey": {
+      "fetchedAt": "2026-10-24T22:40:54.830Z",
+      "sourceUrl": "https://orders.takimia.com/products/keurig-k-duo-essentials-hot-and-iced-single-serve-k-cup-pod-coffee-maker-and-carafe-moonlight-grey",
+      "product": {
+        "id": 8307677823045,
+        "title": "Keurig K-Duo Essentials Hot and Iced Single-Serve K-Cup Pod Coffee Maker and Carafe - Moonlight Grey",
+        "handle": "keurig-k-duo-essentials-hot-and-iced-single-serve-k-cup-pod-coffee-maker-and-carafe-moonlight-grey",
+        "sourceUrl": "https://orders.takimia.com/products/keurig-k-duo-essentials-hot-and-iced-single-serve-k-cup-pod-coffee-maker-and-carafe-moonlight-grey",
+        "sourceEvidence": {
+          "offerVariantId": "45885034889285",
+          "formVariantId": "45885034889285",
+          "productId": "8307677823045",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885034889285,
+            "title": "Default Title",
+            "sku": "TAKIMIA-KEURIG-K-DUO-ESSENTIALS-HOT-AN",
+            "price": "77.40",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/keurig-k-elite-single-serve-k-cup-pod-coffee-maker-brushed-slate": {
+      "fetchedAt": "2026-10-24T22:40:56.119Z",
+      "sourceUrl": "https://orders.takimia.com/products/keurig-k-elite-single-serve-k-cup-pod-coffee-maker-brushed-slate",
+      "product": {
+        "id": 8307677855813,
+        "title": "Keurig K-Elite Single-Serve K-Cup Pod Coffee Maker - Brushed Slate",
+        "handle": "keurig-k-elite-single-serve-k-cup-pod-coffee-maker-brushed-slate",
+        "sourceUrl": "https://orders.takimia.com/products/keurig-k-elite-single-serve-k-cup-pod-coffee-maker-brushed-slate",
+        "sourceEvidence": {
+          "offerVariantId": "45885034922053",
+          "formVariantId": "45885034922053",
+          "productId": "8307677855813",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885034922053,
+            "title": "Default Title",
+            "sku": "TAKIMIA-KEURIG-K-ELITE-SINGLE-SERVE-K-",
+            "price": "110.99",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/keurig-k-express-essentials-single-serve-k-cup-pod-coffee-maker-black": {
+      "fetchedAt": "2026-10-24T22:40:57.368Z",
+      "sourceUrl": "https://orders.takimia.com/products/keurig-k-express-essentials-single-serve-k-cup-pod-coffee-maker-black",
+      "product": {
+        "id": 8307677888581,
+        "title": "Keurig K-Express Essentials Single Serve K-Cup Pod Coffee Maker, Black",
+        "handle": "keurig-k-express-essentials-single-serve-k-cup-pod-coffee-maker-black",
+        "sourceUrl": "https://orders.takimia.com/products/keurig-k-express-essentials-single-serve-k-cup-pod-coffee-maker-black",
+        "sourceEvidence": {
+          "offerVariantId": "45885034954821",
+          "formVariantId": "45885034954821",
+          "productId": "8307677888581",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885034954821,
+            "title": "Default Title",
+            "sku": "TAKIMIA-KEURIG-K-EXPRESS-ESSENTIALS-SI",
+            "price": "63.99",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/keurig-k-mini-single-serve-k-cup-pod-coffee-maker-warm-stone": {
+      "fetchedAt": "2026-10-24T22:40:58.581Z",
+      "sourceUrl": "https://orders.takimia.com/products/keurig-k-mini-single-serve-k-cup-pod-coffee-maker-warm-stone",
+      "product": {
+        "id": 8307677921349,
+        "title": "Keurig K-Mini Single-Serve K-Cup Pod Coffee Maker - Warm Stone",
+        "handle": "keurig-k-mini-single-serve-k-cup-pod-coffee-maker-warm-stone",
+        "sourceUrl": "https://orders.takimia.com/products/keurig-k-mini-single-serve-k-cup-pod-coffee-maker-warm-stone",
+        "sourceEvidence": {
+          "offerVariantId": "45885034987589",
+          "formVariantId": "45885034987589",
+          "productId": "8307677921349",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885034987589,
+            "title": "Default Title",
+            "sku": "TAKIMIA-KEURIG-K-MINI-SINGLE-SERVE-K-C",
+            "price": "47.40",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/lavazza-black-ink-desea-pod-coffee-machine": {
+      "fetchedAt": "2026-10-24T22:40:59.936Z",
+      "sourceUrl": "https://orders.takimia.com/products/lavazza-black-ink-desea-pod-coffee-machine",
+      "product": {
+        "id": 8357287592005,
+        "title": "Lavazza Black Ink Desea Pod Coffee Machine",
+        "handle": "lavazza-black-ink-desea-pod-coffee-machine",
+        "sourceUrl": "https://orders.takimia.com/products/lavazza-black-ink-desea-pod-coffee-machine",
+        "sourceEvidence": {
+          "offerVariantId": "46118158139461",
+          "formVariantId": "46118158139461",
+          "productId": "8357287592005",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118158139461,
+            "title": "Default Title",
+            "sku": "TAKIMIA-LAVAZZA-BLACK-INK-DESEA-POD-CO",
+            "price": "220.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/lg-29-5-cu-ft-4-door-smart-french-door-refrigerator-stainless-steel": {
+      "fetchedAt": "2026-10-24T22:41:01.077Z",
+      "sourceUrl": "https://orders.takimia.com/products/lg-29-5-cu-ft-4-door-smart-french-door-refrigerator-stainless-steel",
+      "product": {
+        "id": 8357287624773,
+        "title": "LG 29.5 Cu. Ft. 4-Door Smart French Door Refrigerator, Stainless Steel",
+        "handle": "lg-29-5-cu-ft-4-door-smart-french-door-refrigerator-stainless-steel",
+        "sourceUrl": "https://orders.takimia.com/products/lg-29-5-cu-ft-4-door-smart-french-door-refrigerator-stainless-steel",
+        "sourceEvidence": {
+          "offerVariantId": "46118158958661",
+          "formVariantId": "46118158958661",
+          "productId": "8357287624773",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118158958661,
+            "title": "Default Title",
+            "sku": "TAKIMIA-LG-29-5-CU-FT-4-DOOR-SMART-FRE",
+            "price": "558.71",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/lg-wm3700hva-4-5-cu-ft-smart-front-load-washer-with-steam-6motion-graphite-steel": {
+      "fetchedAt": "2026-10-24T22:41:02.383Z",
+      "sourceUrl": "https://orders.takimia.com/products/lg-wm3700hva-4-5-cu-ft-smart-front-load-washer-with-steam-6motion-graphite-steel",
+      "product": {
+        "id": 8357287657541,
+        "title": "LG WM3700HVA 4.5 cu. ft. Smart Front-Load Washer with Steam, 6Motion, Graphite Steel",
+        "handle": "lg-wm3700hva-4-5-cu-ft-smart-front-load-washer-with-steam-6motion-graphite-steel",
+        "sourceUrl": "https://orders.takimia.com/products/lg-wm3700hva-4-5-cu-ft-smart-front-load-washer-with-steam-6motion-graphite-steel",
+        "sourceEvidence": {
+          "offerVariantId": "46118158991429",
+          "formVariantId": "46118158991429",
+          "productId": "8357287657541",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118158991429,
+            "title": "Default Title",
+            "sku": "TAKIMIA-LG-WM3700HVA-4-5-CU-FT-SMART-F",
+            "price": "342.99",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/lg-wm4200hwa-5-0-cu-ft-smart-stackable-front-load-washer-with-steam-white": {
+      "fetchedAt": "2026-10-24T22:41:03.647Z",
+      "sourceUrl": "https://orders.takimia.com/products/lg-wm4200hwa-5-0-cu-ft-smart-stackable-front-load-washer-with-steam-white",
+      "product": {
+        "id": 8357287723077,
+        "title": "LG WM4200HWA 5.0 cu. ft. Smart Stackable Front-Load Washer with Steam - White",
+        "handle": "lg-wm4200hwa-5-0-cu-ft-smart-stackable-front-load-washer-with-steam-white",
+        "sourceUrl": "https://orders.takimia.com/products/lg-wm4200hwa-5-0-cu-ft-smart-stackable-front-load-washer-with-steam-white",
+        "sourceEvidence": {
+          "offerVariantId": "46118159056965",
+          "formVariantId": "46118159056965",
+          "productId": "8357287723077",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118159056965,
+            "title": "Default Title",
+            "sku": "TAKIMIA-LG-WM4200HWA-5-0-CU-FT-SMART-S",
+            "price": "363.57",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/lg-wt7400cw-5-5-cu-ft-smart-top-load-washer-with-turbowash3d-alpine-white": {
+      "fetchedAt": "2026-10-24T22:41:04.891Z",
+      "sourceUrl": "https://orders.takimia.com/products/lg-wt7400cw-5-5-cu-ft-smart-top-load-washer-with-turbowash3d-alpine-white",
+      "product": {
+        "id": 8357287788613,
+        "title": "LG WT7400CW 5.5 cu. ft. Smart Top-Load Washer with TurboWash3D - Alpine White",
+        "handle": "lg-wt7400cw-5-5-cu-ft-smart-top-load-washer-with-turbowash3d-alpine-white",
+        "sourceUrl": "https://orders.takimia.com/products/lg-wt7400cw-5-5-cu-ft-smart-top-load-washer-with-turbowash3d-alpine-white",
+        "sourceEvidence": {
+          "offerVariantId": "46118159122501",
+          "formVariantId": "46118159122501",
+          "productId": "8357287788613",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118159122501,
+            "title": "Default Title",
+            "sku": "TAKIMIA-LG-WT7400CW-5-5-CU-FT-SMART-TO",
+            "price": "294.97",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/lifetime-8-ft-20-ft-outdoor-storage-shed-desert-sand-60120": {
+      "fetchedAt": "2026-10-24T22:41:06.310Z",
+      "sourceUrl": "https://orders.takimia.com/products/lifetime-8-ft-20-ft-outdoor-storage-shed-desert-sand-60120",
+      "product": {
+        "id": 8357287821381,
+        "title": "Lifetime 8 ft. × 20 ft. Outdoor Storage Shed, Desert Sand (60120)",
+        "handle": "lifetime-8-ft-20-ft-outdoor-storage-shed-desert-sand-60120",
+        "sourceUrl": "https://orders.takimia.com/products/lifetime-8-ft-20-ft-outdoor-storage-shed-desert-sand-60120",
+        "sourceEvidence": {
+          "offerVariantId": "46118159155269",
+          "formVariantId": "46118159155269",
+          "productId": "8357287821381",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118159155269,
+            "title": "Default Title",
+            "sku": "TAKIMIA-LIFETIME-8-FT-20-FT-OUTDOOR-ST",
+            "price": "480.19",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/maytag-4-5-cu-ft-front-load-washer-with-steam-and-extra-power-volcano-black": {
+      "fetchedAt": "2026-10-24T22:41:07.421Z",
+      "sourceUrl": "https://orders.takimia.com/products/maytag-4-5-cu-ft-front-load-washer-with-steam-and-extra-power-volcano-black",
+      "product": {
+        "id": 8357287854149,
+        "title": "Maytag 4.5 cu. ft. Front-Load Washer with Steam and Extra Power - Volcano Black",
+        "handle": "maytag-4-5-cu-ft-front-load-washer-with-steam-and-extra-power-volcano-black",
+        "sourceUrl": "https://orders.takimia.com/products/maytag-4-5-cu-ft-front-load-washer-with-steam-and-extra-power-volcano-black",
+        "sourceEvidence": {
+          "offerVariantId": "46118159188037",
+          "formVariantId": "46118159188037",
+          "productId": "8357287854149",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118159188037,
+            "title": "Default Title",
+            "sku": "TAKIMIA-MAYTAG-4-5-CU-FT-FRONT-LOAD-WA",
+            "price": "500.77",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/microsoft-xbox-series-x-1tb-all-digital-edition-console-white-brand-new-controller-cables-included": {
+      "fetchedAt": "2026-10-24T22:41:08.825Z",
+      "sourceUrl": "https://orders.takimia.com/products/microsoft-xbox-series-x-1tb-all-digital-edition-console-white-brand-new-controller-cables-included",
+      "product": {
+        "id": 8357287886917,
+        "title": "Microsoft Xbox Series X 1TB All-Digital Edition Console – White, Brand New, Controller & Cables Included",
+        "handle": "microsoft-xbox-series-x-1tb-all-digital-edition-console-white-brand-new-controller-cables-included",
+        "sourceUrl": "https://orders.takimia.com/products/microsoft-xbox-series-x-1tb-all-digital-edition-console-white-brand-new-controller-cables-included",
+        "sourceEvidence": {
+          "offerVariantId": "46118159220805",
+          "formVariantId": "46118159220805",
+          "productId": "8357287886917",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118159220805,
+            "title": "Default Title",
+            "sku": "TAKIMIA-MICROSOFT-XBOX-SERIES-X-1TB-AL",
+            "price": "247.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/microsoft-xbox-series-x-1tb-gaming-console-black": {
+      "fetchedAt": "2026-10-24T22:41:09.881Z",
+      "sourceUrl": "https://orders.takimia.com/products/microsoft-xbox-series-x-1tb-gaming-console-black",
+      "product": {
+        "id": 8357287919685,
+        "title": "Microsoft Xbox Series X 1TB Gaming Console – Black",
+        "handle": "microsoft-xbox-series-x-1tb-gaming-console-black",
+        "sourceUrl": "https://orders.takimia.com/products/microsoft-xbox-series-x-1tb-gaming-console-black",
+        "sourceEvidence": {
+          "offerVariantId": "46118159253573",
+          "formVariantId": "46118159253573",
+          "productId": "8357287919685",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118159253573,
+            "title": "Default Title",
+            "sku": "TAKIMIA-MICROSOFT-XBOX-SERIES-X-1TB-GA",
+            "price": "247.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/mototec-mud-monster-kids-electric-48v-1000w-go-kart-full-suspension-blue": {
+      "fetchedAt": "2026-10-24T22:41:11.120Z",
+      "sourceUrl": "https://orders.takimia.com/products/mototec-mud-monster-kids-electric-48v-1000w-go-kart-full-suspension-blue",
+      "product": {
+        "id": 8357287952453,
+        "title": "MotoTec Mud Monster Kids Electric 48v 1000w Go Kart Full Suspension Blue",
+        "handle": "mototec-mud-monster-kids-electric-48v-1000w-go-kart-full-suspension-blue",
+        "sourceUrl": "https://orders.takimia.com/products/mototec-mud-monster-kids-electric-48v-1000w-go-kart-full-suspension-blue",
+        "sourceEvidence": {
+          "offerVariantId": "46118159286341",
+          "formVariantId": "46118159286341",
+          "productId": "8357287952453",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118159286341,
+            "title": "Default Title",
+            "sku": "TAKIMIA-MOTOTEC-MUD-MONSTER-KIDS-ELECT",
+            "price": "400.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/mototec-mud-monster-kids-electric-48v-1000w-go-kart-full-suspension-green": {
+      "fetchedAt": "2026-10-24T22:41:12.382Z",
+      "sourceUrl": "https://orders.takimia.com/products/mototec-mud-monster-kids-electric-48v-1000w-go-kart-full-suspension-green",
+      "product": {
+        "id": 8357287985221,
+        "title": "MotoTec Mud Monster Kids Electric 48v 1000w Go Kart Full Suspension Green",
+        "handle": "mototec-mud-monster-kids-electric-48v-1000w-go-kart-full-suspension-green",
+        "sourceUrl": "https://orders.takimia.com/products/mototec-mud-monster-kids-electric-48v-1000w-go-kart-full-suspension-green",
+        "sourceEvidence": {
+          "offerVariantId": "46118159319109",
+          "formVariantId": "46118159319109",
+          "productId": "8357287985221",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118159319109,
+            "title": "Default Title",
+            "sku": "TAKIMIA-MOTOTEC-MUD-MONSTER-KIDS-ELECT",
+            "price": "400.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/mototec-mud-monster-kids-electric-48v-1000w-go-kart-full-suspension-red": {
+      "fetchedAt": "2026-10-24T22:41:13.757Z",
+      "sourceUrl": "https://orders.takimia.com/products/mototec-mud-monster-kids-electric-48v-1000w-go-kart-full-suspension-red",
+      "product": {
+        "id": 8357288017989,
+        "title": "MotoTec Mud Monster Kids Electric 48v 1000w Go Kart Full Suspension Red",
+        "handle": "mototec-mud-monster-kids-electric-48v-1000w-go-kart-full-suspension-red",
+        "sourceUrl": "https://orders.takimia.com/products/mototec-mud-monster-kids-electric-48v-1000w-go-kart-full-suspension-red",
+        "sourceEvidence": {
+          "offerVariantId": "46118159351877",
+          "formVariantId": "46118159351877",
+          "productId": "8357288017989",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118159351877,
+            "title": "Default Title",
+            "sku": "TAKIMIA-MOTOTEC-MUD-MONSTER-KIDS-ELECT",
+            "price": "400.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/mototec-mud-monster-xl-212cc-2-seat-full-suspension-go-kart": {
+      "fetchedAt": "2026-10-24T22:41:14.874Z",
+      "sourceUrl": "https://orders.takimia.com/products/mototec-mud-monster-xl-212cc-2-seat-full-suspension-go-kart",
+      "product": {
+        "id": 8357288116293,
+        "title": "MotoTec Mud Monster XL 212cc 2-Seat Full-Suspension Go-Kart",
+        "handle": "mototec-mud-monster-xl-212cc-2-seat-full-suspension-go-kart",
+        "sourceUrl": "https://orders.takimia.com/products/mototec-mud-monster-xl-212cc-2-seat-full-suspension-go-kart",
+        "sourceEvidence": {
+          "offerVariantId": "46118159482949",
+          "formVariantId": "46118159482949",
+          "productId": "8357288116293",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118159482949,
+            "title": "Default Title",
+            "sku": "TAKIMIA-MOTOTEC-MUD-MONSTER-XL-212CC-2",
+            "price": "520.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/mototec-mud-monster-xl-212cc-2-seat-gas-go-kart-full-suspension-green": {
+      "fetchedAt": "2026-10-24T22:41:16.117Z",
+      "sourceUrl": "https://orders.takimia.com/products/mototec-mud-monster-xl-212cc-2-seat-gas-go-kart-full-suspension-green",
+      "product": {
+        "id": 8357288050757,
+        "title": "MotoTec Mud Monster XL 212cc 2 Seat Gas Go Kart - Full Suspension - Green",
+        "handle": "mototec-mud-monster-xl-212cc-2-seat-gas-go-kart-full-suspension-green",
+        "sourceUrl": "https://orders.takimia.com/products/mototec-mud-monster-xl-212cc-2-seat-gas-go-kart-full-suspension-green",
+        "sourceEvidence": {
+          "offerVariantId": "46118159384645",
+          "formVariantId": "46118159384645",
+          "productId": "8357288050757",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118159384645,
+            "title": "Default Title",
+            "sku": "TAKIMIA-MOTOTEC-MUD-MONSTER-XL-212CC-2",
+            "price": "500.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/mototec-xl-2000w-electric-go-kart-full-suspension": {
+      "fetchedAt": "2026-10-24T22:41:17.417Z",
+      "sourceUrl": "https://orders.takimia.com/products/mototec-xl-2000w-electric-go-kart-full-suspension",
+      "product": {
+        "id": 8357288149061,
+        "title": "MotoTec XL 2000w Electric Go Kart Full Suspension",
+        "handle": "mototec-xl-2000w-electric-go-kart-full-suspension",
+        "sourceUrl": "https://orders.takimia.com/products/mototec-xl-2000w-electric-go-kart-full-suspension",
+        "sourceEvidence": {
+          "offerVariantId": "46118159581253",
+          "formVariantId": "46118159581253",
+          "productId": "8357288149061",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118159581253,
+            "title": "Default Title",
+            "sku": "TAKIMIA-MOTOTEC-XL-2000W-ELECTRIC-GO-K",
+            "price": "500.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/msi-claw-8-gaming-console-amd-z2-extreme-24gb-1tb-8-120hz-handheld-gaming-pc": {
+      "fetchedAt": "2026-10-24T22:41:18.650Z",
+      "sourceUrl": "https://orders.takimia.com/products/msi-claw-8-gaming-console-amd-z2-extreme-24gb-1tb-8-120hz-handheld-gaming-pc",
+      "product": {
+        "id": 8357288181829,
+        "title": "MSI CLAW 8 Gaming Console AMD Z2 Extreme 24GB+1TB 8\" 120Hz Handheld Gaming PC",
+        "handle": "msi-claw-8-gaming-console-amd-z2-extreme-24gb-1tb-8-120hz-handheld-gaming-pc",
+        "sourceUrl": "https://orders.takimia.com/products/msi-claw-8-gaming-console-amd-z2-extreme-24gb-1tb-8-120hz-handheld-gaming-pc",
+        "sourceEvidence": {
+          "offerVariantId": "46118159679557",
+          "formVariantId": "46118159679557",
+          "productId": "8357288181829",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118159679557,
+            "title": "Default Title",
+            "sku": "TAKIMIA-MSI-CLAW-8-GAMING-CONSOLE-AMD-",
+            "price": "322.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/msi-geforce-rtx-5090-gaming-trio-oc-32gb-gddr7-graphics-card": {
+      "fetchedAt": "2026-10-24T22:41:19.917Z",
+      "sourceUrl": "https://orders.takimia.com/products/msi-geforce-rtx-5090-gaming-trio-oc-32gb-gddr7-graphics-card",
+      "product": {
+        "id": 8357288247365,
+        "title": "MSI GeForce RTX 5090 Gaming Trio OC 32GB GDDR7 Graphics Card",
+        "handle": "msi-geforce-rtx-5090-gaming-trio-oc-32gb-gddr7-graphics-card",
+        "sourceUrl": "https://orders.takimia.com/products/msi-geforce-rtx-5090-gaming-trio-oc-32gb-gddr7-graphics-card",
+        "sourceEvidence": {
+          "offerVariantId": "46118159745093",
+          "formVariantId": "46118159745093",
+          "productId": "8357288247365",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118159745093,
+            "title": "Default Title",
+            "sku": "TAKIMIA-MSI-GEFORCE-RTX-5090-GAMING-TR",
+            "price": "1899.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/nespresso-vertuo-pop-coffee-and-espresso-maker-by-de-longhi-with-milk-frother-liquorice-black": {
+      "fetchedAt": "2026-10-24T22:41:21.147Z",
+      "sourceUrl": "https://orders.takimia.com/products/nespresso-vertuo-pop-coffee-and-espresso-maker-by-de-longhi-with-milk-frother-liquorice-black",
+      "product": {
+        "id": 8307677954117,
+        "title": "Nespresso Vertuo Pop+ Coffee and Espresso Maker by De'Longhi with Milk Frother, Liquorice Black",
+        "handle": "nespresso-vertuo-pop-coffee-and-espresso-maker-by-de-longhi-with-milk-frother-liquorice-black",
+        "sourceUrl": "https://orders.takimia.com/products/nespresso-vertuo-pop-coffee-and-espresso-maker-by-de-longhi-with-milk-frother-liquorice-black",
+        "sourceEvidence": {
+          "offerVariantId": "45885035020357",
+          "formVariantId": "45885035020357",
+          "productId": "8307677954117",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885035020357,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NESPRESSO-VERTUO-POP-COFFEE-AN",
+            "price": "99.99",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/new-asus-rog-xbox-ally-amd-ryzen-z2-a-16gb-ram-512gb-white-rc73ya-xb-ally-z2a-16": {
+      "fetchedAt": "2026-10-24T22:41:22.396Z",
+      "sourceUrl": "https://orders.takimia.com/products/new-asus-rog-xbox-ally-amd-ryzen-z2-a-16gb-ram-512gb-white-rc73ya-xb-ally-z2a-16",
+      "product": {
+        "id": 8357288280133,
+        "title": "New Asus ROG XBOX Ally AMD Ryzen Z2 A 16GB RAM 512GB White RC73YA-XB_ALLY.Z2A.16",
+        "handle": "new-asus-rog-xbox-ally-amd-ryzen-z2-a-16gb-ram-512gb-white-rc73ya-xb-ally-z2a-16",
+        "sourceUrl": "https://orders.takimia.com/products/new-asus-rog-xbox-ally-amd-ryzen-z2-a-16gb-ram-512gb-white-rc73ya-xb-ally-z2a-16",
+        "sourceEvidence": {
+          "offerVariantId": "46118159810629",
+          "formVariantId": "46118159810629",
+          "productId": "8357288280133",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118159810629,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NEW-ASUS-ROG-XBOX-ALLY-AMD-RYZ",
+            "price": "285.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/new-sony-playstation-5-disc-slim-version-ps5-console-marvel-s-spider-man-2-limited-bundle": {
+      "fetchedAt": "2026-10-24T22:41:23.645Z",
+      "sourceUrl": "https://orders.takimia.com/products/new-sony-playstation-5-disc-slim-version-ps5-console-marvel-s-spider-man-2-limited-bundle",
+      "product": {
+        "id": 8357288312901,
+        "title": "New Sony PlayStation 5 Disc Slim Version PS5 Console - Marvel’s Spider-Man 2 Limited Bundle",
+        "handle": "new-sony-playstation-5-disc-slim-version-ps5-console-marvel-s-spider-man-2-limited-bundle",
+        "sourceUrl": "https://orders.takimia.com/products/new-sony-playstation-5-disc-slim-version-ps5-console-marvel-s-spider-man-2-limited-bundle",
+        "sourceEvidence": {
+          "offerVariantId": "46118159843397",
+          "formVariantId": "46118159843397",
+          "productId": "8357288312901",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118159843397,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NEW-SONY-PLAYSTATION-5-DISC-SL",
+            "price": "255.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ninja-autobarista-fully-automatic-espresso-machine-and-frother-10-drink-presets-built-in-grinder-stainless-steel": {
+      "fetchedAt": "2026-10-24T22:41:24.925Z",
+      "sourceUrl": "https://orders.takimia.com/products/ninja-autobarista-fully-automatic-espresso-machine-and-frother-10-drink-presets-built-in-grinder-stainless-steel",
+      "product": {
+        "id": 8307677986885,
+        "title": "Ninja AutoBarista Fully Automatic Espresso Machine and Frother, 10 Drink Presets, Built-In Grinder - Stainless Steel",
+        "handle": "ninja-autobarista-fully-automatic-espresso-machine-and-frother-10-drink-presets-built-in-grinder-stainless-steel",
+        "sourceUrl": "https://orders.takimia.com/products/ninja-autobarista-fully-automatic-espresso-machine-and-frother-10-drink-presets-built-in-grinder-stainless-steel",
+        "sourceEvidence": {
+          "offerVariantId": "45885035053125",
+          "formVariantId": "45885035053125",
+          "productId": "8307677986885",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885035053125,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NINJA-AUTOBARISTA-FULLY-AUTOMA",
+            "price": "539.99",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ninja-espresso-and-coffee-barista-system-single-serve-and-nespresso-with-12-cup-carafe-black": {
+      "fetchedAt": "2026-10-24T22:41:26.166Z",
+      "sourceUrl": "https://orders.takimia.com/products/ninja-espresso-and-coffee-barista-system-single-serve-and-nespresso-with-12-cup-carafe-black",
+      "product": {
+        "id": 8307678085189,
+        "title": "Ninja Espresso and Coffee Barista System, Single Serve and Nespresso, with 12-Cup Carafe - Black",
+        "handle": "ninja-espresso-and-coffee-barista-system-single-serve-and-nespresso-with-12-cup-carafe-black",
+        "sourceUrl": "https://orders.takimia.com/products/ninja-espresso-and-coffee-barista-system-single-serve-and-nespresso-with-12-cup-carafe-black",
+        "sourceEvidence": {
+          "offerVariantId": "45885035151429",
+          "formVariantId": "45885035151429",
+          "productId": "8307678085189",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885035151429,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NINJA-ESPRESSO-AND-COFFEE-BARI",
+            "price": "167.99",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ninja-coffee-12-cup-coffee-brewer-silver": {
+      "fetchedAt": "2026-10-24T22:41:27.393Z",
+      "sourceUrl": "https://orders.takimia.com/products/ninja-coffee-12-cup-coffee-brewer-silver",
+      "product": {
+        "id": 8307678019653,
+        "title": "Ninja Coffee 12-Cup Coffee Brewer - Silver",
+        "handle": "ninja-coffee-12-cup-coffee-brewer-silver",
+        "sourceUrl": "https://orders.takimia.com/products/ninja-coffee-12-cup-coffee-brewer-silver",
+        "sourceEvidence": {
+          "offerVariantId": "45885035085893",
+          "formVariantId": "45885035085893",
+          "productId": "8307678019653",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885035085893,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NINJA-COFFEE-12-CUP-COFFEE-BRE",
+            "price": "89.99",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ninja-dualbrew-pro-12-cup-specialty-coffee-system-with-thermal-carafe-k-cup-compatible-hot-water-system-and-frother-black-silver": {
+      "fetchedAt": "2026-10-24T22:41:28.666Z",
+      "sourceUrl": "https://orders.takimia.com/products/ninja-dualbrew-pro-12-cup-specialty-coffee-system-with-thermal-carafe-k-cup-compatible-hot-water-system-and-frother-black-silver",
+      "product": {
+        "id": 8307678052421,
+        "title": "Ninja DualBrew PRO 12-Cup Specialty Coffee System with Thermal Carafe, K-Cup Compatible, Hot Water System and Frother - Black/Silver",
+        "handle": "ninja-dualbrew-pro-12-cup-specialty-coffee-system-with-thermal-carafe-k-cup-compatible-hot-water-system-and-frother-black-silver",
+        "sourceUrl": "https://orders.takimia.com/products/ninja-dualbrew-pro-12-cup-specialty-coffee-system-with-thermal-carafe-k-cup-compatible-hot-water-system-and-frother-black-silver",
+        "sourceEvidence": {
+          "offerVariantId": "45885035118661",
+          "formVariantId": "45885035118661",
+          "productId": "8307678052421",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885035118661,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NINJA-DUALBREW-PRO-12-CUP-SPEC",
+            "price": "155.99",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ninja-hot-and-iced-xl-coffee-maker-with-rapid-cold-brew-12-cup-drip-coffee-maker-and-single-serve-brewing-black": {
+      "fetchedAt": "2026-10-24T22:41:29.925Z",
+      "sourceUrl": "https://orders.takimia.com/products/ninja-hot-and-iced-xl-coffee-maker-with-rapid-cold-brew-12-cup-drip-coffee-maker-and-single-serve-brewing-black",
+      "product": {
+        "id": 8307678117957,
+        "title": "Ninja Hot and Iced XL Coffee Maker with Rapid Cold Brew, 12-Cup Drip Coffee Maker and Single-Serve Brewing - Black",
+        "handle": "ninja-hot-and-iced-xl-coffee-maker-with-rapid-cold-brew-12-cup-drip-coffee-maker-and-single-serve-brewing-black",
+        "sourceUrl": "https://orders.takimia.com/products/ninja-hot-and-iced-xl-coffee-maker-with-rapid-cold-brew-12-cup-drip-coffee-maker-and-single-serve-brewing-black",
+        "sourceEvidence": {
+          "offerVariantId": "45885035184197",
+          "formVariantId": "45885035184197",
+          "productId": "8307678117957",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885035184197,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NINJA-HOT-AND-ICED-XL-COFFEE-M",
+            "price": "83.99",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ninja-luxe-caf-premier-series-3-in-1-espresso-coffee-and-cold-brew-machine-with-grinder-scale-and-hands-free-frother-stainless-steel": {
+      "fetchedAt": "2026-10-24T22:41:31.171Z",
+      "sourceUrl": "https://orders.takimia.com/products/ninja-luxe-caf-premier-series-3-in-1-espresso-coffee-and-cold-brew-machine-with-grinder-scale-and-hands-free-frother-stainless-steel",
+      "product": {
+        "id": 8307678150725,
+        "title": "Ninja Luxe Café Premier Series 3-in-1 Espresso, Coffee and Cold Brew Machine with Grinder, Scale and Hands-Free Frother - Stainless Steel",
+        "handle": "ninja-luxe-caf-premier-series-3-in-1-espresso-coffee-and-cold-brew-machine-with-grinder-scale-and-hands-free-frother-stainless-steel",
+        "sourceUrl": "https://orders.takimia.com/products/ninja-luxe-caf-premier-series-3-in-1-espresso-coffee-and-cold-brew-machine-with-grinder-scale-and-hands-free-frother-stainless-steel",
+        "sourceEvidence": {
+          "offerVariantId": "45885035216965",
+          "formVariantId": "45885035216965",
+          "productId": "8307678150725",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885035216965,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NINJA-LUXE-CAF-PREMIER-SERIES-",
+            "price": "359.99",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ninja-pods-and-grounds-specialty-single-serve-iced-coffee-maker-k-cup-pod-compatible-with-foldaway-milk-frother-stone": {
+      "fetchedAt": "2026-10-24T22:41:32.413Z",
+      "sourceUrl": "https://orders.takimia.com/products/ninja-pods-and-grounds-specialty-single-serve-iced-coffee-maker-k-cup-pod-compatible-with-foldaway-milk-frother-stone",
+      "product": {
+        "id": 8307678183493,
+        "title": "Ninja Pods and Grounds Specialty Single-Serve Iced Coffee Maker, K-Cup Pod Compatible with Foldaway Milk Frother - Stone",
+        "handle": "ninja-pods-and-grounds-specialty-single-serve-iced-coffee-maker-k-cup-pod-compatible-with-foldaway-milk-frother-stone",
+        "sourceUrl": "https://orders.takimia.com/products/ninja-pods-and-grounds-specialty-single-serve-iced-coffee-maker-k-cup-pod-compatible-with-foldaway-milk-frother-stone",
+        "sourceEvidence": {
+          "offerVariantId": "45885035249733",
+          "formVariantId": "45885035249733",
+          "productId": "8307678183493",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885035249733,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NINJA-PODS-AND-GROUNDS-SPECIAL",
+            "price": "77.99",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ninja-slushi-5-in-1-professional-frozen-drink-maker-88-oz-fs301": {
+      "fetchedAt": "2026-10-24T22:41:33.672Z",
+      "sourceUrl": "https://orders.takimia.com/products/ninja-slushi-5-in-1-professional-frozen-drink-maker-88-oz-fs301",
+      "product": {
+        "id": 8357288345669,
+        "title": "Ninja SLUSHi 5-in-1 Professional Frozen Drink Maker, 88 oz. (FS301)",
+        "handle": "ninja-slushi-5-in-1-professional-frozen-drink-maker-88-oz-fs301",
+        "sourceUrl": "https://orders.takimia.com/products/ninja-slushi-5-in-1-professional-frozen-drink-maker-88-oz-fs301",
+        "sourceEvidence": {
+          "offerVariantId": "46118160072773",
+          "formVariantId": "46118160072773",
+          "productId": "8357288345669",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118160072773,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NINJA-SLUSHI-5-IN-1-PROFESSION",
+            "price": "155.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ninja-slushi-xl-128-oz-smart-frozen-drink-maker-large-capacity-frozen-beverage-machine-with-slushassist-technology": {
+      "fetchedAt": "2026-10-24T22:41:34.923Z",
+      "sourceUrl": "https://orders.takimia.com/products/ninja-slushi-xl-128-oz-smart-frozen-drink-maker-large-capacity-frozen-beverage-machine-with-slushassist-technology",
+      "product": {
+        "id": 8357288411205,
+        "title": "Ninja SLUSHi XL 128 oz Smart Frozen Drink Maker, Large Capacity Frozen Beverage Machine with SlushAssist™ Technology,",
+        "handle": "ninja-slushi-xl-128-oz-smart-frozen-drink-maker-large-capacity-frozen-beverage-machine-with-slushassist-technology",
+        "sourceUrl": "https://orders.takimia.com/products/ninja-slushi-xl-128-oz-smart-frozen-drink-maker-large-capacity-frozen-beverage-machine-with-slushassist-technology",
+        "sourceEvidence": {
+          "offerVariantId": "46118160171077",
+          "formVariantId": "46118160171077",
+          "productId": "8357288411205",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118160171077,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NINJA-SLUSHI-XL-128-OZ-SMART-F",
+            "price": "226.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/nintendo-switch-2-console": {
+      "fetchedAt": "2026-10-24T22:41:36.181Z",
+      "sourceUrl": "https://orders.takimia.com/products/nintendo-switch-2-console",
+      "product": {
+        "id": 8357288476741,
+        "title": "Nintendo Switch 2 Console",
+        "handle": "nintendo-switch-2-console",
+        "sourceUrl": "https://orders.takimia.com/products/nintendo-switch-2-console",
+        "sourceEvidence": {
+          "offerVariantId": "46118160236613",
+          "formVariantId": "46118160236613",
+          "productId": "8357288476741",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118160236613,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NINTENDO-SWITCH-2-CONSOLE",
+            "price": "300.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/nintendo-switch-2-console-and-mario-kart-world-bundle": {
+      "fetchedAt": "2026-10-24T22:41:37.502Z",
+      "sourceUrl": "https://orders.takimia.com/products/nintendo-switch-2-console-and-mario-kart-world-bundle",
+      "product": {
+        "id": 8357288509509,
+        "title": "Nintendo Switch 2 Console and Mario Kart World Bundle",
+        "handle": "nintendo-switch-2-console-and-mario-kart-world-bundle",
+        "sourceUrl": "https://orders.takimia.com/products/nintendo-switch-2-console-and-mario-kart-world-bundle",
+        "sourceEvidence": {
+          "offerVariantId": "46118160269381",
+          "formVariantId": "46118160269381",
+          "productId": "8357288509509",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118160269381,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NINTENDO-SWITCH-2-CONSOLE-AND-",
+            "price": "287.10",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/nintendo-switch-2-gaming-console-mario-kart-world-donkey-kong-bananza": {
+      "fetchedAt": "2026-10-24T22:41:38.685Z",
+      "sourceUrl": "https://orders.takimia.com/products/nintendo-switch-2-gaming-console-mario-kart-world-donkey-kong-bananza",
+      "product": {
+        "id": 8357288542277,
+        "title": "Nintendo Switch 2 Gaming Console + Mario Kart World & Donkey Kong Bananza",
+        "handle": "nintendo-switch-2-gaming-console-mario-kart-world-donkey-kong-bananza",
+        "sourceUrl": "https://orders.takimia.com/products/nintendo-switch-2-gaming-console-mario-kart-world-donkey-kong-bananza",
+        "sourceEvidence": {
+          "offerVariantId": "46118160302149",
+          "formVariantId": "46118160302149",
+          "productId": "8357288542277",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118160302149,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NINTENDO-SWITCH-2-GAMING-CONSO",
+            "price": "295.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/nintendo-switch-2-gaming-console-mario-kart-world-super-mario-galaxy-2": {
+      "fetchedAt": "2026-10-24T22:41:39.942Z",
+      "sourceUrl": "https://orders.takimia.com/products/nintendo-switch-2-gaming-console-mario-kart-world-super-mario-galaxy-2",
+      "product": {
+        "id": 8357288575045,
+        "title": "Nintendo Switch 2 Gaming Console + Mario Kart World & Super Mario Galaxy 2",
+        "handle": "nintendo-switch-2-gaming-console-mario-kart-world-super-mario-galaxy-2",
+        "sourceUrl": "https://orders.takimia.com/products/nintendo-switch-2-gaming-console-mario-kart-world-super-mario-galaxy-2",
+        "sourceEvidence": {
+          "offerVariantId": "46118160334917",
+          "formVariantId": "46118160334917",
+          "productId": "8357288575045",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118160334917,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NINTENDO-SWITCH-2-GAMING-CONSO",
+            "price": "309.50",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/nintendo-switch-2-gaming-console-with-pokemon-pokopia": {
+      "fetchedAt": "2026-10-24T22:41:41.234Z",
+      "sourceUrl": "https://orders.takimia.com/products/nintendo-switch-2-gaming-console-with-pokemon-pokopia",
+      "product": {
+        "id": 8357288640581,
+        "title": "Nintendo Switch 2 Gaming Console with Pokemon Pokopia",
+        "handle": "nintendo-switch-2-gaming-console-with-pokemon-pokopia",
+        "sourceUrl": "https://orders.takimia.com/products/nintendo-switch-2-gaming-console-with-pokemon-pokopia",
+        "sourceEvidence": {
+          "offerVariantId": "46118160400453",
+          "formVariantId": "46118160400453",
+          "productId": "8357288640581",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118160400453,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NINTENDO-SWITCH-2-GAMING-CONSO",
+            "price": "297.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/nintendo-switch-2-the-legend-of-zelda-40th-anniversary-edition-console": {
+      "fetchedAt": "2026-10-24T22:41:42.532Z",
+      "sourceUrl": "https://orders.takimia.com/products/nintendo-switch-2-the-legend-of-zelda-40th-anniversary-edition-console",
+      "product": {
+        "id": 8357288706117,
+        "title": "Nintendo Switch 2 The Legend of Zelda 40th Anniversary Edition Console",
+        "handle": "nintendo-switch-2-the-legend-of-zelda-40th-anniversary-edition-console",
+        "sourceUrl": "https://orders.takimia.com/products/nintendo-switch-2-the-legend-of-zelda-40th-anniversary-edition-console",
+        "sourceEvidence": {
+          "offerVariantId": "46118160498757",
+          "formVariantId": "46118160498757",
+          "productId": "8357288706117",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118160498757,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NINTENDO-SWITCH-2-THE-LEGEND-O",
+            "price": "320.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/nintendo-switch-gray-joy-cons-32gb-gaming-console": {
+      "fetchedAt": "2026-10-24T22:41:43.729Z",
+      "sourceUrl": "https://orders.takimia.com/products/nintendo-switch-gray-joy-cons-32gb-gaming-console",
+      "product": {
+        "id": 8357288738885,
+        "title": "Nintendo Switch Gray Joy Cons 32GB Gaming Console",
+        "handle": "nintendo-switch-gray-joy-cons-32gb-gaming-console",
+        "sourceUrl": "https://orders.takimia.com/products/nintendo-switch-gray-joy-cons-32gb-gaming-console",
+        "sourceEvidence": {
+          "offerVariantId": "46118160629829",
+          "formVariantId": "46118160629829",
+          "productId": "8357288738885",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118160629829,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NINTENDO-SWITCH-GRAY-JOY-CONS-",
+            "price": "300.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/nothing-phone-4a-a069-global-model-dual-sim-unlocked-5g-256gb-with-12gb-ram": {
+      "fetchedAt": "2026-10-24T22:41:44.973Z",
+      "sourceUrl": "https://orders.takimia.com/products/nothing-phone-4a-a069-global-model-dual-sim-unlocked-5g-256gb-with-12gb-ram",
+      "product": {
+        "id": 8357288771653,
+        "title": "Nothing Phone 4a (A069) Global Model Dual Sim Unlocked - 5G 256GB with 12GB RAM",
+        "handle": "nothing-phone-4a-a069-global-model-dual-sim-unlocked-5g-256gb-with-12gb-ram",
+        "sourceUrl": "https://orders.takimia.com/products/nothing-phone-4a-a069-global-model-dual-sim-unlocked-5g-256gb-with-12gb-ram",
+        "sourceEvidence": {
+          "offerVariantId": "46118160662597",
+          "formVariantId": "46118160662597",
+          "productId": "8357288771653",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118160662597,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NOTHING-PHONE-4A-A069-GLOBAL-M",
+            "price": "287.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/nvidia-asus-geforce-rtx-5090-tuf-gaming-90yv0ly1-mvaa00": {
+      "fetchedAt": "2026-10-24T22:41:46.167Z",
+      "sourceUrl": "https://orders.takimia.com/products/nvidia-asus-geforce-rtx-5090-tuf-gaming-90yv0ly1-mvaa00",
+      "product": {
+        "id": 8357288804421,
+        "title": "NVIDIA ASUS GeForce RTX 5090 TUF GAMING 90YV0LY1-MVAA00",
+        "handle": "nvidia-asus-geforce-rtx-5090-tuf-gaming-90yv0ly1-mvaa00",
+        "sourceUrl": "https://orders.takimia.com/products/nvidia-asus-geforce-rtx-5090-tuf-gaming-90yv0ly1-mvaa00",
+        "sourceEvidence": {
+          "offerVariantId": "46118160990277",
+          "formVariantId": "46118160990277",
+          "productId": "8357288804421",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118160990277,
+            "title": "Default Title",
+            "sku": "TAKIMIA-NVIDIA-ASUS-GEFORCE-RTX-5090-T",
+            "price": "2377.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/philips-5500-series-fully-automatic-espresso-machine-with-lattego-ep5544-90": {
+      "fetchedAt": "2026-10-24T22:41:47.512Z",
+      "sourceUrl": "https://orders.takimia.com/products/philips-5500-series-fully-automatic-espresso-machine-with-lattego-ep5544-90",
+      "product": {
+        "id": 8357288837189,
+        "title": "Philips 5500 Series Fully Automatic Espresso Machine with LatteGo, EP5544/90",
+        "handle": "philips-5500-series-fully-automatic-espresso-machine-with-lattego-ep5544-90",
+        "sourceUrl": "https://orders.takimia.com/products/philips-5500-series-fully-automatic-espresso-machine-with-lattego-ep5544-90",
+        "sourceEvidence": {
+          "offerVariantId": "46118161023045",
+          "formVariantId": "46118161023045",
+          "productId": "8357288837189",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118161023045,
+            "title": "Default Title",
+            "sku": "TAKIMIA-PHILIPS-5500-SERIES-FULLY-AUTO",
+            "price": "300.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/playstation-4-slim-1tb-console-black-refurbished": {
+      "fetchedAt": "2026-10-24T22:41:48.707Z",
+      "sourceUrl": "https://orders.takimia.com/products/playstation-4-slim-1tb-console-black-refurbished",
+      "product": {
+        "id": 8357288869957,
+        "title": "PlayStation 4 Slim 1TB Console, Black, Refurbished",
+        "handle": "playstation-4-slim-1tb-console-black-refurbished",
+        "sourceUrl": "https://orders.takimia.com/products/playstation-4-slim-1tb-console-black-refurbished",
+        "sourceEvidence": {
+          "offerVariantId": "46118161121349",
+          "formVariantId": "46118161121349",
+          "productId": "8357288869957",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118161121349,
+            "title": "Default Title",
+            "sku": "TAKIMIA-PLAYSTATION-4-SLIM-1TB-CONSOLE",
+            "price": "150.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/playstation-5-pro-console": {
+      "fetchedAt": "2026-10-24T22:41:49.957Z",
+      "sourceUrl": "https://orders.takimia.com/products/playstation-5-pro-console",
+      "product": {
+        "id": 8357288902725,
+        "title": "PlayStation 5 Pro Console",
+        "handle": "playstation-5-pro-console",
+        "sourceUrl": "https://orders.takimia.com/products/playstation-5-pro-console",
+        "sourceEvidence": {
+          "offerVariantId": "46118161154117",
+          "formVariantId": "46118161154117",
+          "productId": "8357288902725",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118161154117,
+            "title": "Default Title",
+            "sku": "TAKIMIA-PLAYSTATION-5-PRO-CONSOLE",
+            "price": "584.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/playstation-5-slim-console-1tb": {
+      "fetchedAt": "2026-10-24T22:41:51.197Z",
+      "sourceUrl": "https://orders.takimia.com/products/playstation-5-slim-console-1tb",
+      "product": {
+        "id": 8357288968261,
+        "title": "PlayStation 5 Slim Console – 1TB",
+        "handle": "playstation-5-slim-console-1tb",
+        "sourceUrl": "https://orders.takimia.com/products/playstation-5-slim-console-1tb",
+        "sourceEvidence": {
+          "offerVariantId": "46118161252421",
+          "formVariantId": "46118161252421",
+          "productId": "8357288968261",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118161252421,
+            "title": "Default Title",
+            "sku": "TAKIMIA-PLAYSTATION-5-SLIM-CONSOLE-1TB",
+            "price": "260.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/predator-4400-psi-4-2-gpm-13-hp-commercial-duty-pressure-washer-epa": {
+      "fetchedAt": "2026-10-24T22:41:52.478Z",
+      "sourceUrl": "https://orders.takimia.com/products/predator-4400-psi-4-2-gpm-13-hp-commercial-duty-pressure-washer-epa",
+      "product": {
+        "id": 8357289001029,
+        "title": "PREDATOR 4400 PSI 4.2 GPM 13 HP Commercial Duty Pressure Washer EPA",
+        "handle": "predator-4400-psi-4-2-gpm-13-hp-commercial-duty-pressure-washer-epa",
+        "sourceUrl": "https://orders.takimia.com/products/predator-4400-psi-4-2-gpm-13-hp-commercial-duty-pressure-washer-epa",
+        "sourceEvidence": {
+          "offerVariantId": "46118161317957",
+          "formVariantId": "46118161317957",
+          "productId": "8357289001029",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118161317957,
+            "title": "Default Title",
+            "sku": "TAKIMIA-PREDATOR-4400-PSI-4-2-GPM-13-H",
+            "price": "286.21",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/restored-ninja-creami-deluxe-11-in-1-xl-ice-cream-maker-corded-electric-silver": {
+      "fetchedAt": "2026-10-24T22:41:53.737Z",
+      "sourceUrl": "https://orders.takimia.com/products/restored-ninja-creami-deluxe-11-in-1-xl-ice-cream-maker-corded-electric-silver",
+      "product": {
+        "id": 8357289033797,
+        "title": "Restored Ninja CREAMi Deluxe 11-in-1 XL Ice Cream Maker, Corded Electric, Silver",
+        "handle": "restored-ninja-creami-deluxe-11-in-1-xl-ice-cream-maker-corded-electric-silver",
+        "sourceUrl": "https://orders.takimia.com/products/restored-ninja-creami-deluxe-11-in-1-xl-ice-cream-maker-corded-electric-silver",
+        "sourceEvidence": {
+          "offerVariantId": "46118161449029",
+          "formVariantId": "46118161449029",
+          "productId": "8357289033797",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118161449029,
+            "title": "Default Title",
+            "sku": "TAKIMIA-RESTORED-NINJA-CREAMI-DELUXE-1",
+            "price": "99.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/rubbermaid-big-max-7-x-7-ft-weather-resistant-resin-storage-shed": {
+      "fetchedAt": "2026-10-24T22:41:54.984Z",
+      "sourceUrl": "https://orders.takimia.com/products/rubbermaid-big-max-7-x-7-ft-weather-resistant-resin-storage-shed",
+      "product": {
+        "id": 8357289099333,
+        "title": "Rubbermaid Big Max 7 x 7 ft. Weather-Resistant Resin Storage Shed",
+        "handle": "rubbermaid-big-max-7-x-7-ft-weather-resistant-resin-storage-shed",
+        "sourceUrl": "https://orders.takimia.com/products/rubbermaid-big-max-7-x-7-ft-weather-resistant-resin-storage-shed",
+        "sourceEvidence": {
+          "offerVariantId": "46118161547333",
+          "formVariantId": "46118161547333",
+          "productId": "8357289099333",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118161547333,
+            "title": "Default Title",
+            "sku": "TAKIMIA-RUBBERMAID-BIG-MAX-7-X-7-FT-WE",
+            "price": "345.81",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ryobi-38-inch-100ah-electric-rear-engine-riding-lawn-mower-model-ry48111": {
+      "fetchedAt": "2026-10-24T22:41:56.246Z",
+      "sourceUrl": "https://orders.takimia.com/products/ryobi-38-inch-100ah-electric-rear-engine-riding-lawn-mower-model-ry48111",
+      "product": {
+        "id": 8357289164869,
+        "title": "RYOBI 38-Inch 100Ah Electric Rear-Engine Riding Lawn Mower - Model RY48111",
+        "handle": "ryobi-38-inch-100ah-electric-rear-engine-riding-lawn-mower-model-ry48111",
+        "sourceUrl": "https://orders.takimia.com/products/ryobi-38-inch-100ah-electric-rear-engine-riding-lawn-mower-model-ry48111",
+        "sourceEvidence": {
+          "offerVariantId": "46118161809477",
+          "formVariantId": "46118161809477",
+          "productId": "8357289164869",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118161809477,
+            "title": "Default Title",
+            "sku": "TAKIMIA-RYOBI-38-INCH-100AH-ELECTRIC-R",
+            "price": "650.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ryobi-38-inches-100-ah-battery-electric-rear-engine-riding-lawn-mower-ry48111": {
+      "fetchedAt": "2026-10-24T22:41:57.491Z",
+      "sourceUrl": "https://orders.takimia.com/products/ryobi-38-inches-100-ah-battery-electric-rear-engine-riding-lawn-mower-ry48111",
+      "product": {
+        "id": 8357289132101,
+        "title": "Ryobi 38 inches 100 Ah Battery Electric Rear Engine Riding Lawn Mower RY48111",
+        "handle": "ryobi-38-inches-100-ah-battery-electric-rear-engine-riding-lawn-mower-ry48111",
+        "sourceUrl": "https://orders.takimia.com/products/ryobi-38-inches-100-ah-battery-electric-rear-engine-riding-lawn-mower-ry48111",
+        "sourceEvidence": {
+          "offerVariantId": "46118161612869",
+          "formVariantId": "46118161612869",
+          "productId": "8357289132101",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118161612869,
+            "title": "Default Title",
+            "sku": "TAKIMIA-RYOBI-38-INCHES-100-AH-BATTERY",
+            "price": "800.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/ryobi-40v-brushless-20-inch-self-propelled-lawn-mower-kit-with-6-0ah-battery-and-charger-ry401120-y": {
+      "fetchedAt": "2026-10-24T22:41:58.741Z",
+      "sourceUrl": "https://orders.takimia.com/products/ryobi-40v-brushless-20-inch-self-propelled-lawn-mower-kit-with-6-0ah-battery-and-charger-ry401120-y",
+      "product": {
+        "id": 8357289197637,
+        "title": "RYOBI 40V Brushless 20-Inch Self-Propelled Lawn Mower Kit with 6.0Ah Battery and Charger - RY401120-Y",
+        "handle": "ryobi-40v-brushless-20-inch-self-propelled-lawn-mower-kit-with-6-0ah-battery-and-charger-ry401120-y",
+        "sourceUrl": "https://orders.takimia.com/products/ryobi-40v-brushless-20-inch-self-propelled-lawn-mower-kit-with-6-0ah-battery-and-charger-ry401120-y",
+        "sourceEvidence": {
+          "offerVariantId": "46118161875013",
+          "formVariantId": "46118161875013",
+          "productId": "8357289197637",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118161875013,
+            "title": "Default Title",
+            "sku": "TAKIMIA-RYOBI-40V-BRUSHLESS-20-INCH-SE",
+            "price": "180.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/samsung-t7-shield-portable-ssd-2tb-usb-3-2-gen-2-external-ssd-black": {
+      "fetchedAt": "2026-10-24T22:42:00.056Z",
+      "sourceUrl": "https://orders.takimia.com/products/samsung-t7-shield-portable-ssd-2tb-usb-3-2-gen-2-external-ssd-black",
+      "product": {
+        "id": 8357289230405,
+        "title": "Samsung T7 Shield Portable SSD 2TB - USB 3.2 Gen.2 External SSD Black",
+        "handle": "samsung-t7-shield-portable-ssd-2tb-usb-3-2-gen-2-external-ssd-black",
+        "sourceUrl": "https://orders.takimia.com/products/samsung-t7-shield-portable-ssd-2tb-usb-3-2-gen-2-external-ssd-black",
+        "sourceEvidence": {
+          "offerVariantId": "46118161907781",
+          "formVariantId": "46118161907781",
+          "productId": "8357289230405",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118161907781,
+            "title": "Default Title",
+            "sku": "TAKIMIA-SAMSUNG-T7-SHIELD-PORTABLE-SSD",
+            "price": "299.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/shark-powerdetect-thermacharged-robot-vacuum-and-mop-2-in-1-with-nevertouch-pro-base": {
+      "fetchedAt": "2026-10-24T22:42:01.374Z",
+      "sourceUrl": "https://orders.takimia.com/products/shark-powerdetect-thermacharged-robot-vacuum-and-mop-2-in-1-with-nevertouch-pro-base",
+      "product": {
+        "id": 8357289328709,
+        "title": "Shark PowerDetect ThermaCharged Robot Vacuum and Mop 2-in-1 with NeverTouch Pro Base",
+        "handle": "shark-powerdetect-thermacharged-robot-vacuum-and-mop-2-in-1-with-nevertouch-pro-base",
+        "sourceUrl": "https://orders.takimia.com/products/shark-powerdetect-thermacharged-robot-vacuum-and-mop-2-in-1-with-nevertouch-pro-base",
+        "sourceEvidence": {
+          "offerVariantId": "46118162038853",
+          "formVariantId": "46118162038853",
+          "productId": "8357289328709",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118162038853,
+            "title": "Default Title",
+            "sku": "TAKIMIA-SHARK-POWERDETECT-THERMACHARGE",
+            "price": "719.99",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/sony-playstation-4-pro-console-dualshock-4-wireless-controller-headset-premium-hdmi-cable-power-cable-usb-cable-owne": {
+      "fetchedAt": "2026-10-24T22:42:02.577Z",
+      "sourceUrl": "https://orders.takimia.com/products/sony-playstation-4-pro-console-dualshock-4-wireless-controller-headset-premium-hdmi-cable-power-cable-usb-cable-owne",
+      "product": {
+        "id": 8357289361477,
+        "title": "Sony PlayStation 4 Pro Console, DUALSHOCK 4 wireless controller, Headset, Premium HDMI cable, Power cable, USB cable, Owne",
+        "handle": "sony-playstation-4-pro-console-dualshock-4-wireless-controller-headset-premium-hdmi-cable-power-cable-usb-cable-owne",
+        "sourceUrl": "https://orders.takimia.com/products/sony-playstation-4-pro-console-dualshock-4-wireless-controller-headset-premium-hdmi-cable-power-cable-usb-cable-owne",
+        "sourceEvidence": {
+          "offerVariantId": "46118162169925",
+          "formVariantId": "46118162169925",
+          "productId": "8357289361477",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118162169925,
+            "title": "Default Title",
+            "sku": "TAKIMIA-SONY-PLAYSTATION-4-PRO-CONSOLE",
+            "price": "166.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/sony-playstation-5-ps5-slim-digital-edition-console-white-825-gb": {
+      "fetchedAt": "2026-10-24T22:42:03.760Z",
+      "sourceUrl": "https://orders.takimia.com/products/sony-playstation-5-ps5-slim-digital-edition-console-white-825-gb",
+      "product": {
+        "id": 8357289459781,
+        "title": "Sony Playstation 5 PS5 Slim Digital Edition Console - White, 825 GB",
+        "handle": "sony-playstation-5-ps5-slim-digital-edition-console-white-825-gb",
+        "sourceUrl": "https://orders.takimia.com/products/sony-playstation-5-ps5-slim-digital-edition-console-white-825-gb",
+        "sourceEvidence": {
+          "offerVariantId": "46118162333765",
+          "formVariantId": "46118162333765",
+          "productId": "8357289459781",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118162333765,
+            "title": "Default Title",
+            "sku": "TAKIMIA-SONY-PLAYSTATION-5-PS5-SLIM-DI",
+            "price": "285.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/sony-zv-e10-mirrorless-camera-with-16-50mm-lens-black": {
+      "fetchedAt": "2026-10-24T22:42:05.040Z",
+      "sourceUrl": "https://orders.takimia.com/products/sony-zv-e10-mirrorless-camera-with-16-50mm-lens-black",
+      "product": {
+        "id": 8357289492549,
+        "title": "Sony ZV-E10 Mirrorless Camera with 16-50mm Lens, Black",
+        "handle": "sony-zv-e10-mirrorless-camera-with-16-50mm-lens-black",
+        "sourceUrl": "https://orders.takimia.com/products/sony-zv-e10-mirrorless-camera-with-16-50mm-lens-black",
+        "sourceEvidence": {
+          "offerVariantId": "46118163939397",
+          "formVariantId": "46118163939397",
+          "productId": "8357289492549",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118163939397,
+            "title": "Default Title",
+            "sku": "TAKIMIA-SONY-ZV-E10-MIRRORLESS-CAMERA-",
+            "price": "421.95",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/step2-naturally-playful-woodland-climber-ii-with-slide-green": {
+      "fetchedAt": "2026-10-24T22:42:06.274Z",
+      "sourceUrl": "https://orders.takimia.com/products/step2-naturally-playful-woodland-climber-ii-with-slide-green",
+      "product": {
+        "id": 8357289525317,
+        "title": "Step2 Naturally Playful Woodland Climber II with Slide - Green",
+        "handle": "step2-naturally-playful-woodland-climber-ii-with-slide-green",
+        "sourceUrl": "https://orders.takimia.com/products/step2-naturally-playful-woodland-climber-ii-with-slide-green",
+        "sourceEvidence": {
+          "offerVariantId": "46118164529221",
+          "formVariantId": "46118164529221",
+          "productId": "8357289525317",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118164529221,
+            "title": "Default Title",
+            "sku": "TAKIMIA-STEP2-NATURALLY-PLAYFUL-WOODLA",
+            "price": "207.21",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/suncast-tremont-bms8100-8-ft-x-10-ft-resin-storage-shed": {
+      "fetchedAt": "2026-10-24T22:42:07.508Z",
+      "sourceUrl": "https://orders.takimia.com/products/suncast-tremont-bms8100-8-ft-x-10-ft-resin-storage-shed",
+      "product": {
+        "id": 8357289590853,
+        "title": "Suncast Tremont BMS8100 8 ft. x 10 ft. Resin Storage Shed",
+        "handle": "suncast-tremont-bms8100-8-ft-x-10-ft-resin-storage-shed",
+        "sourceUrl": "https://orders.takimia.com/products/suncast-tremont-bms8100-8-ft-x-10-ft-resin-storage-shed",
+        "sourceEvidence": {
+          "offerVariantId": "46118164627525",
+          "formVariantId": "46118164627525",
+          "productId": "8357289590853",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118164627525,
+            "title": "Default Title",
+            "sku": "TAKIMIA-SUNCAST-TREMONT-BMS8100-8-FT-X",
+            "price": "539.05",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/takimia-compacta-espresso-machine-compact-54-mm-portafilter-with-rapid-heat-up": {
+      "fetchedAt": "2026-10-24T22:42:08.784Z",
+      "sourceUrl": "https://orders.takimia.com/products/takimia-compacta-espresso-machine-compact-54-mm-portafilter-with-rapid-heat-up",
+      "product": {
+        "id": 8307678249029,
+        "title": "Takimia Compacta Espresso Machine - Compact 54 mm Portafilter with Rapid Heat-Up",
+        "handle": "takimia-compacta-espresso-machine-compact-54-mm-portafilter-with-rapid-heat-up",
+        "sourceUrl": "https://orders.takimia.com/products/takimia-compacta-espresso-machine-compact-54-mm-portafilter-with-rapid-heat-up",
+        "sourceEvidence": {
+          "offerVariantId": "45885035315269",
+          "formVariantId": "45885035315269",
+          "productId": "8307678249029",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885035315269,
+            "title": "Default Title",
+            "sku": "TAKIMIA-TAKIMIA-COMPACTA-ESPRESSO-MACH",
+            "price": "269.96",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/takimia-progrind-espresso-machine-integrated-grinder-and-rapid-heat-up-bean-to-cup-system": {
+      "fetchedAt": "2026-10-24T22:42:10.021Z",
+      "sourceUrl": "https://orders.takimia.com/products/takimia-progrind-espresso-machine-integrated-grinder-and-rapid-heat-up-bean-to-cup-system",
+      "product": {
+        "id": 8307678511173,
+        "title": "Takimia ProGrind Espresso Machine - Integrated Grinder and Rapid Heat-Up Bean-to-Cup System",
+        "handle": "takimia-progrind-espresso-machine-integrated-grinder-and-rapid-heat-up-bean-to-cup-system",
+        "sourceUrl": "https://orders.takimia.com/products/takimia-progrind-espresso-machine-integrated-grinder-and-rapid-heat-up-bean-to-cup-system",
+        "sourceEvidence": {
+          "offerVariantId": "45885035577413",
+          "formVariantId": "45885035577413",
+          "productId": "8307678511173",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885035577413,
+            "title": "Default Title",
+            "sku": "TAKIMIA-TAKIMIA-PROGRIND-ESPRESSO-MACH",
+            "price": "699.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/takimia-touchpress-espresso-machine-touchscreen-guidance-with-assisted-puck-system": {
+      "fetchedAt": "2026-10-24T22:42:11.301Z",
+      "sourceUrl": "https://orders.takimia.com/products/takimia-touchpress-espresso-machine-touchscreen-guidance-with-assisted-puck-system",
+      "product": {
+        "id": 8307678576709,
+        "title": "Takimia TouchPress Espresso Machine - Touchscreen Guidance with Assisted Puck System",
+        "handle": "takimia-touchpress-espresso-machine-touchscreen-guidance-with-assisted-puck-system",
+        "sourceUrl": "https://orders.takimia.com/products/takimia-touchpress-espresso-machine-touchscreen-guidance-with-assisted-puck-system",
+        "sourceEvidence": {
+          "offerVariantId": "45885035675717",
+          "formVariantId": "45885035675717",
+          "productId": "8307678576709",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885035675717,
+            "title": "Default Title",
+            "sku": "TAKIMIA-TAKIMIA-TOUCHPRESS-ESPRESSO-MA",
+            "price": "1199.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/takimia-duocraft-espresso-setup-dual-boiler-espresso-machine-and-specialty-coffee-workflow": {
+      "fetchedAt": "2026-10-24T22:42:12.575Z",
+      "sourceUrl": "https://orders.takimia.com/products/takimia-duocraft-espresso-setup-dual-boiler-espresso-machine-and-specialty-coffee-workflow",
+      "product": {
+        "id": 8307678347333,
+        "title": "Takimia DuoCraft Espresso Setup - Dual Boiler Espresso Machine and Specialty Coffee Workflow",
+        "handle": "takimia-duocraft-espresso-setup-dual-boiler-espresso-machine-and-specialty-coffee-workflow",
+        "sourceUrl": "https://orders.takimia.com/products/takimia-duocraft-espresso-setup-dual-boiler-espresso-machine-and-specialty-coffee-workflow",
+        "sourceEvidence": {
+          "offerVariantId": "45885035413573",
+          "formVariantId": "45885035413573",
+          "productId": "8307678347333",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885035413573,
+            "title": "Default Title",
+            "sku": "TAKIMIA-TAKIMIA-DUOCRAFT-ESPRESSO-SETU",
+            "price": "1399.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/takimia-grindbrew-coffee-maker-built-in-grinder-with-programmable-brew-control": {
+      "fetchedAt": "2026-10-24T22:42:13.775Z",
+      "sourceUrl": "https://orders.takimia.com/products/takimia-grindbrew-coffee-maker-built-in-grinder-with-programmable-brew-control",
+      "product": {
+        "id": 8307678380101,
+        "title": "Takimia GrindBrew Coffee Maker - Built-In Grinder with Programmable Brew Control",
+        "handle": "takimia-grindbrew-coffee-maker-built-in-grinder-with-programmable-brew-control",
+        "sourceUrl": "https://orders.takimia.com/products/takimia-grindbrew-coffee-maker-built-in-grinder-with-programmable-brew-control",
+        "sourceEvidence": {
+          "offerVariantId": "45885035446341",
+          "formVariantId": "45885035446341",
+          "productId": "8307678380101",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885035446341,
+            "title": "Default Title",
+            "sku": "TAKIMIA-TAKIMIA-GRINDBREW-COFFEE-MAKER",
+            "price": "299.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/takimia-luxetherm-coffee-maker-precision-brewer-with-thermal-carafe": {
+      "fetchedAt": "2026-10-24T22:42:15.047Z",
+      "sourceUrl": "https://orders.takimia.com/products/takimia-luxetherm-coffee-maker-precision-brewer-with-thermal-carafe",
+      "product": {
+        "id": 8307678445637,
+        "title": "Takimia LuxeTherm Coffee Maker - Precision Brewer with Thermal Carafe",
+        "handle": "takimia-luxetherm-coffee-maker-precision-brewer-with-thermal-carafe",
+        "sourceUrl": "https://orders.takimia.com/products/takimia-luxetherm-coffee-maker-precision-brewer-with-thermal-carafe",
+        "sourceEvidence": {
+          "offerVariantId": "45885035511877",
+          "formVariantId": "45885035511877",
+          "productId": "8307678445637",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 45885035511877,
+            "title": "Default Title",
+            "sku": "TAKIMIA-TAKIMIA-LUXETHERM-COFFEE-MAKER",
+            "price": "244.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/toro-18-in-power-curve-15-amp-electric-snow-blower-38381": {
+      "fetchedAt": "2026-10-24T22:42:16.363Z",
+      "sourceUrl": "https://orders.takimia.com/products/toro-18-in-power-curve-15-amp-electric-snow-blower-38381",
+      "product": {
+        "id": 8357289623621,
+        "title": "Toro 18 in. Power Curve 15 Amp Electric Snow Blower - 38381",
+        "handle": "toro-18-in-power-curve-15-amp-electric-snow-blower-38381",
+        "sourceUrl": "https://orders.takimia.com/products/toro-18-in-power-curve-15-amp-electric-snow-blower-38381",
+        "sourceEvidence": {
+          "offerVariantId": "46118164725829",
+          "formVariantId": "46118164725829",
+          "productId": "8357289623621",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118164725829,
+            "title": "Default Title",
+            "sku": "TAKIMIA-TORO-18-IN-POWER-CURVE-15-AMP-",
+            "price": "132.84",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/toro-22-recycler-personal-pace-self-propelled-gas-lawn-mower-model-21462": {
+      "fetchedAt": "2026-10-24T22:42:17.571Z",
+      "sourceUrl": "https://orders.takimia.com/products/toro-22-recycler-personal-pace-self-propelled-gas-lawn-mower-model-21462",
+      "product": {
+        "id": 8357289656389,
+        "title": "Toro 22″ Recycler Personal Pace Self-Propelled Gas Lawn Mower Model 21462",
+        "handle": "toro-22-recycler-personal-pace-self-propelled-gas-lawn-mower-model-21462",
+        "sourceUrl": "https://orders.takimia.com/products/toro-22-recycler-personal-pace-self-propelled-gas-lawn-mower-model-21462",
+        "sourceEvidence": {
+          "offerVariantId": "46118164824133",
+          "formVariantId": "46118164824133",
+          "productId": "8357289656389",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118164824133,
+            "title": "Default Title",
+            "sku": "TAKIMIA-TORO-22-RECYCLER-PERSONAL-PACE",
+            "price": "200.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/toro-power-clear-721-e-21-in-single-stage-gas-snow-blower-38753": {
+      "fetchedAt": "2026-10-24T22:42:18.820Z",
+      "sourceUrl": "https://orders.takimia.com/products/toro-power-clear-721-e-21-in-single-stage-gas-snow-blower-38753",
+      "product": {
+        "id": 8357289689157,
+        "title": "Toro Power Clear 721 E 21 in. Single-Stage Gas Snow Blower (38753)",
+        "handle": "toro-power-clear-721-e-21-in-single-stage-gas-snow-blower-38753",
+        "sourceUrl": "https://orders.takimia.com/products/toro-power-clear-721-e-21-in-single-stage-gas-snow-blower-38753",
+        "sourceEvidence": {
+          "offerVariantId": "46118164889669",
+          "formVariantId": "46118164889669",
+          "productId": "8357289689157",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118164889669,
+            "title": "Default Title",
+            "sku": "TAKIMIA-TORO-POWER-CLEAR-721-E-21-IN-S",
+            "price": "273.69",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/trailmaster-apache-7-gokart": {
+      "fetchedAt": "2026-10-24T22:42:20.050Z",
+      "sourceUrl": "https://orders.takimia.com/products/trailmaster-apache-7-gokart",
+      "product": {
+        "id": 8357289754693,
+        "title": "TrailMaster Apache 7 GoKart",
+        "handle": "trailmaster-apache-7-gokart",
+        "sourceUrl": "https://orders.takimia.com/products/trailmaster-apache-7-gokart",
+        "sourceEvidence": {
+          "offerVariantId": "46118164955205",
+          "formVariantId": "46118164955205",
+          "productId": "8357289754693",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118164955205,
+            "title": "Default Title",
+            "sku": "TAKIMIA-TRAILMASTER-APACHE-7-GOKART",
+            "price": "699.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/troy-bilt-24-in-leaf-vacuum-head-1-5-in-chipping-capacity-gas-powered-chipper-shredder-vacuum-with-high-rear-wheels": {
+      "fetchedAt": "2026-10-24T22:42:21.337Z",
+      "sourceUrl": "https://orders.takimia.com/products/troy-bilt-24-in-leaf-vacuum-head-1-5-in-chipping-capacity-gas-powered-chipper-shredder-vacuum-with-high-rear-wheels",
+      "product": {
+        "id": 8357289787461,
+        "title": "Troy-Bilt 24 in. Leaf Vacuum Head 1.5 in. Chipping Capacity Gas Powered Chipper Shredder Vacuum with High Rear Wheels",
+        "handle": "troy-bilt-24-in-leaf-vacuum-head-1-5-in-chipping-capacity-gas-powered-chipper-shredder-vacuum-with-high-rear-wheels",
+        "sourceUrl": "https://orders.takimia.com/products/troy-bilt-24-in-leaf-vacuum-head-1-5-in-chipping-capacity-gas-powered-chipper-shredder-vacuum-with-high-rear-wheels",
+        "sourceEvidence": {
+          "offerVariantId": "46118164987973",
+          "formVariantId": "46118164987973",
+          "productId": "8357289787461",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118164987973,
+            "title": "Default Title",
+            "sku": "TAKIMIA-TROY-BILT-24-IN-LEAF-VACUUM-HE",
+            "price": "250.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/troy-bilt-bronco-42-inch-19-hp-automatic-drive-gas-riding-lawn-tractor": {
+      "fetchedAt": "2026-10-24T22:42:22.554Z",
+      "sourceUrl": "https://orders.takimia.com/products/troy-bilt-bronco-42-inch-19-hp-automatic-drive-gas-riding-lawn-tractor",
+      "product": {
+        "id": 8357289820229,
+        "title": "Troy-Bilt Bronco 42-Inch 19 HP Automatic Drive Gas Riding Lawn Tractor",
+        "handle": "troy-bilt-bronco-42-inch-19-hp-automatic-drive-gas-riding-lawn-tractor",
+        "sourceUrl": "https://orders.takimia.com/products/troy-bilt-bronco-42-inch-19-hp-automatic-drive-gas-riding-lawn-tractor",
+        "sourceEvidence": {
+          "offerVariantId": "46118165217349",
+          "formVariantId": "46118165217349",
+          "productId": "8357289820229",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118165217349,
+            "title": "Default Title",
+            "sku": "TAKIMIA-TROY-BILT-BRONCO-42-INCH-19-HP",
+            "price": "425.69",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/cub-cadet-ultima-zt1-50-inch-fabricated-deck-25-hp-kohler-zero-turn-riding-lawn-mower": {
+      "fetchedAt": "2026-10-24T22:42:23.809Z",
+      "sourceUrl": "https://orders.takimia.com/products/cub-cadet-ultima-zt1-50-inch-fabricated-deck-25-hp-kohler-zero-turn-riding-lawn-mower",
+      "product": {
+        "id": 8357286346821,
+        "title": "Cub Cadet Ultima ZT1 50-Inch Fabricated-Deck 25 HP Kohler Zero-Turn Riding Lawn Mower",
+        "handle": "cub-cadet-ultima-zt1-50-inch-fabricated-deck-25-hp-kohler-zero-turn-riding-lawn-mower",
+        "sourceUrl": "https://orders.takimia.com/products/cub-cadet-ultima-zt1-50-inch-fabricated-deck-25-hp-kohler-zero-turn-riding-lawn-mower",
+        "sourceEvidence": {
+          "offerVariantId": "46118155255877",
+          "formVariantId": "46118155255877",
+          "productId": "8357286346821",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118155255877,
+            "title": "Default Title",
+            "sku": "TAKIMIA-CUB-CADET-ULTIMA-ZT1-50-INCH-F",
+            "price": "700.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/valve-steam-deck-256-gb-handheld-gaming-console-black": {
+      "fetchedAt": "2026-10-24T22:42:25.067Z",
+      "sourceUrl": "https://orders.takimia.com/products/valve-steam-deck-256-gb-handheld-gaming-console-black",
+      "product": {
+        "id": 8357289852997,
+        "title": "Valve Steam Deck 256 GB Handheld Gaming Console - Black",
+        "handle": "valve-steam-deck-256-gb-handheld-gaming-console-black",
+        "sourceUrl": "https://orders.takimia.com/products/valve-steam-deck-256-gb-handheld-gaming-console-black",
+        "sourceEvidence": {
+          "offerVariantId": "46118165250117",
+          "formVariantId": "46118165250117",
+          "productId": "8357289852997",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118165250117,
+            "title": "Default Title",
+            "sku": "TAKIMIA-VALVE-STEAM-DECK-256-GB-HANDHE",
+            "price": "375.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/valve-steam-deck-oled-1-tb-handheld-gaming-console-black": {
+      "fetchedAt": "2026-10-24T22:42:26.302Z",
+      "sourceUrl": "https://orders.takimia.com/products/valve-steam-deck-oled-1-tb-handheld-gaming-console-black",
+      "product": {
+        "id": 8357289885765,
+        "title": "Valve Steam Deck OLED 1 TB Handheld Gaming Console - Black",
+        "handle": "valve-steam-deck-oled-1-tb-handheld-gaming-console-black",
+        "sourceUrl": "https://orders.takimia.com/products/valve-steam-deck-oled-1-tb-handheld-gaming-console-black",
+        "sourceEvidence": {
+          "offerVariantId": "46118165282885",
+          "formVariantId": "46118165282885",
+          "productId": "8357289885765",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118165282885,
+            "title": "Default Title",
+            "sku": "TAKIMIA-VALVE-STEAM-DECK-OLED-1-TB-HAN",
+            "price": "520.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/valve-steam-deck-oled-1tb-portable-gaming-console": {
+      "fetchedAt": "2026-10-24T22:42:27.583Z",
+      "sourceUrl": "https://orders.takimia.com/products/valve-steam-deck-oled-1tb-portable-gaming-console",
+      "product": {
+        "id": 8357289918533,
+        "title": "Valve Steam Deck OLED 1TB Portable Gaming Console",
+        "handle": "valve-steam-deck-oled-1tb-portable-gaming-console",
+        "sourceUrl": "https://orders.takimia.com/products/valve-steam-deck-oled-1tb-portable-gaming-console",
+        "sourceEvidence": {
+          "offerVariantId": "46118165315653",
+          "formVariantId": "46118165315653",
+          "productId": "8357289918533",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118165315653,
+            "title": "Default Title",
+            "sku": "TAKIMIA-VALVE-STEAM-DECK-OLED-1TB-PORT",
+            "price": "399.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/valve-steam-deck-oled-2-tb-handheld-gaming-console-with-256-gb-microsd-card-black": {
+      "fetchedAt": "2026-10-24T22:42:28.808Z",
+      "sourceUrl": "https://orders.takimia.com/products/valve-steam-deck-oled-2-tb-handheld-gaming-console-with-256-gb-microsd-card-black",
+      "product": {
+        "id": 8357289951301,
+        "title": "Valve Steam Deck OLED 2 TB Handheld Gaming Console with 256 GB microSD Card - Black",
+        "handle": "valve-steam-deck-oled-2-tb-handheld-gaming-console-with-256-gb-microsd-card-black",
+        "sourceUrl": "https://orders.takimia.com/products/valve-steam-deck-oled-2-tb-handheld-gaming-console-with-256-gb-microsd-card-black",
+        "sourceEvidence": {
+          "offerVariantId": "46118165348421",
+          "formVariantId": "46118165348421",
+          "productId": "8357289951301",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118165348421,
+            "title": "Default Title",
+            "sku": "TAKIMIA-VALVE-STEAM-DECK-OLED-2-TB-HAN",
+            "price": "600.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/whirlpool-electric-range-30-inch-electric-stove-with-glass-cooktop-5-element-burners-self-cleaning-oven": {
+      "fetchedAt": "2026-10-24T22:42:30.165Z",
+      "sourceUrl": "https://orders.takimia.com/products/whirlpool-electric-range-30-inch-electric-stove-with-glass-cooktop-5-element-burners-self-cleaning-oven",
+      "product": {
+        "id": 8357289984069,
+        "title": "Whirlpool Electric Range – 30-Inch Electric Stove with Glass Cooktop, 5-Element Burners & Self-Cleaning Oven",
+        "handle": "whirlpool-electric-range-30-inch-electric-stove-with-glass-cooktop-5-element-burners-self-cleaning-oven",
+        "sourceUrl": "https://orders.takimia.com/products/whirlpool-electric-range-30-inch-electric-stove-with-glass-cooktop-5-element-burners-self-cleaning-oven",
+        "sourceEvidence": {
+          "offerVariantId": "46118165381189",
+          "formVariantId": "46118165381189",
+          "productId": "8357289984069",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118165381189,
+            "title": "Default Title",
+            "sku": "TAKIMIA-WHIRLPOOL-ELECTRIC-RANGE-30-IN",
+            "price": "207.00",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/whirlpool-wdf330pahb-24-inch-built-in-dishwasher-with-1-hour-wash-heated-dry-and-soil-sensor-black": {
+      "fetchedAt": "2026-10-24T22:42:31.430Z",
+      "sourceUrl": "https://orders.takimia.com/products/whirlpool-wdf330pahb-24-inch-built-in-dishwasher-with-1-hour-wash-heated-dry-and-soil-sensor-black",
+      "product": {
+        "id": 8357290016837,
+        "title": "Whirlpool WDF330PAHB 24-Inch Built-In Dishwasher with 1-Hour Wash, Heated Dry and Soil Sensor - Black",
+        "handle": "whirlpool-wdf330pahb-24-inch-built-in-dishwasher-with-1-hour-wash-heated-dry-and-soil-sensor-black",
+        "sourceUrl": "https://orders.takimia.com/products/whirlpool-wdf330pahb-24-inch-built-in-dishwasher-with-1-hour-wash-heated-dry-and-soil-sensor-black",
+        "sourceEvidence": {
+          "offerVariantId": "46118165413957",
+          "formVariantId": "46118165413957",
+          "productId": "8357290016837",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118165413957,
+            "title": "Default Title",
+            "sku": "TAKIMIA-WHIRLPOOL-WDF330PAHB-24-INCH-B",
+            "price": "207.21",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/yaheetech-11-x-11-ft-pop-up-gazebo-with-mesh-sidewalls-4-sandbags-and-double-tier-roof-yttp9t0002001": {
+      "fetchedAt": "2026-10-24T22:42:32.627Z",
+      "sourceUrl": "https://orders.takimia.com/products/yaheetech-11-x-11-ft-pop-up-gazebo-with-mesh-sidewalls-4-sandbags-and-double-tier-roof-yttp9t0002001",
+      "product": {
+        "id": 8357290049605,
+        "title": "Yaheetech 11 x 11 ft. Pop-Up Gazebo with Mesh Sidewalls, 4 Sandbags and Double-Tier Roof (YTtp9t0002001)",
+        "handle": "yaheetech-11-x-11-ft-pop-up-gazebo-with-mesh-sidewalls-4-sandbags-and-double-tier-roof-yttp9t0002001",
+        "sourceUrl": "https://orders.takimia.com/products/yaheetech-11-x-11-ft-pop-up-gazebo-with-mesh-sidewalls-4-sandbags-and-double-tier-roof-yttp9t0002001",
+        "sourceEvidence": {
+          "offerVariantId": "46118165446725",
+          "formVariantId": "46118165446725",
+          "productId": "8357290049605",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118165446725,
+            "title": "Default Title",
+            "sku": "TAKIMIA-YAHEETECH-11-X-11-FT-POP-UP-GA",
+            "price": "189.08",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/z-grills-1000e-8-in-1-wood-pellet-grill-and-smoker-zpg-1000e": {
+      "fetchedAt": "2026-10-24T22:42:33.853Z",
+      "sourceUrl": "https://orders.takimia.com/products/z-grills-1000e-8-in-1-wood-pellet-grill-and-smoker-zpg-1000e",
+      "product": {
+        "id": 8357290082373,
+        "title": "Z GRILLS 1000E 8-in-1 Wood Pellet Grill and Smoker (ZPG-1000E)",
+        "handle": "z-grills-1000e-8-in-1-wood-pellet-grill-and-smoker-zpg-1000e",
+        "sourceUrl": "https://orders.takimia.com/products/z-grills-1000e-8-in-1-wood-pellet-grill-and-smoker-zpg-1000e",
+        "sourceEvidence": {
+          "offerVariantId": "46118165479493",
+          "formVariantId": "46118165479493",
+          "productId": "8357290082373",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118165479493,
+            "title": "Default Title",
+            "sku": "TAKIMIA-Z-GRILLS-1000E-8-IN-1-WOOD-PEL",
+            "price": "213.74",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/zline-autograph-edition-36-in-dual-fuel-range-with-gold-accents-raz-36-g": {
+      "fetchedAt": "2026-10-24T22:42:35.196Z",
+      "sourceUrl": "https://orders.takimia.com/products/zline-autograph-edition-36-in-dual-fuel-range-with-gold-accents-raz-36-g",
+      "product": {
+        "id": 8357290147909,
+        "title": "ZLINE Autograph Edition 36 in. Dual-Fuel Range with Gold Accents (RAZ-36-G)",
+        "handle": "zline-autograph-edition-36-in-dual-fuel-range-with-gold-accents-raz-36-g",
+        "sourceUrl": "https://orders.takimia.com/products/zline-autograph-edition-36-in-dual-fuel-range-with-gold-accents-raz-36-g",
+        "sourceEvidence": {
+          "offerVariantId": "46118165545029",
+          "formVariantId": "46118165545029",
+          "productId": "8357290147909",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118165545029,
+            "title": "Default Title",
+            "sku": "TAKIMIA-ZLINE-AUTOGRAPH-EDITION-36-IN-",
+            "price": "1283.04",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/zline-legacy-30-in-dual-fuel-range-with-gas-cooktop-and-electric-convection-oven-ra30": {
+      "fetchedAt": "2026-10-24T22:42:36.430Z",
+      "sourceUrl": "https://orders.takimia.com/products/zline-legacy-30-in-dual-fuel-range-with-gas-cooktop-and-electric-convection-oven-ra30",
+      "product": {
+        "id": 8357290213445,
+        "title": "ZLINE Legacy 30 in. Dual-Fuel Range with Gas Cooktop and Electric Convection Oven (RA30)",
+        "handle": "zline-legacy-30-in-dual-fuel-range-with-gas-cooktop-and-electric-convection-oven-ra30",
+        "sourceUrl": "https://orders.takimia.com/products/zline-legacy-30-in-dual-fuel-range-with-gas-cooktop-and-electric-convection-oven-ra30",
+        "sourceEvidence": {
+          "offerVariantId": "46118165643333",
+          "formVariantId": "46118165643333",
+          "productId": "8357290213445",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118165643333,
+            "title": "Default Title",
+            "sku": "TAKIMIA-ZLINE-LEGACY-30-IN-DUAL-FUEL-R",
+            "price": "926.64",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/zline-legacy-30-in-dual-fuel-range-with-brass-burners-black-stainless-steel-rab-br-30": {
+      "fetchedAt": "2026-10-24T22:42:37.827Z",
+      "sourceUrl": "https://orders.takimia.com/products/zline-legacy-30-in-dual-fuel-range-with-brass-burners-black-stainless-steel-rab-br-30",
+      "product": {
+        "id": 8357290180677,
+        "title": "ZLINE Legacy 30 in. Dual-Fuel Range with Brass Burners, Black Stainless Steel (RAB-BR-30)",
+        "handle": "zline-legacy-30-in-dual-fuel-range-with-brass-burners-black-stainless-steel-rab-br-30",
+        "sourceUrl": "https://orders.takimia.com/products/zline-legacy-30-in-dual-fuel-range-with-brass-burners-black-stainless-steel-rab-br-30",
+        "sourceEvidence": {
+          "offerVariantId": "46118165610565",
+          "formVariantId": "46118165610565",
+          "productId": "8357290180677",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118165610565,
+            "title": "Default Title",
+            "sku": "TAKIMIA-ZLINE-LEGACY-30-IN-DUAL-FUEL-R",
+            "price": "1078.11",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/zline-legacy-36-in-dual-fuel-range-with-6-burner-gas-cooktop-and-electric-convection-oven-ra36": {
+      "fetchedAt": "2026-10-24T22:42:38.860Z",
+      "sourceUrl": "https://orders.takimia.com/products/zline-legacy-36-in-dual-fuel-range-with-6-burner-gas-cooktop-and-electric-convection-oven-ra36",
+      "product": {
+        "id": 8357290246213,
+        "title": "ZLINE Legacy 36 in. Dual-Fuel Range with 6-Burner Gas Cooktop and Electric Convection Oven (RA36)",
+        "handle": "zline-legacy-36-in-dual-fuel-range-with-6-burner-gas-cooktop-and-electric-convection-oven-ra36",
+        "sourceUrl": "https://orders.takimia.com/products/zline-legacy-36-in-dual-fuel-range-with-6-burner-gas-cooktop-and-electric-convection-oven-ra36",
+        "sourceEvidence": {
+          "offerVariantId": "46118165676101",
+          "formVariantId": "46118165676101",
+          "productId": "8357290246213",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118165676101,
+            "title": "Default Title",
+            "sku": "TAKIMIA-ZLINE-LEGACY-36-IN-DUAL-FUEL-R",
+            "price": "1273.14",
+            "available": true
+          }
+        ]
+      }
+    },
+    "https://orders.takimia.com/products/zline-legacy-48-in-dual-fuel-range-with-7-burner-gas-cooktop-and-electric-double-oven-ra48": {
+      "fetchedAt": "2026-10-24T22:42:40.134Z",
+      "sourceUrl": "https://orders.takimia.com/products/zline-legacy-48-in-dual-fuel-range-with-7-burner-gas-cooktop-and-electric-double-oven-ra48",
+      "product": {
+        "id": 8357290278981,
+        "title": "ZLINE Legacy 48 in. Dual-Fuel Range with 7-Burner Gas Cooktop and Electric Double Oven (RA48)",
+        "handle": "zline-legacy-48-in-dual-fuel-range-with-7-burner-gas-cooktop-and-electric-double-oven-ra48",
+        "sourceUrl": "https://orders.takimia.com/products/zline-legacy-48-in-dual-fuel-range-with-7-burner-gas-cooktop-and-electric-double-oven-ra48",
+        "sourceEvidence": {
+          "offerVariantId": "46118165872709",
+          "formVariantId": "46118165872709",
+          "productId": "8357290278981",
+          "currency": "USD"
+        },
+        "variants": [
+          {
+            "id": 46118165872709,
+            "title": "Default Title",
+            "sku": "TAKIMIA-ZLINE-LEGACY-48-IN-DUAL-FUEL-R",
+            "price": "1192.95",
+            "available": true
+          }
+        ]
+      }
+    }
+  }
+}
