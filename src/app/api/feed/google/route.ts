@@ -81,7 +81,8 @@ export async function GET() {
 
         const gtin = escapeXml(p.gtin || p.meta?.gtin || p.meta?.upc || p.meta?.ean || p.meta?.barcode || '');
         const mpn = escapeXml(p.mpn || p.meta?.mpn || '');
-        const hasIdentifier = Boolean(gtin || mpn);
+        const forceNoIdentifier = p.meta?.gmc_identifier_exists === false || String(p.meta?.gmc_identifier_exists || '').toLowerCase() === 'no';
+        const hasIdentifier = !forceNoIdentifier && Boolean(gtin || mpn);
 
         const identifierTags = hasIdentifier
           ? `${gtin ? `\n      <g:gtin>${gtin}</g:gtin>` : ''}${mpn ? `\n      <g:mpn>${mpn}</g:mpn>` : ''}\n      <g:identifier_exists>yes</g:identifier_exists>`

@@ -62,6 +62,10 @@ function mapConditionToGMC(condition: string): string {
 
 function identifierTags(product: Product): string {
   const meta = product.meta || {};
+  const forceNoIdentifier = meta.gmc_identifier_exists === false || String(meta.gmc_identifier_exists || '').toLowerCase() === 'no';
+  if (forceNoIdentifier) {
+    return '    <g:identifier_exists>no</g:identifier_exists>';
+  }
   const gtin = String(meta.gtin || meta.upc || meta.ean || meta.barcode || '').trim();
   const mpn = String(meta.mpn || '').trim();
   const tags = [
