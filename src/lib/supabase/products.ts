@@ -59,7 +59,13 @@ export function filterPublicReviews(value: unknown): Review[] {
 
 // Transform Supabase row to Product type
 export function transformProduct(row: any): Product {
-  const meta = row.meta || {};
+  const rawMeta = row.meta || {};
+  const {
+    source_url: _sourceUrl,
+    source_store: _sourceStore,
+    source_collection: _sourceCollection,
+    ...meta
+  } = rawMeta;
   // Legacy stores save publication in metadata; missing status must never publish a draft.
   const published = (typeof meta.published === 'boolean' ? meta.published : row.published === true)
     && meta.is_draft !== true && meta.draft !== true;

@@ -122,7 +122,7 @@ const Footer = () => {
             <h3 className="text-lg font-semibold text-[#F5F2EC] mb-4">Navigation</h3>
             <ul className="space-y-2">
               <li><Link href="/" className="hover:text-[#C8D9CE] transition-colors duration-300">Home</Link></li>
-              <li><Link href="/#products" className="hover:text-[#C8D9CE] transition-colors duration-300">Products</Link></li>
+              <li><Link href="/products" className="hover:text-[#C8D9CE] transition-colors duration-300">Products</Link></li>
               <li><Link href="/#featured" className="hover:text-[#C8D9CE] transition-colors duration-300">Featured</Link></li>
               <li><Link href="/track" className="hover:text-[#C8D9CE] transition-colors duration-300">Track Order</Link></li>
               <li><Link href="/livechat" className="hover:text-[#C8D9CE] transition-colors duration-300 font-semibold text-white">Live Chat</Link></li>

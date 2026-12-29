@@ -7,9 +7,9 @@ import { isCompareMagOutdoorProduct } from '@/config/categories';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'Holiday Sale | CompareMag Patio & Outdoor Furniture',
+  title: 'Collection & Offers | CompareMag Patio & Outdoor Furniture',
   description:
-    'Shop discounted CompareMag outdoor and patio furniture including sectional sofas, dining sets, lounge chairs, fire pit tables, umbrellas, and outdoor accessories with free US shipping.',
+    'Shop CompareMag outdoor and patio furniture including sectional sofas, dining sets, lounge chairs, fire pit tables, umbrellas, and outdoor accessories with free US shipping.',
 };
 
 export default async function SalePage() {
@@ -23,18 +23,22 @@ export default async function SalePage() {
       product.originalPrice > product.price,
   );
 
-  const displayedProducts =
-    saleProducts.length > 0
-      ? saleProducts
-      : products.filter((p) => p.published !== false && p.inStock !== false && isCompareMagOutdoorProduct(p));
+  const hasActiveSale = saleProducts.length > 0;
+  const displayedProducts = hasActiveSale
+    ? saleProducts
+    : products.filter((p) => p.published !== false && p.inStock !== false && isCompareMagOutdoorProduct(p));
 
   return (
     <main className="min-h-screen bg-[#F5F2EC]">
       <section className="bg-[#1F3A2E] px-4 py-14 text-white">
         <div className="container mx-auto max-w-7xl">
-          <h1 className="text-3xl font-bold sm:text-4xl lg:text-5xl">Holiday Sale</h1>
+          <h1 className="text-3xl font-bold sm:text-4xl lg:text-5xl">
+            {hasActiveSale ? 'Seasonal Offers' : 'CompareMag Collection'}
+          </h1>
           <p className="mt-3 max-w-2xl text-base text-[#F5F2EC]/85 sm:text-lg">
-            Save on durable, weather-resistant patio and garden furniture with free standard US shipping.
+            {hasActiveSale
+              ? 'Save on select durable, weather-resistant patio and garden furniture with free standard US shipping.'
+              : 'Explore our current outdoor and patio furniture collection with free standard US shipping.'}
           </p>
         </div>
       </section>

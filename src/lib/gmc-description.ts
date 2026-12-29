@@ -67,6 +67,25 @@ export function toGmcPlainText(value: string): string {
     .trim();
 }
 
+function formatAttributeValue(value: unknown): string {
+  if (Array.isArray(value)) {
+    return value
+      .map((entry) => String(entry ?? '').trim())
+      .filter(Boolean)
+      .join(', ');
+  }
+  if (value === null || value === undefined) return '';
+  return String(value).trim();
+}
+
+function appendIfMissing(parts: string[], label: string, value: unknown, existingText: string): void {
+  const formatted = formatAttributeValue(value);
+  if (!formatted) return;
+  const labelRegex = new RegExp(`(?:^|[\\s.;,])${label}\\s*:`, 'i');
+  if (labelRegex.test(existingText)) return;
+  parts.push(`${label}: ${formatted}.`);
+}
+
 /**
  * Enriches a product description for GMC by adding relevant attributes
  * that help with product matching and search visibility.
@@ -80,41 +99,17 @@ export function enrichGmcDescription(product: ProductLike): string {
     parts.push(`Brand: ${product.brand}.`);
   }
 
-  // Add condition if specified
-  if (product.condition) {
-    parts.push(`Condition: ${product.condition}.`);
-  }
+  // Add condition if specified and not already present
+  appendIfMissing(parts, 'Condition', product.condition, baseDescription);
 
   // Add relevant meta attributes
   if (product.meta) {
     const { meta } = product;
-
-    // Add color if available
-    if (meta.gmc_color || meta.color) {
-      const color = meta.gmc_color || meta.color;
-      parts.push(`Color: ${color}.`);
-    }
-
-    // Add size if available
-    if (meta.gmc_size || meta.size) {
-      const size = meta.gmc_size || meta.size;
-      parts.push(`Size: ${size}.`);
-    }
-
-    // Add material if available
-    if (meta.material) {
-      parts.push(`Material: ${meta.material}.`);
-    }
-
-    // Add weight if available
-    if (meta.weight) {
-      parts.push(`Weight: ${meta.weight}.`);
-    }
-
-    // Add dimensions if available
-    if (meta.dimensions) {
-      parts.push(`Dimensions: ${meta.dimensions}.`);
-    }
+    appendIfMissing(parts, 'Color', meta.gmc_color || meta.color, baseDescription);
+    appendIfMissing(parts, 'Size', meta.gmc_size || meta.size, baseDescription);
+    appendIfMissing(parts, 'Material', meta.material, baseDescription);
+    appendIfMissing(parts, 'Weight', meta.weight, baseDescription);
+    appendIfMissing(parts, 'Dimensions', meta.dimensions, baseDescription);
   }
 
   return parts.join(' ').trim();

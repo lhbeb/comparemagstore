@@ -12,6 +12,7 @@ import { isGmcFeedEligibleProduct } from '@/lib/gmc';
 import { enrichGmcDescription, hasGmcDescriptionProvenanceLeak, toGmcPlainText } from '@/lib/gmc-description';
 import { deriveGmcAttributes } from '@/lib/gmc-attributes';
 import { isCompareMagOutdoorProduct } from '@/config/categories';
+import { toCompareMagProductImageUrl } from '@/lib/productImageUrls';
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!;
 const supabaseServiceKey = process.env.SUPABASE_SERVICE_ROLE_KEY!;
@@ -74,14 +75,17 @@ function identifierTags(product: Product): string {
 }
 
 function generateProductXml(product: Product, baseUrl: string): string {
-  const images = product.images || [];
+  const images = (product.images || []).map((img) => {
+    const proxied = toCompareMagProductImageUrl(img);
+    try { return new URL(proxied, baseUrl).toString(); } catch { return proxied; }
+  });
   const imageLink = images[0] || `${baseUrl}/placeholder.jpg`;
   const additionalImages = images
     .slice(1, 11)
     .map((img) => `    <g:additional_image_link>${escapeXml(img)}</g:additional_image_link>`)
     .join('\n');
 
-  const availability = product.in_stock ? 'in stock' : 'out of stock';
+  const availability = product.in_stock ? 'in_stock' : 'out_of_stock';
   const condition = mapConditionToGMC(product.condition);
   const brand = escapeXml((product.brand || 'CompareMag').trim());
   const gmcAttributes = deriveGmcAttributes(product);
@@ -89,6 +93,15 @@ function generateProductXml(product: Product, baseUrl: string): string {
   // Clean and truncate title and description
   const title = escapeXml(product.title.substring(0, 150));
   const description = escapeXml(toGmcPlainText(enrichGmcDescription(product)).substring(0, 5000));
+  const shippingTags = `    <g:shipping>
+      <g:country>US</g:country>
+      <g:service>Free Standard Shipping</g:service>
+      <g:price>0.00 USD</g:price>
+      <g:min_handling_time>0</g:min_handling_time>
+      <g:max_handling_time>1</g:max_handling_time>
+      <g:min_transit_time>5</g:min_transit_time>
+      <g:max_transit_time>9</g:max_transit_time>
+    </g:shipping>`;
   
   return `  <item>
     <g:id>${escapeXml(formatCompareMagGmcId(product))}</g:id>
@@ -104,6 +117,7 @@ ${additionalImages}
     <g:product_type>${escapeXml(product.category.trim())}</g:product_type>
 ${gmcAttributes.googleProductCategory ? `    <g:google_product_category>${escapeXml(gmcAttributes.googleProductCategory)}</g:google_product_category>\n` : ''}
 ${gmcAttributes.gender ? `    <g:gender>${escapeXml(gmcAttributes.gender)}</g:gender>\n` : ''}${gmcAttributes.ageGroup ? `    <g:age_group>${escapeXml(gmcAttributes.ageGroup)}</g:age_group>\n` : ''}${identifierTags(product)}
+${shippingTags}
   </item>`;
 }
 

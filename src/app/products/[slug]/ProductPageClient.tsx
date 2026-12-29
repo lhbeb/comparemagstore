@@ -143,35 +143,6 @@ function ProductWalletCtas({
   );
 }
 
-function ProductPurchaseSocialProof({ productSlug }: { productSlug: string }) {
-  const [demoPurchaseCount, setDemoPurchaseCount] = useState<number | null>(null);
-
-  useEffect(() => {
-    const storageKey = `comparemag-demo-purchase-count:${productSlug}`;
-    const savedCount = Number(window.localStorage.getItem(storageKey));
-    if (Number.isInteger(savedCount) && savedCount >= 104 && savedCount <= 216) {
-      setDemoPurchaseCount(savedCount);
-      return;
-    }
-
-    const count = Math.floor(Math.random() * (216 - 104 + 1)) + 104;
-    window.localStorage.setItem(storageKey, String(count));
-    setDemoPurchaseCount(count);
-  }, [productSlug]);
-
-  if (demoPurchaseCount === null) return null;
-
-  return (
-    <div className="mb-2 flex items-center gap-2 rounded-lg border border-[#C8D9CE] bg-[#F5F2EC] px-3 py-2 text-sm text-[#1F3A2E]">
-      <span aria-hidden="true" className="shrink-0">😬</span>
-      <span>
-        <strong className="font-bold">Going fast!</strong>{' '}
-        <span className="font-normal">{demoPurchaseCount} people have recently purchased.</span>
-      </span>
-    </div>
-  );
-}
-
 export default function ProductPageClient({
   product: initialProduct,
   sellerReviews = [],
@@ -813,11 +784,6 @@ export default function ProductPageClient({
                   </>
                 )}
               </div>
-              {clearanceBannerEnabled && (
-                <div className="mt-3 lg:hidden">
-                  <ProductPurchaseSocialProof productSlug={product.slug} />
-                </div>
-              )}
 
               {/* Size Selector Section */}
               {!!(product?.meta?.has_mens_sizes || product?.meta?.has_womens_sizes || product?.meta?.hasSizes) && (
@@ -908,11 +874,6 @@ export default function ProductPageClient({
                   </div>
                 ) : (
                   <>
-                    {clearanceBannerEnabled && (
-                      <div className="hidden lg:block">
-                        <ProductPurchaseSocialProof productSlug={product.slug} />
-                      </div>
-                    )}
                     <div className="flex gap-3 lg:flex-col lg:gap-3">
                       {/* Share Button - Mobile Only */}
                       <button
@@ -1089,7 +1050,7 @@ export default function ProductPageClient({
               <div className="border-b border-[#EAE5DC] px-6 py-6 sm:px-8">
                 <h2 className="text-2xl font-semibold text-[#262626]">Outdoor Furniture FAQs</h2>
                 <p className="mt-2 max-w-2xl text-sm leading-7 text-[#5C6158]">
-                  Answers about machine details, included accessories, ordering, delivery, returns, and support.
+                  Answers about product details, included accessories, ordering, delivery, returns, and support.
                 </p>
               </div>
 

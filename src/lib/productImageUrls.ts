@@ -7,7 +7,7 @@ export const PRODUCT_MEDIA_VERSION = '20261022-binary-repair-1';
 function getSiteOrigin(): string {
   const configured = (process.env.NEXT_PUBLIC_BASE_URL || '').trim().replace(/\/$/, '');
   if (configured) return configured;
-  return 'https://www.comparemag.com';
+  return 'https://comparemag.com';
 }
 
 export function encodeStoragePath(path: string): string {
