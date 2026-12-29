@@ -1,4 +1,5 @@
 import React, { Suspense } from 'react';
+import ParallaxHero from '@/components/ParallaxHero';
 import Hero from '@/components/Hero';
 import SameDayShipping from '@/components/SameDayShipping';
 import HomeProductSection from '@/components/HomeProductSection';
@@ -34,6 +35,7 @@ export default async function HomePage() {
         <Suspense fallback={null}>
           <ScrollToTop />
         </Suspense>
+        <ParallaxHero />
         <Hero products={products} />
         <PopularCategories products={products} />
 

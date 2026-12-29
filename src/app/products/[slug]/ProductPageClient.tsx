@@ -162,7 +162,7 @@ function ProductPurchaseSocialProof({ productSlug }: { productSlug: string }) {
   if (demoPurchaseCount === null) return null;
 
   return (
-    <div className="mb-2 flex items-center gap-2 rounded-lg border border-[#B85D3B]/50 bg-[#B85D3B]/10 px-3 py-2 text-sm text-[#16221C]">
+    <div className="mb-2 flex items-center gap-2 rounded-lg border border-[#C8D9CE] bg-[#F5F2EC] px-3 py-2 text-sm text-[#1F3A2E]">
       <span aria-hidden="true" className="shrink-0">😬</span>
       <span>
         <strong className="font-bold">Going fast!</strong>{' '}
@@ -807,7 +807,7 @@ export default function ProductPageClient({
                     <span className="text-xl text-gray-400 line-through font-medium">
                       {formatMarketPrice(original_price, getMarket(product?.meta?.targetMarket))}
                     </span>
-                    <span className="inline-flex items-center rounded-md bg-green-50 px-2 py-1 text-xs font-semibold text-green-700 ring-1 ring-inset ring-green-600/20">
+                    <span className="inline-flex items-center rounded-md bg-[#E8F0EC] px-2 py-1 text-xs font-semibold text-[#1F3A2E] ring-1 ring-inset ring-[#1F3A2E]/20">
                       {Math.round((1 - price / original_price) * 100)}% OFF
                     </span>
                   </>
@@ -1073,15 +1073,16 @@ export default function ProductPageClient({
             </div>
           )}
           <RecommendedProducts currentProductSlug={slug} />
-          <div className="mt-8">
-            <SameDayShipping
-              fullWidth={true}
-              contained={true}
-              showReturnsSupport={false}
-              imageSrc="/comparemag-fulfillment-warehouse.png"
-            />
-          </div>
+        </div>
 
+        <div className="mt-12 w-full">
+          <SameDayShipping
+            showReturnsSupport={false}
+            imageSrc="/comparemag-fulfillment-warehouse.png"
+          />
+        </div>
+
+        <div className="container mx-auto px-4">
           {/* Product FAQs appear before the global Instagram section. */}
           <div className="mt-16 w-full">
             <section className="rounded-[24px] border border-[#E2DDD3] bg-white">

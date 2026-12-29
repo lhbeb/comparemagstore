@@ -29,7 +29,7 @@ export default function ClearanceSaleBanner() {
           <div className="relative z-10 flex min-h-[260px] items-center px-5 py-8 sm:min-h-[290px] sm:px-8">
             <div className="max-w-xl">
               <Link href="/" aria-label="CompareMag home" className="mb-5 inline-flex">
-                <Image src="/comparemaglogo.svg" alt="CompareMag" width={192} height={48} unoptimized className="h-[38px] w-auto object-contain" />
+                <Image src="/comparemaglogo.svg" alt="CompareMag" width={208} height={32} unoptimized className="h-8 w-auto object-contain" />
               </Link>
 
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#B85D3B]">

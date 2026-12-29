@@ -18,9 +18,9 @@ const ShippingInfo: React.FC<ShippingInfoProps> = ({ className = '', targetMarke
   return (
     <div className={`overflow-hidden rounded-xl border border-[#E2DDD3] bg-white ${className}`}>
       <div className="grid grid-cols-1 divide-y divide-[#EAE5DC] sm:grid-cols-2 sm:divide-x sm:divide-y-0 xl:grid-cols-4">
-        <div className="bg-[#F3FAFD] px-4 py-4 sm:px-5">
+        <div className="bg-[#FAF8F4] px-4 py-4 sm:px-5">
           <div className="flex items-start gap-3">
-            <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-lg bg-[#DDF5FC] text-[#1F3A2E]">
+            <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-lg bg-[#EAE5DC] text-[#1F3A2E]">
               <Gift className="h-5 w-5" strokeWidth={1.9} />
             </div>
             <div className="min-w-0">

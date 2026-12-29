@@ -21,7 +21,10 @@ export default function PopularCategories({ products }: PopularCategoriesProps) 
   const usedProductIds = new Set<string>();
   const usedImages = new Set<string>();
 
-  const categories = CATALOG_NAVIGATION.filter((item) => item.categoryKey !== 'all-products').map((navItem) => {
+  const categories = CATALOG_NAVIGATION
+    .filter((item) => item.categoryKey !== 'all-products' && item.categoryKey !== 'umbrellas')
+    .slice(0, 5)
+    .map((navItem) => {
     const name = navItem.label;
     const categoryProducts = products.filter((product) => productMatchesCategory(product, navItem));
     const href = navItem.href;

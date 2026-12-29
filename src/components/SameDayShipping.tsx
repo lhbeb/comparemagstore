@@ -54,7 +54,7 @@ const SameDayShipping: React.FC<SameDayShippingProps> = ({
 
   const lowerCards = (
     <div className={`mx-auto w-full ${fullWidth ? '' : 'max-w-7xl'}`}>
-      <div className="mb-8 grid grid-cols-1 gap-6 md:grid-cols-3">
+      <div className={`${showReturnsSupport ? 'mb-8 ' : ''}grid grid-cols-1 gap-6 md:grid-cols-3`}>
         <div className="rounded-xl bg-white p-6 shadow-sm">
           <div className="flex items-start gap-4">
             <div className="shrink-0 rounded-full bg-[#1F3A2E] p-3">
@@ -129,7 +129,7 @@ const SameDayShipping: React.FC<SameDayShippingProps> = ({
   }
 
   return (
-    <section className="w-full bg-[#F5F2EC] pb-16">
+    <section className={`w-full bg-[#F5F2EC] ${showReturnsSupport ? 'pb-16' : 'pb-10'}`}>
       {heroBanner}
       <div className="container mx-auto px-4 pt-10">{lowerCards}</div>
     </section>

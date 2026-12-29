@@ -211,7 +211,7 @@ export default function RootLayout({
                   "@type": "SearchAction",
                   "target": {
                     "@type": "EntryPoint",
-                    "urlTemplate": "https://comparemag.com/api/products/search?q={search_term_string}"
+                    "urlTemplate": "https://comparemag.com/search?query={search_term_string}"
                   },
                   "query-input": "required name=search_term_string"
                 }

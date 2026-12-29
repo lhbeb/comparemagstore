@@ -178,7 +178,7 @@ const TrackPage = () => {
                   <button
                     type="submit"
                     disabled={!isScriptReady || isSubmitting}
-                    className="inline-flex h-14 items-center justify-center rounded-2xl bg-[#B85D3B] px-6 text-sm font-semibold text-white transition hover:bg-[#9C4A2B] disabled:cursor-not-allowed disabled:bg-[#D7DEF0] disabled:text-[#6E7AA1]"
+                    className="inline-flex h-14 items-center justify-center rounded-2xl bg-[#1F3A2E] px-6 text-sm font-semibold text-white transition hover:bg-[#16221C] disabled:cursor-not-allowed disabled:bg-[#E2DDD3] disabled:text-[#72786E]"
                   >
                     {isSubmitting ? "Loading..." : "Track Order"}
                   </button>

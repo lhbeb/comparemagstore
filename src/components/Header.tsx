@@ -224,11 +224,11 @@ const Header = () => {
               <Image
                 src="/comparemaglogo.svg"
                 alt="CompareMag Logo"
-                width={216}
-                height={53}
+                width={234}
+                height={36}
                 priority
                 unoptimized
-                className="h-[43px] sm:h-12 w-auto object-contain"
+                className="h-7 sm:h-9 w-auto object-contain"
               />
             </Link>
 
