@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     siteName: "CompareMag",
     images: [
       {
-        url: "/comparemag-og.png",
+        url: "/comparemag-og.png?v=2",
         width: 1200,
         height: 630,
         alt: "CompareMag | Patio & Outdoor Furniture",
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "CompareMag | Patio & Outdoor Furniture",
     description: "CompareMag is an outdoor furniture brand specializing in premium patio and garden furniture built for comfort, durability, and sustainability.",
-    images: ["/comparemag-og.png"],
+    images: ["/comparemag-og.png?v=2"],
   },
   icons: {
     icon: [
