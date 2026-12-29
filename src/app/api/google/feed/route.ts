@@ -114,9 +114,9 @@ ${additionalImages}
     <g:availability>${availability}</g:availability>
     <g:condition>${condition}</g:condition>
     <g:brand>${brand}</g:brand>
-    <g:product_type>${escapeXml(product.category.trim())}</g:product_type>
+    <g:product_type>${escapeXml(String(product.meta?.gmc_product_type || product.category).trim())}</g:product_type>
 ${gmcAttributes.googleProductCategory ? `    <g:google_product_category>${escapeXml(gmcAttributes.googleProductCategory)}</g:google_product_category>\n` : ''}
-${gmcAttributes.gender ? `    <g:gender>${escapeXml(gmcAttributes.gender)}</g:gender>\n` : ''}${gmcAttributes.ageGroup ? `    <g:age_group>${escapeXml(gmcAttributes.ageGroup)}</g:age_group>\n` : ''}${identifierTags(product)}
+${product.meta?.gmc_color ? `    <g:color>${escapeXml(String(product.meta.gmc_color))}</g:color>\n` : ''}${product.meta?.gmc_size ? `    <g:size>${escapeXml(String(product.meta.gmc_size))}</g:size>\n` : ''}${product.meta?.gmc_material ? `    <g:material>${escapeXml(String(product.meta.gmc_material))}</g:material>\n` : ''}${gmcAttributes.gender ? `    <g:gender>${escapeXml(gmcAttributes.gender)}</g:gender>\n` : ''}${gmcAttributes.ageGroup ? `    <g:age_group>${escapeXml(gmcAttributes.ageGroup)}</g:age_group>\n` : ''}${identifierTags(product)}
 ${shippingTags}
   </item>`;
 }

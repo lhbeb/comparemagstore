@@ -59,7 +59,7 @@ export async function GET() {
         const availability = p.inStock === false ? 'out_of_stock' : 'in_stock';
         const condition = mapConditionToGmc(p.condition);
         const brand = escapeXml((p.brand || 'CompareMag').trim());
-        const category = escapeXml((p.category || 'Home & Garden').trim());
+        const category = escapeXml(String(p.meta?.gmc_product_type || p.category || 'Home & Garden').trim());
 
         let imageLink = '';
         if (p.images && p.images.length > 0) {
@@ -103,9 +103,10 @@ export async function GET() {
           ? `\n      <g:google_product_category>${escapeXml(gmcAttributes.googleProductCategory)}</g:google_product_category>`
           : '';
         const gmcAgeGroup = gmcAttributes.ageGroup ? `\n      <g:age_group>${escapeXml(gmcAttributes.ageGroup)}</g:age_group>` : '';
-        const gmcColor = p.meta?.gmc_color ? `\n      <g:color>${escapeXml(p.meta.gmc_color)}</g:color>` : '';
+        const gmcColor = p.meta?.gmc_color ? `\n      <g:color>${escapeXml(String(p.meta.gmc_color))}</g:color>` : '';
         const gmcGender = gmcAttributes.gender ? `\n      <g:gender>${escapeXml(gmcAttributes.gender)}</g:gender>` : '';
-        const gmcSize = p.meta?.gmc_size ? `\n      <g:size>${escapeXml(p.meta.gmc_size)}</g:size>` : '';
+        const gmcSize = p.meta?.gmc_size ? `\n      <g:size>${escapeXml(String(p.meta.gmc_size))}</g:size>` : '';
+        const gmcMaterial = p.meta?.gmc_material ? `\n      <g:material>${escapeXml(String(p.meta.gmc_material))}</g:material>` : '';
         const itemGroupId = p.meta?.item_group_id || p.meta?.itemGroupId;
         const gmcItemGroupId = itemGroupId ? `\n      <g:item_group_id>${escapeXml(String(itemGroupId))}</g:item_group_id>` : '';
         const shippingWeight = p.meta?.shipping_weight || p.meta?.shippingWeight;
@@ -122,7 +123,7 @@ export async function GET() {
       <g:availability>${availability}</g:availability>
       <g:condition>${condition}</g:condition>
       <g:brand>${brand}</g:brand>
-      <g:product_type>${category}</g:product_type>${gmcCategory}${gmcAgeGroup}${gmcColor}${gmcGender}${gmcSize}${gmcItemGroupId}${gmcShippingWeight}${identifierTags}${shippingTags}
+      <g:product_type>${category}</g:product_type>${gmcCategory}${gmcAgeGroup}${gmcColor}${gmcGender}${gmcSize}${gmcMaterial}${gmcItemGroupId}${gmcShippingWeight}${identifierTags}${shippingTags}
     </item>`;
       })
       .join('');
