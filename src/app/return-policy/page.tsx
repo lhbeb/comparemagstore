@@ -184,7 +184,7 @@ export default function ReturnPolicyPage() {
             <p>All returns are handled <strong>by mail</strong>. Here&apos;s how it works:</p>
             <ol className="list-decimal pl-6 space-y-3">
               <li>
-                <strong>Contact us</strong> at <a href="mailto:contact@comparemag.com" className="text-blue-600 hover:underline font-semibold">contact@comparemag.com</a> or call <span className="font-semibold">+1(786) 302-5205</span>.
+                <strong>Contact us</strong> at <a href="mailto:contact@comparemag.com" className="text-blue-600 hover:underline font-semibold">contact@comparemag.com</a> or call <span className="font-semibold">+1 (843) 815-8008</span>.
               </li>
               <li>
                 <strong>Use your free return label</strong>. A prepaid return label is included in your package; once we confirm your return request, attach it to the box.
@@ -250,7 +250,7 @@ export default function ReturnPolicyPage() {
                   <span>Phone</span>
                 </div>
                 <div className="text-sm text-gray-600 pl-7 space-y-1">
-                  <div>+1(786) 302-5205</div>
+                  <div>+1 (843) 815-8008</div>
                 </div>
 
                 <div className="flex items-center gap-2 font-bold text-[#1F3A2E] pt-2">
@@ -270,7 +270,7 @@ export default function ReturnPolicyPage() {
                 <div className="text-sm text-gray-600 pl-7 space-y-2">
                   <div>
                     <strong className="text-gray-900 block">Business Address:</strong>
-                    680 N Golden Key St, Gilbert Arizona 85233 United States
+                    503 Island West Park, Bluffton, SC 29910, United States
                   </div>
                 </div>
               </div>

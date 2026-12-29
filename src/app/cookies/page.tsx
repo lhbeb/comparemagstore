@@ -110,7 +110,7 @@ const CookiesPage = () => (
           <div className="bg-gray-50 rounded-lg p-6 space-y-3">
             <div>
               <div className="font-medium text-[#262626] mb-1">Phone:</div>
-              <div className="text-gray-600">+1(786) 302-5205</div>
+              <div className="text-gray-600">+1 (843) 815-8008</div>
             </div>
             <div>
               <div className="font-medium text-[#262626] mb-1">Email:</div>
@@ -118,7 +118,7 @@ const CookiesPage = () => (
             </div>
             <div>
               <div className="font-medium text-[#262626] mb-1">Business Address:</div>
-              <div className="text-gray-600">680 N Golden Key St, Gilbert Arizona 85233 United States</div>
+              <div className="text-gray-600">503 Island West Park, Bluffton, SC 29910, United States</div>
             </div>
             <div>
               <div className="font-medium text-[#262626] mb-1">Hours:</div>

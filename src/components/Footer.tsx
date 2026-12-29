@@ -30,8 +30,8 @@ const Footer = () => {
             <div className="space-y-2">
               <div className="flex items-center">
                 <Phone className="h-5 w-5 shrink-0 text-[#355B4A] mr-2" />
-                <a href="tel:+17863025205" className="hover:text-[#C8D9CE] transition-colors duration-300">
-                  <span className="font-semibold">United States:</span> +1(786) 302-5205
+                <a href="tel:+18438158008" className="hover:text-[#C8D9CE] transition-colors duration-300">
+                  <span className="font-semibold">United States:</span> +1 (843) 815-8008
                 </a>
               </div>
               <div className="flex items-center">
@@ -44,7 +44,7 @@ const Footer = () => {
                 <MapPin className="h-5 w-5 shrink-0 text-[#355B4A] mr-2 mt-1" />
                 <div>
                   <span className="block font-semibold text-white">Business Address</span>
-                  <span>680 N Golden Key St, Gilbert Arizona 85233 United States</span>
+                  <span>503 Island West Park, Bluffton, SC 29910, United States</span>
                 </div>
               </div>
               <div className="pt-2 flex flex-wrap gap-2.5">

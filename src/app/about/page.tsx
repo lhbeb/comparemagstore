@@ -49,19 +49,19 @@ export default function AboutPage() {
         'description':
           'CompareMag is an outdoor furniture brand specializing in stylish, durable, and weather-resistant patio and garden furniture that combines comfort, sustainability, and competitive pricing.',
         'email': 'contact@comparemag.com',
-        'telephone': ['+17863025205'],
+        'telephone': ['+18438158008'],
         'address': {
           '@type': 'PostalAddress',
-          'streetAddress': '680 N Golden Key St',
-          'addressLocality': 'Gilbert',
-          'addressRegion': 'AZ',
-          'postalCode': '85233',
+          'streetAddress': '503 Island West Park',
+          'addressLocality': 'Bluffton',
+          'addressRegion': 'SC',
+          'postalCode': '29910',
           'addressCountry': 'US',
         },
         'contactPoint': [
           {
             '@type': 'ContactPoint',
-            'telephone': '+17863025205',
+            'telephone': '+18438158008',
             'contactType': 'customer service',
             'areaServed': ['US'],
             'availableLanguage': ['en'],
@@ -203,7 +203,7 @@ export default function AboutPage() {
                 <MapPin className="h-6 w-6 text-[#1F3A2E]" />
                 <h3 className="text-xl font-bold text-[#262626]">US-Based Business</h3>
               </div>
-              <p className="text-gray-700">Our business contact address is in Gilbert, Arizona. Check the relevant product and policy pages for current delivery or pickup details.</p>
+              <p className="text-gray-700">Our business contact address is in Bluffton, South Carolina. Check the relevant product and policy pages for current delivery or pickup details.</p>
             </div>
           </div>
         </div>
@@ -256,7 +256,7 @@ export default function AboutPage() {
                 <MapPin className="h-5 w-5 text-[#1F3A2E]" />
                 <div className="font-medium text-[#262626]">Business Address</div>
               </div>
-              <div className="text-gray-600 ml-8">680 N Golden Key St, Gilbert, Arizona 85233, United States</div>
+              <div className="text-gray-600 ml-8">503 Island West Park, Bluffton, SC 29910, United States</div>
             </div>
             <div className="bg-[#F5F2EC] rounded-xl p-6 border border-[#1F3A2E]/10">
               <div className="flex items-center gap-3 mb-3">
@@ -264,8 +264,8 @@ export default function AboutPage() {
                 <div className="font-medium text-[#262626]">Phone</div>
               </div>
               <div className="ml-8 text-gray-600">
-                <a href="tel:+17863025205" className="hover:text-[#1F3A2E] transition-colors">
-                  +1 (786) 302-5205
+                <a href="tel:+18438158008" className="hover:text-[#1F3A2E] transition-colors">
+                  +1 (843) 815-8008
                 </a>
               </div>
             </div>

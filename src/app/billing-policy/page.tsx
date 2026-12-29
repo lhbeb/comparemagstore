@@ -39,7 +39,7 @@ export default function BillingPolicyPage() {
         </section>
         <section className="space-y-4 rounded-2xl bg-white p-6 shadow-sm sm:p-8">
           <h2 className="text-2xl font-bold text-[#262626]">Questions</h2>
-          <p>For billing questions, contact <a className="font-semibold text-[#1F3A2E] underline" href="mailto:contact@comparemag.com">contact@comparemag.com</a> or call +1 (786) 302-5205.</p>
+          <p>For billing questions, contact <a className="font-semibold text-[#1F3A2E] underline" href="mailto:contact@comparemag.com">contact@comparemag.com</a> or call +1 (843) 815-8008.</p>
         </section>
       </article>
     </main>

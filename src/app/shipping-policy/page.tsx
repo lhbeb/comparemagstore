@@ -184,8 +184,8 @@ export default function ShippingPolicyPage() {
             </div>
             <div className="flex items-center gap-3 rounded-xl bg-[#F5F2EC] p-4">
               <Phone className="h-5 w-5 text-[#1F3A2E]" />
-              <a href="tel:+17863025205" className="text-sm font-medium text-[#262626] hover:underline">
-                +1 (786) 302-5205
+              <a href="tel:+18438158008" className="text-sm font-medium text-[#262626] hover:underline">
+                +1 (843) 815-8008
               </a>
             </div>
             <div className="flex items-center gap-3 rounded-xl bg-[#F5F2EC] p-4">

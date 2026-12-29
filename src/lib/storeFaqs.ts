@@ -72,7 +72,7 @@ export const STORE_FAQS: readonly StoreFaq[] = [
   {
     question: 'How can I contact CompareMag?',
     answer:
-      'You can use our contact form, email contact@comparemag.com, or call +1(786) 302-5205 during published support hours.',
+      'You can use our contact form, email contact@comparemag.com, or call +1 (843) 815-8008 during published support hours.',
     linkHref: '/contact',
     linkLabel: 'Contact our team',
   },

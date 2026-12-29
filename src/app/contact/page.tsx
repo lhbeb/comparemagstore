@@ -37,11 +37,11 @@ export default function ContactPage() {
         'name': 'CompareMag',
         'url': 'https://comparemag.com',
         'email': 'contact@comparemag.com',
-        'telephone': ['+17863025205'],
+        'telephone': ['+18438158008'],
         'contactPoint': [
           {
             '@type': 'ContactPoint',
-            'telephone': '+17863025205',
+            'telephone': '+18438158008',
             'contactType': 'customer service',
             'areaServed': ['US'],
             'availableLanguage': ['en'],
@@ -49,10 +49,10 @@ export default function ContactPage() {
         ],
         'address': {
           '@type': 'PostalAddress',
-          'streetAddress': '680 N Golden Key St',
-          'addressLocality': 'Gilbert',
-          'addressRegion': 'AZ',
-          'postalCode': '85233',
+          'streetAddress': '503 Island West Park',
+          'addressLocality': 'Bluffton',
+          'addressRegion': 'SC',
+          'postalCode': '29910',
           'addressCountry': 'US',
         },
       },
@@ -214,14 +214,14 @@ export default function ContactPage() {
                       <MapPin className="h-6 w-6 text-[#1F3A2E] mt-1 shrink-0" />
                       <div className="ml-4">
                         <h3 className="font-medium text-[#262626]">Business Address</h3>
-                        <p className="text-gray-600 mt-1">680 N Golden Key St, Gilbert Arizona 85233 United States</p>
+                        <p className="text-gray-600 mt-1">503 Island West Park, Bluffton, SC 29910, United States</p>
                       </div>
                     </div>
                     <div className="flex items-start">
                       <Phone className="h-6 w-6 text-[#1F3A2E] mt-1 shrink-0" />
                       <div className="ml-4">
                         <h3 className="font-medium text-[#262626]">Phone Support</h3>
-                        <p className="text-gray-600 mt-1"><span className="font-semibold">Phone:</span> +1(786) 302-5205</p>
+                        <p className="text-gray-600 mt-1"><span className="font-semibold">Phone:</span> +1 (843) 815-8008</p>
                       </div>
                     </div>
                     <div className="flex items-start">

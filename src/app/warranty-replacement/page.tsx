@@ -36,7 +36,7 @@ export default function WarrantyReplacementPage() {
         </section>
         <section className="space-y-4 rounded-2xl bg-white p-6 shadow-sm sm:p-8">
           <h2 className="text-2xl font-bold text-[#262626]">Contact support</h2>
-          <p>Email <a className="font-semibold text-[#1F3A2E] underline" href="mailto:contact@comparemag.com">contact@comparemag.com</a> or call +1 (786) 302-5205, Monday through Friday, 9:00 AM–5:00 PM EST.</p>
+          <p>Email <a className="font-semibold text-[#1F3A2E] underline" href="mailto:contact@comparemag.com">contact@comparemag.com</a> or call +1 (843) 815-8008, Monday through Friday, 9:00 AM–5:00 PM EST.</p>
           <p>This policy should be read together with the <a className="font-semibold text-[#1F3A2E] underline" href="/return-policy">Return & Exchange Policy</a>.</p>
         </section>
       </article>

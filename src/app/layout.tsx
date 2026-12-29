@@ -93,12 +93,8 @@ export default function RootLayout({
         {/* Stripe embedded checkout: open connections early so Stripe.js loads fast. */}
         <link rel="preconnect" href="https://js.stripe.com" />
         <link rel="preconnect" href="https://api.stripe.com" />
-        {/* Facebook Domain Verification */}
-        <meta name="facebook-domain-verification" content="k3ytyf6hqaa462mz10uzwnmugj0d0o" />
-        <meta name="msvalidate.01" content="75494FC1101908256EEEA046C47C3264" />
         {/* Google Merchant Center Domain Claim Verification */}
-        <meta name="google-site-verification" content="o8gC6haURQ1t7L9G8xfh_-5imCYNPmnhjnt2IrgEPco" />
-        <meta name="google-site-verification" content="whWwvqC20XmxK8qOhFgMP6wWGrqw2QYp-W-OSxNmlW8" />
+        <meta name="google-site-verification" content="pQNiCVzhUHFZHTTpbrOReNPHZuLoMTXNQhPrgju0G6o" />
         {/* Ad and analytics tags are not loaded during local Stripe test runs (LOCAL_TEST_MODE). */}
         {!localTestRun && (<>
         {/* CompareMag Google Ads tag */}
@@ -178,15 +174,15 @@ export default function RootLayout({
                   "@type": "ContactPoint",
                   "contactType": "customer service",
                   "email": "contact@comparemag.com",
-                  "telephone": "+17863025205",
+                  "telephone": "+18438158008",
                   "areaServed": ["US"]
                 },
                 "address": {
                   "@type": "PostalAddress",
-                  "streetAddress": "680 N Golden Key St",
-                  "addressLocality": "Gilbert",
-                  "addressRegion": "AZ",
-                  "postalCode": "85233",
+                  "streetAddress": "503 Island West Park",
+                  "addressLocality": "Bluffton",
+                  "addressRegion": "SC",
+                  "postalCode": "29910",
                   "addressCountry": "US"
                 }
               })
