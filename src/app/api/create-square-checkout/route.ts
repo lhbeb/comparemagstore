@@ -107,7 +107,7 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: 'This order could not be linked to the active Square account. Please start checkout again.' }, { status: 409 });
     }
 
-    const { data: ticket, error: stageError } = await supabaseAdmin.rpc('stage_comparemag_make_square_checkout', {
+    const { data: ticket, error: stageError } = await supabaseAdmin.rpc('stage_takimia_make_square_checkout', {
       p_order_id: orderId,
       p_mode: control.mode,
       p_request_body: requestBody,

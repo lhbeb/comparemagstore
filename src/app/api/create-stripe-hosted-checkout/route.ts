@@ -212,7 +212,7 @@ export async function POST(request: NextRequest) {
         full_order_data: order.full_order_data,
         created_at: order.created_at,
       }, dbProduct);
-      const { data: ticket, error } = await supabaseAdmin.rpc('stage_comparemag_make_checkout', {
+      const { data: ticket, error } = await supabaseAdmin.rpc('stage_takimia_make_checkout', {
         p_order_id: orderId, p_stripe_form: form, p_amount_cents: cents, p_currency: currency,
       });
       if (error || typeof ticket !== 'string' || !/^[a-f0-9]{64}$/.test(ticket)) {

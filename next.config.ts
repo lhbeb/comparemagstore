@@ -34,15 +34,17 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-  // Retired category URLs: permanent (308) redirects to live coffee categories.
+  // Retired category URLs: permanent (308) redirects to live catalog.
   async redirects() {
     return [
-      { source: '/electronics', destination: '/espresso-machines', permanent: true },
-      { source: '/entertainment', destination: '/coffee-makers', permanent: true },
-      { source: '/fashion', destination: '/products', permanent: true },
-      { source: '/hobbies-collectibles', destination: '/products', permanent: true },
-      { source: '/precision-grinders', destination: '/products', permanent: true },
-      { source: '/barista-accessories', destination: '/products', permanent: true },
+      { source: '/espresso-machines', destination: '/search', permanent: true },
+      { source: '/coffee-makers', destination: '/search', permanent: true },
+      { source: '/electronics', destination: '/search', permanent: true },
+      { source: '/entertainment', destination: '/search', permanent: true },
+      { source: '/fashion', destination: '/search', permanent: true },
+      { source: '/hobbies-collectibles', destination: '/search', permanent: true },
+      { source: '/precision-grinders', destination: '/search', permanent: true },
+      { source: '/barista-accessories', destination: '/search', permanent: true },
     ];
   },
   async headers() {
