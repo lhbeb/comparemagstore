@@ -168,7 +168,7 @@ function StripePaymentForm({
   };
 
   const addressReminder = !isAddressVerified && (
-    <div className="rounded-xl border border-[#163780]/15 bg-[#f0f2f9] px-4 py-3 text-sm font-medium leading-5 text-[#163780]">
+    <div className="rounded-xl border border-[#1F3A2E]/15 bg-[#f0f2f9] px-4 py-3 text-sm font-medium leading-5 text-[#1F3A2E]">
       Confirm your delivery address first, then complete secure payment to reserve your order.
     </div>
   );
@@ -188,10 +188,10 @@ function StripePaymentForm({
           </div>
         </div>
       )}
-      <label className="flex items-center gap-3 text-sm font-medium text-[#163780]">
+      <label className="flex items-center gap-3 text-sm font-medium text-[#1F3A2E]">
         <input
           type="checkbox"
-          className="h-5 w-5 rounded border-gray-300 accent-[#163780]"
+          className="h-5 w-5 rounded border-gray-300 accent-[#1F3A2E]"
           checked={billingSameAsShipping}
           onChange={(event) => setBillingSameAsShipping(event.target.checked)}
         />
@@ -234,10 +234,10 @@ function StripePaymentForm({
         <p>This secure payment session has expired. Your delivery details are still here.</p>
         <button type="button" onClick={onRetry} className="mt-2 inline-flex items-center gap-2 font-semibold underline"><RefreshCw className="h-4 w-4" />Restart secure payment</button>
       </div>}
-      {elementError && !expired && <button type="button" onClick={onRetry} className="inline-flex items-center gap-2 text-sm font-semibold text-[#163780]"><RefreshCw className="h-4 w-4" />Reload payment form</button>}
+      {elementError && !expired && <button type="button" onClick={onRetry} className="inline-flex items-center gap-2 text-sm font-semibold text-[#1F3A2E]"><RefreshCw className="h-4 w-4" />Reload payment form</button>}
 
       {checkoutState.type === 'success' && (
-        <div className="flex items-center justify-between text-base font-semibold text-[#163780]">
+        <div className="flex items-center justify-between text-base font-semibold text-[#1F3A2E]">
           <span>Total</span>
           <span>{checkoutState.checkout.total.total.amount}</span>
         </div>
@@ -246,10 +246,10 @@ function StripePaymentForm({
       <button
         type="submit"
         disabled={unavailable}
-        className={`w-full rounded-xl px-6 py-4 text-base font-bold text-white transition-colors focus:outline-none focus:ring-4 focus:ring-[#163780] focus:ring-offset-2 ${
+        className={`w-full rounded-xl px-6 py-4 text-base font-bold text-white transition-colors focus:outline-none focus:ring-4 focus:ring-[#1F3A2E] focus:ring-offset-2 ${
           unavailable
             ? 'cursor-not-allowed bg-gray-400'
-            : 'bg-[#163780] hover:bg-[#0D1321]'
+            : 'bg-[#1F3A2E] hover:bg-[#16221C]'
         }`}
       >
         {isSubmitting ? 'Processing payment...' : 'Pay securely'}
@@ -307,7 +307,7 @@ export default function StripeElementsCheckout(props: StripeElementsCheckoutProp
     appearance: {
       theme: 'stripe',
       variables: {
-        colorPrimary: '#163780',
+        colorPrimary: '#1F3A2E',
         borderRadius: '10px',
         fontFamily: 'Inter, system-ui, sans-serif',
         ...(props.compact ? {
@@ -337,15 +337,15 @@ export default function StripeElementsCheckout(props: StripeElementsCheckoutProp
             letterSpacing: '0',
           },
           '.Input:focus': {
-            borderColor: '#163780',
-            boxShadow: '0 0 0 2px #163780',
+            borderColor: '#1F3A2E',
+            boxShadow: '0 0 0 2px #1F3A2E',
           },
           '.Label': {
             fontSize: '14px',
             fontWeight: '600',
             lineHeight: '20px',
             marginBottom: '12px',
-            color: '#163780',
+            color: '#1F3A2E',
             letterSpacing: '0',
           },
           '.TabLabel, .AccordionItem, .PickerItem, .PickerAction, .BlockAction, .CheckboxLabel': {

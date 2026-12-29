@@ -142,12 +142,12 @@ export default function BulkImportPage() {
         )}
 
         {uploadProgress && (
-          <div className="mb-6 p-4 bg-[#163780]/5 border border-[#163780]/20 rounded-lg">
+          <div className="mb-6 p-4 bg-[#1F3A2E]/5 border border-[#1F3A2E]/20 rounded-lg">
             <div className="flex items-center gap-3">
-              <Loader2 className="h-5 w-5 text-[#163780] animate-spin flex-shrink-0" />
+              <Loader2 className="h-5 w-5 text-[#1F3A2E] animate-spin flex-shrink-0" />
               <div className="flex-1">
-                <div className="text-sm font-semibold text-[#0D1321]">Processing...</div>
-                <div className="text-sm text-[#0D1321]">{uploadProgress}</div>
+                <div className="text-sm font-semibold text-[#16221C]">Processing...</div>
+                <div className="text-sm text-[#16221C]">{uploadProgress}</div>
               </div>
             </div>
           </div>
@@ -182,7 +182,7 @@ export default function BulkImportPage() {
           <h2 className="text-lg font-semibold mb-4">How to Use Bulk Import</h2>
           <div className="space-y-3 text-sm text-gray-700">
             <div className="flex items-start gap-2">
-              <span className="font-semibold text-[#163780]">1.</span>
+              <span className="font-semibold text-[#1F3A2E]">1.</span>
               <div>
                 <strong>Prepare your ZIP file:</strong> Each product should be in its own folder inside the ZIP.
                 <div className="mt-2 p-3 bg-gray-50 rounded border font-mono text-xs">
@@ -198,7 +198,7 @@ export default function BulkImportPage() {
               </div>
             </div>
             <div className="flex items-start gap-2">
-              <span className="font-semibold text-[#163780]">2.</span>
+              <span className="font-semibold text-[#1F3A2E]">2.</span>
               <div>
                 <strong>product.json structure:</strong> Add any product fields you have. Missing fields will not reject the product; the importer derives a slug, discovers bundled images, and supplies neutral defaults where the database requires a value.
                 <div className="mt-2 p-3 bg-gray-50 rounded border font-mono text-xs">
@@ -217,13 +217,13 @@ export default function BulkImportPage() {
               </div>
             </div>
             <div className="flex items-start gap-2">
-              <span className="font-semibold text-[#163780]">3.</span>
+              <span className="font-semibold text-[#1F3A2E]">3.</span>
               <div>
                 <strong>Upload ZIP file:</strong> Maximum size is 8MB per ZIP. Images will be automatically uploaded to Supabase Storage.
               </div>
             </div>
             <div className="flex items-start gap-2">
-              <span className="font-semibold text-[#163780]">4.</span>
+              <span className="font-semibold text-[#1F3A2E]">4.</span>
               <div>
                 <strong>Note:</strong> Products with the same slug will be updated (upserted). Images will be renamed to img1, img2, img3, etc.
               </div>
@@ -243,7 +243,7 @@ export default function BulkImportPage() {
             className={`
                 border-2 border-dashed rounded-lg p-12 text-center transition-colors
                 ${dragActive
-                ? 'border-[#163780] bg-[#163780]/5'
+                ? 'border-[#1F3A2E] bg-[#1F3A2E]/5'
                 : 'border-gray-300 hover:border-gray-400 bg-gray-50'
               }
                 ${uploading ? 'opacity-50 pointer-events-none' : 'cursor-pointer'}
@@ -261,7 +261,7 @@ export default function BulkImportPage() {
 
             {uploading ? (
               <div className="space-y-4">
-                <Loader2 className="h-12 w-12 mx-auto text-[#163780] animate-spin" />
+                <Loader2 className="h-12 w-12 mx-auto text-[#1F3A2E] animate-spin" />
                 <div>
                   <p className="text-lg font-medium text-gray-700">Processing...</p>
                   <p className="text-sm text-gray-500 mt-2">{uploadProgress || 'Please wait'}</p>
@@ -281,7 +281,7 @@ export default function BulkImportPage() {
                 <div className="mt-4">
                   <button
                     type="button"
-                    className="inline-flex items-center gap-2 px-6 py-2 bg-[#163780] text-white rounded-lg hover:bg-[#3859A1] transition-colors"
+                    className="inline-flex items-center gap-2 px-6 py-2 bg-[#1F3A2E] text-white rounded-lg hover:bg-[#355B4A] transition-colors"
                   >
                     <Upload className="h-5 w-5" />
                     Select ZIP File
@@ -361,7 +361,7 @@ export default function BulkImportPage() {
                 const input = document.getElementById('zip-file-input') as HTMLInputElement;
                 if (input) input.value = '';
               }}
-              className="px-6 py-2 bg-[#163780] text-white rounded-lg hover:bg-[#3859A1] transition-colors"
+              className="px-6 py-2 bg-[#1F3A2E] text-white rounded-lg hover:bg-[#355B4A] transition-colors"
             >
               Import Another ZIP
             </button>

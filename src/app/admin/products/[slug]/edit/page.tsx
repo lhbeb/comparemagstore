@@ -57,8 +57,8 @@ function Section({
         onClick={() => setIsOpen(!isOpen)}
         className="w-full px-5 py-4 flex items-center gap-4 hover:bg-gray-50 transition-colors"
       >
-        <div className={`w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0 ${isOpen ? 'bg-[#163780]/10' : 'bg-gray-100'}`}>
-          <Icon className={`h-5 w-5 ${isOpen ? 'text-[#163780]' : 'text-gray-500'}`} />
+        <div className={`w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0 ${isOpen ? 'bg-[#1F3A2E]/10' : 'bg-gray-100'}`}>
+          <Icon className={`h-5 w-5 ${isOpen ? 'text-[#1F3A2E]' : 'text-gray-500'}`} />
         </div>
         <div className="flex-1 text-left">
           <div className="flex items-center gap-2">
@@ -441,7 +441,7 @@ export default function EditProductPage() {
         <div className="text-center py-16">
           <Package className="h-12 w-12 text-gray-300 mx-auto mb-4" />
           <p className="text-gray-600 mb-4">Product not found</p>
-          <Link href="/admin/products" className="text-[#163780] hover:underline">← Back to products</Link>
+          <Link href="/admin/products" className="text-[#1F3A2E] hover:underline">← Back to products</Link>
         </div>
       </AdminLayout>
     );
@@ -511,7 +511,7 @@ export default function EditProductPage() {
             <button
               onClick={handleSubmit}
               disabled={saving}
-              className="inline-flex items-center gap-2 px-4 py-2 bg-[#163780] text-white text-sm font-medium rounded-xl hover:bg-[#0D1321] disabled:opacity-50 shadow-sm"
+              className="inline-flex items-center gap-2 px-4 py-2 bg-[#1F3A2E] text-white text-sm font-medium rounded-xl hover:bg-[#16221C] disabled:opacity-50 shadow-sm"
             >
               {saving ? <Loader2 className="h-4 w-4 animate-spin" /> : <Save className="h-4 w-4" />}
               {saving ? 'Saving...' : 'Save'}
@@ -550,7 +550,7 @@ export default function EditProductPage() {
                     onChange={(e) => updateField('price', e.target.value)}
                     placeholder="0.00"
                     required
-                    className="w-full pl-8 pr-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all"
+                    className="w-full pl-8 pr-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all"
                   />
                 </div>
               </Field>
@@ -565,7 +565,7 @@ export default function EditProductPage() {
                     value={formData.original_price}
                     onChange={(e) => updateField('original_price', e.target.value)}
                     placeholder="0.00"
-                    className="w-full pl-8 pr-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all"
+                    className="w-full pl-8 pr-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all"
                   />
                 </div>
               </Field>
@@ -574,7 +574,7 @@ export default function EditProductPage() {
                 <select
                   value={formData.currency}
                   onChange={(e) => updateField('currency', e.target.value)}
-                  className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all bg-white"
+                  className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all bg-white"
                 >
                   <option value="USD">USD ($)</option>
                   <option value="EUR">EUR (€)</option>
@@ -609,7 +609,7 @@ export default function EditProductPage() {
                     }));
                     setHasChanges(true);
                   }}
-                  className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all bg-white"
+                  className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all bg-white"
                 >
                   {MARKET_OPTIONS.map((opt) => (
                     <option key={opt.value} value={opt.value}>{opt.label}</option>
@@ -636,7 +636,7 @@ export default function EditProductPage() {
                         updateField('checkout_links', [formData.checkout_link || '']);
                       }
                     }}
-                    className="h-5 w-5 rounded border-gray-300 text-[#163780] focus:ring-[#163780] outline-none transition-all cursor-pointer"
+                    className="h-5 w-5 rounded border-gray-300 text-[#1F3A2E] focus:ring-[#1F3A2E] outline-none transition-all cursor-pointer"
                   />
                   <label htmlFor="rotate_links" className="text-sm font-semibold text-gray-700 cursor-pointer">
                     Enable Checkout Link Rotation (Load Distribution)
@@ -651,7 +651,7 @@ export default function EditProductPage() {
                     value={formData.checkout_link}
                     onChange={(e) => updateField('checkout_link', e.target.value)}
                     placeholder="https://..."
-                    className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all"
+                    className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all"
                   />
                 </Field>
               ) : (
@@ -668,7 +668,7 @@ export default function EditProductPage() {
                           updateField('checkout_links', newLinks);
                         }}
                         placeholder={`https://checkout-link-${idx + 1}`}
-                        className="flex-grow px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all bg-white"
+                        className="flex-grow px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all bg-white"
                         required
                       />
                       <a
@@ -679,7 +679,7 @@ export default function EditProductPage() {
                         aria-disabled={!/^https?:\/\//i.test(link.trim())}
                         title={/^https?:\/\//i.test(link.trim()) ? 'Open this checkout link in a new tab' : 'Enter a valid https:// link first'}
                         aria-label="Open checkout link"
-                        className={`p-2.5 rounded-xl border transition-colors ${/^https?:\/\//i.test(link.trim()) ? 'text-[#163780] bg-[#163780]/5 hover:bg-[#163780]/10 border-[#163780]/15' : 'text-gray-300 bg-gray-50 border-gray-100 cursor-not-allowed'}`}
+                        className={`p-2.5 rounded-xl border transition-colors ${/^https?:\/\//i.test(link.trim()) ? 'text-[#1F3A2E] bg-[#1F3A2E]/5 hover:bg-[#1F3A2E]/10 border-[#1F3A2E]/15' : 'text-gray-300 bg-gray-50 border-gray-100 cursor-not-allowed'}`}
                       >
                         <Eye className="h-4 w-4" />
                       </a>
@@ -702,7 +702,7 @@ export default function EditProductPage() {
                     onClick={() => {
                       updateField('checkout_links', [...(formData.checkout_links || ['']), '']);
                     }}
-                    className="flex items-center gap-1.5 text-xs font-bold text-[#163780] hover:text-[#163780] bg-white border border-gray-200 px-3 py-2 rounded-lg shadow-sm transition-all"
+                    className="flex items-center gap-1.5 text-xs font-bold text-[#1F3A2E] hover:text-[#1F3A2E] bg-white border border-gray-200 px-3 py-2 rounded-lg shadow-sm transition-all"
                   >
                     <Plus className="h-3 w-3" /> Add checkout link
                   </button>
@@ -715,7 +715,7 @@ export default function EditProductPage() {
                 <select
                   value={formData.checkout_flow}
                   onChange={(e) => updateField('checkout_flow', e.target.value as CheckoutFlow)}
-                  className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all bg-white"
+                  className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all bg-white"
                   required
                 >
                   <option value="buymeacoffee">BuyMeACoffee (External - Redirects to payment link)</option>
@@ -791,7 +791,7 @@ export default function EditProductPage() {
                   onChange={(e) => {
                     updateField('has_mens_sizes', e.target.checked);
                   }}
-                  className="h-5 w-5 rounded border-gray-300 text-[#163780] focus:ring-[#163780] outline-none transition-all cursor-pointer"
+                  className="h-5 w-5 rounded border-gray-300 text-[#1F3A2E] focus:ring-[#1F3A2E] outline-none transition-all cursor-pointer"
                 />
                 <label htmlFor="has_mens_sizes" className="text-sm font-semibold text-gray-700 cursor-pointer">
                   Enable Men&apos;s Sizing Range
@@ -806,7 +806,7 @@ export default function EditProductPage() {
                       value={formData.sizes_mens}
                       onChange={(e) => updateField('sizes_mens', e.target.value)}
                       placeholder="e.g. UK 6, UK 7, UK 8, UK 9"
-                      className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all bg-white"
+                      className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all bg-white"
                       required={formData.has_mens_sizes}
                     />
                   </Field>
@@ -824,7 +824,7 @@ export default function EditProductPage() {
                   onChange={(e) => {
                     updateField('has_womens_sizes', e.target.checked);
                   }}
-                  className="h-5 w-5 rounded border-gray-300 text-[#163780] focus:ring-[#163780] outline-none transition-all cursor-pointer"
+                  className="h-5 w-5 rounded border-gray-300 text-[#1F3A2E] focus:ring-[#1F3A2E] outline-none transition-all cursor-pointer"
                 />
                 <label htmlFor="has_womens_sizes" className="text-sm font-semibold text-gray-700 cursor-pointer">
                   Enable Women&apos;s Sizing Range
@@ -839,7 +839,7 @@ export default function EditProductPage() {
                       value={formData.sizes_womens}
                       onChange={(e) => updateField('sizes_womens', e.target.value)}
                       placeholder="e.g. UK 4, UK 5, UK 6, UK 7"
-                      className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all bg-white"
+                      className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all bg-white"
                       required={formData.has_womens_sizes}
                     />
                   </Field>
@@ -858,7 +858,7 @@ export default function EditProductPage() {
               <select
                 value={formData.listed_by}
                 onChange={(e) => updateField('listed_by', e.target.value)}
-                className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all bg-white"
+                className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all bg-white"
               >
                 <option value="">Select a user</option>
                 <option value="walid">walid</option>
@@ -877,7 +877,7 @@ export default function EditProductPage() {
               <select
                 value={formData.seller_id}
                 onChange={(e) => updateField('seller_id', e.target.value)}
-                className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all bg-white"
+                className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all bg-white"
               >
                 <option value="">Unassigned (Fallback: CompareMag)</option>
                 {sellers.map((s) => (
@@ -899,7 +899,7 @@ export default function EditProductPage() {
                 value={formData.title}
                 onChange={(e) => updateField('title', e.target.value)}
                 placeholder="Enter product title"
-                className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all"
+                className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all"
                 required
               />
             </Field>
@@ -912,7 +912,7 @@ export default function EditProductPage() {
                   value={formData.slug}
                   onChange={(e) => { setSlugDirty(true); updateField('slug', slugify(e.target.value)); }}
                   placeholder="product-url"
-                  className="flex-1 px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all"
+                  className="flex-1 px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all"
                 />
               </div>
             </Field>
@@ -931,7 +931,7 @@ export default function EditProductPage() {
                   value={formData.brand}
                   onChange={(e) => updateField('brand', e.target.value)}
                   placeholder="Brand"
-                  className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all"
+                  className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all"
                 />
               </Field>
               <Field label="Category">
@@ -940,14 +940,14 @@ export default function EditProductPage() {
                   value={formData.category}
                   onChange={(e) => updateField('category', e.target.value)}
                   placeholder="Category"
-                  className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all"
+                  className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all"
                 />
               </Field>
               <Field label="Condition">
                 <select
                   value={formData.condition}
                   onChange={(e) => updateField('condition', e.target.value)}
-                  className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all bg-white"
+                  className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all bg-white"
                 >
                   <option value="">Select</option>
                   {PRODUCT_CONDITIONS.map((c) => (
@@ -973,7 +973,7 @@ export default function EditProductPage() {
                           updateField('collections', formData.collections.filter(c => c !== collection.value));
                         }
                       }}
-                      className="w-4 h-4 rounded border-gray-300 text-[#163780] focus:ring-[#163780]"
+                      className="w-4 h-4 rounded border-gray-300 text-[#1F3A2E] focus:ring-[#1F3A2E]"
                     />
                     <span className="text-sm text-gray-700">{collection.label}</span>
                   </label>
@@ -991,7 +991,7 @@ export default function EditProductPage() {
                   disabled={featuredCount >= FEATURE_LIMIT && !formData.is_featured}
                   className="sr-only peer"
                 />
-                <div className="relative w-10 h-6 bg-gray-200 rounded-full peer-checked:bg-[#163780] transition-colors">
+                <div className="relative w-10 h-6 bg-gray-200 rounded-full peer-checked:bg-[#1F3A2E] transition-colors">
                   <div className="absolute top-0.5 left-0.5 w-5 h-5 bg-white rounded-full shadow peer-checked:translate-x-4 transition-transform" />
                 </div>
                 <span className="text-sm text-gray-700">Featured</span>
@@ -1013,7 +1013,7 @@ export default function EditProductPage() {
             onUploadStatusChange={setUploadStatus}
           />
           {uploadStatus.message && (
-            <p role={uploadStatus.error ? 'alert' : undefined} className={`mt-3 text-sm ${uploadStatus.error ? 'font-medium text-red-700' : uploadStatus.uploading ? 'text-[#163780]' : 'text-green-700'}`}>
+            <p role={uploadStatus.error ? 'alert' : undefined} className={`mt-3 text-sm ${uploadStatus.error ? 'font-medium text-red-700' : uploadStatus.uploading ? 'text-[#1F3A2E]' : 'text-green-700'}`}>
               {uploadStatus.message}
             </p>
           )}
@@ -1040,7 +1040,7 @@ export default function EditProductPage() {
                 step="0.1"
                 value={formData.rating}
                 onChange={(e) => updateField('rating', e.target.value)}
-                className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all"
+                className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all"
               />
             </Field>
             <Field label="Review Count" hint="Displayed review count">
@@ -1049,7 +1049,7 @@ export default function EditProductPage() {
                 min="0"
                 value={formData.review_count}
                 onChange={(e) => updateField('review_count', e.target.value)}
-                className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all"
+                className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all"
               />
             </Field>
           </div>
@@ -1069,7 +1069,7 @@ export default function EditProductPage() {
                   value={formData.metaTitle}
                   onChange={(e) => updateField('metaTitle', e.target.value)}
                   placeholder={formData.title || 'Page title'}
-                  className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all"
+                  className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all"
                 />
               </Field>
               <Field label="Meta Description" hint={`${formData.metaDescription.length}/160 characters`}>
@@ -1078,7 +1078,7 @@ export default function EditProductPage() {
                   onChange={(e) => updateField('metaDescription', e.target.value)}
                   placeholder="Brief description for search results"
                   rows={2}
-                  className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all resize-none"
+                  className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all resize-none"
                 />
               </Field>
               <Field label="Keywords" hint="Comma separated">
@@ -1087,7 +1087,7 @@ export default function EditProductPage() {
                   value={formData.metaKeywords}
                   onChange={(e) => updateField('metaKeywords', e.target.value)}
                   placeholder="keyword1, keyword2, keyword3"
-                  className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all"
+                  className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all"
                 />
               </Field>
             </div>
@@ -1099,14 +1099,14 @@ export default function EditProductPage() {
               </h4>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <Field label="OG Title">
-                  <input type="text" value={formData.metaOgTitle} onChange={(e) => updateField('metaOgTitle', e.target.value)} placeholder={formData.title} className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none" />
+                  <input type="text" value={formData.metaOgTitle} onChange={(e) => updateField('metaOgTitle', e.target.value)} placeholder={formData.title} className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none" />
                 </Field>
                 <Field label="OG Image URL">
-                  <input type="url" value={formData.metaOgImage} onChange={(e) => updateField('metaOgImage', e.target.value)} placeholder="https://..." className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none" />
+                  <input type="url" value={formData.metaOgImage} onChange={(e) => updateField('metaOgImage', e.target.value)} placeholder="https://..." className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none" />
                 </Field>
               </div>
               <Field label="OG Description">
-                <textarea value={formData.metaOgDescription} onChange={(e) => updateField('metaOgDescription', e.target.value)} rows={2} className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none resize-none" />
+                <textarea value={formData.metaOgDescription} onChange={(e) => updateField('metaOgDescription', e.target.value)} rows={2} className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none resize-none" />
               </Field>
             </div>
 
@@ -1117,14 +1117,14 @@ export default function EditProductPage() {
               </h4>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <Field label="Twitter Title">
-                  <input type="text" value={formData.metaTwitterTitle} onChange={(e) => updateField('metaTwitterTitle', e.target.value)} placeholder={formData.title} className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none" />
+                  <input type="text" value={formData.metaTwitterTitle} onChange={(e) => updateField('metaTwitterTitle', e.target.value)} placeholder={formData.title} className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none" />
                 </Field>
                 <Field label="Twitter Image URL">
-                  <input type="url" value={formData.metaTwitterImage} onChange={(e) => updateField('metaTwitterImage', e.target.value)} placeholder="https://..." className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none" />
+                  <input type="url" value={formData.metaTwitterImage} onChange={(e) => updateField('metaTwitterImage', e.target.value)} placeholder="https://..." className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none" />
                 </Field>
               </div>
               <Field label="Twitter Description">
-                <textarea value={formData.metaTwitterDescription} onChange={(e) => updateField('metaTwitterDescription', e.target.value)} rows={2} className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none resize-none" />
+                <textarea value={formData.metaTwitterDescription} onChange={(e) => updateField('metaTwitterDescription', e.target.value)} rows={2} className="w-full px-4 py-2.5 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none resize-none" />
               </Field>
             </div>
           </div>

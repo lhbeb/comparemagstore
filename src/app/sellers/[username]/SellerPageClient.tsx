@@ -69,23 +69,23 @@ export default function SellerPageClient({ seller, initialProducts }: Props) {
   );
 
   return (
-    <div className="min-h-screen bg-[#F0F6FF] flex flex-col font-sans">
+    <div className="min-h-screen bg-[#F5F2EC] flex flex-col font-sans">
       
       {/* Hero Section */}
-      <div className="bg-gradient-to-br from-[#163780] to-[#163780] text-[#F0F6FF] pt-24 pb-12 rounded-b-[40px] shadow-lg relative overflow-hidden">
+      <div className="bg-gradient-to-br from-[#1F3A2E] to-[#1F3A2E] text-[#F5F2EC] pt-24 pb-12 rounded-b-[40px] shadow-lg relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('/grid-pattern.svg')] opacity-10"></div>
-        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#3859A1] rounded-full filter blur-[120px] opacity-10 -translate-y-1/2 translate-x-1/2"></div>
+        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#355B4A] rounded-full filter blur-[120px] opacity-10 -translate-y-1/2 translate-x-1/2"></div>
         
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center md:items-start gap-8">
             
             {/* Avatar */}
-            <div className="w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-[#F0F6FF]/20 overflow-hidden flex-shrink-0 bg-[#F0F6FF]/5 relative z-20 shadow-2xl">
+            <div className="w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-[#F5F2EC]/20 overflow-hidden flex-shrink-0 bg-[#F5F2EC]/5 relative z-20 shadow-2xl">
               {seller.avatarUrl ? (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img src={seller.avatarUrl} alt={seller.name} className="w-full h-full object-cover" />
               ) : (
-                <div className="w-full h-full bg-gradient-to-br from-[#163780] to-[#163780] flex items-center justify-center text-5xl font-bold text-[#F0F6FF]">
+                <div className="w-full h-full bg-gradient-to-br from-[#1F3A2E] to-[#1F3A2E] flex items-center justify-center text-5xl font-bold text-[#F5F2EC]">
                   {seller.name.charAt(0).toUpperCase()}
                 </div>
               )}
@@ -97,29 +97,29 @@ export default function SellerPageClient({ seller, initialProducts }: Props) {
                 <h1 className="text-3xl md:text-4xl font-bold tracking-tight">{seller.name}</h1>
               </div>
               
-              <p className="text-[#F0F6FF]/75 font-medium mb-4 flex items-center justify-center md:justify-start gap-2">
+              <p className="text-[#F5F2EC]/75 font-medium mb-4 flex items-center justify-center md:justify-start gap-2">
                 @{seller.username}
               </p>
               
-              <div className="flex flex-wrap items-center justify-center md:justify-start gap-y-2 gap-x-6 text-sm text-[#F0F6FF]/80 mb-6">
+              <div className="flex flex-wrap items-center justify-center md:justify-start gap-y-2 gap-x-6 text-sm text-[#F5F2EC]/80 mb-6">
                 {(seller.location || 'United States') && (
                   <div className="flex items-center gap-1.5">
-                    <MapPin className="w-4 h-4 text-[#3859A1]" />
+                    <MapPin className="w-4 h-4 text-[#355B4A]" />
                     <span>{seller.location || 'United States'}</span>
                   </div>
                 )}
                 <div className="flex items-center gap-1.5">
-                  <Calendar className="w-4 h-4 text-[#3859A1]" />
+                  <Calendar className="w-4 h-4 text-[#355B4A]" />
                   <span>Joined {seller.memberSince || new Date(seller.createdAt || Date.now()).getFullYear()}</span>
                 </div>
                 <div className="flex items-center gap-1.5">
-                  <Package className="w-4 h-4 text-[#3859A1]" />
+                  <Package className="w-4 h-4 text-[#355B4A]" />
                   <span>{products.length} Items Listed</span>
                 </div>
               </div>
 
               {seller.bio && (
-                <div className="bg-[#F0F6FF]/10 p-4 rounded-2xl backdrop-blur-md border border-[#F0F6FF]/15 text-[#F0F6FF]/90 text-sm md:text-base leading-relaxed max-w-2xl">
+                <div className="bg-[#F5F2EC]/10 p-4 rounded-2xl backdrop-blur-md border border-[#F5F2EC]/15 text-[#F5F2EC]/90 text-sm md:text-base leading-relaxed max-w-2xl">
                   {seller.bio}
                 </div>
               )}
@@ -127,7 +127,7 @@ export default function SellerPageClient({ seller, initialProducts }: Props) {
               {seller.contactEmail && (
                 <a
                   href={`mailto:${seller.contactEmail}?subject=${encodeURIComponent(`Question for ${seller.name} on CompareMag`)}`}
-                  className="mt-4 inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-white px-5 py-2.5 text-sm font-semibold text-[#163780] shadow-sm transition-colors hover:bg-[#F0F6FF] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#163780]"
+                  className="mt-4 inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-white px-5 py-2.5 text-sm font-semibold text-[#1F3A2E] shadow-sm transition-colors hover:bg-[#F5F2EC] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#1F3A2E]"
                 >
                   <Mail className="h-4 w-4" aria-hidden="true" />
                   Contact this seller
@@ -143,16 +143,16 @@ export default function SellerPageClient({ seller, initialProducts }: Props) {
                         key={i}
                         className={`h-4 w-4 ${
                           i < Math.floor(seller.averageRating ?? 0)
-                            ? 'text-[#3859A1] fill-[#3859A1]'
+                            ? 'text-[#355B4A] fill-[#355B4A]'
                             : 'text-white/30'
                         }`}
                       />
                     ))}
                   </div>
-                  <span className="text-[#F0F6FF]/85 text-sm font-medium">
+                  <span className="text-[#F5F2EC]/85 text-sm font-medium">
                     {(seller.averageRating ?? 0).toFixed(1)}
                   </span>
-                  <span className="text-[#F0F6FF]/60 text-sm">
+                  <span className="text-[#F5F2EC]/60 text-sm">
                     ({seller.totalReviews} review{seller.totalReviews !== 1 ? 's' : ''})
                   </span>
                 </div>
@@ -168,9 +168,9 @@ export default function SellerPageClient({ seller, initialProducts }: Props) {
             
             {/* Sidebar Details / Policies */}
             <div className="w-full lg:w-1/3 xl:w-1/4 space-y-6 lg:sticky lg:top-24">
-              <div className="bg-white p-6 rounded-3xl shadow-sm border border-[#163780]/10">
+              <div className="bg-white p-6 rounded-3xl shadow-sm border border-[#1F3A2E]/10">
                 <h2 className="text-lg font-bold text-[#262626] mb-4 flex items-center gap-2">
-                  <ShieldCheck className="w-5 h-5 text-[#163780]" />
+                  <ShieldCheck className="w-5 h-5 text-[#1F3A2E]" />
                   Store Policies
                 </h2>
                 
@@ -187,18 +187,18 @@ export default function SellerPageClient({ seller, initialProducts }: Props) {
                   <div className="h-px bg-gray-100 w-full" />
                   <div>
                     <h3 className="text-sm font-semibold text-[#262626] mb-1">Sourcing &amp; Warranty</h3>
-                    <p className="text-sm text-gray-600 leading-relaxed">Products are sourced through vetted suppliers and wholesale channels, and every listing states the item&apos;s condition. Defective or damaged items are covered by our <Link href="/warranty-replacement" className="underline hover:text-[#163780]">Warranty &amp; Replacement Policy</Link>.</p>
+                    <p className="text-sm text-gray-600 leading-relaxed">Products are sourced through vetted suppliers and wholesale channels, and every listing states the item&apos;s condition. Defective or damaged items are covered by our <Link href="/warranty-replacement" className="underline hover:text-[#1F3A2E]">Warranty &amp; Replacement Policy</Link>.</p>
                   </div>
                 </div>
               </div>
               
-              <div className="bg-gradient-to-br from-[#163780] to-[#163780] p-6 rounded-3xl border border-[#163780]/10 flex flex-col items-center text-center text-[#F0F6FF] shadow-sm">
-                <div className="w-12 h-12 bg-[#3859A1]/15 text-[#3859A1] rounded-full flex items-center justify-center mb-3">
+              <div className="bg-gradient-to-br from-[#1F3A2E] to-[#1F3A2E] p-6 rounded-3xl border border-[#1F3A2E]/10 flex flex-col items-center text-center text-[#F5F2EC] shadow-sm">
+                <div className="w-12 h-12 bg-[#355B4A]/15 text-[#355B4A] rounded-full flex items-center justify-center mb-3">
                   <HelpCircle className="w-6 h-6" />
                 </div>
-                <h3 className="font-semibold text-[#F0F6FF] mb-2">Have a question?</h3>
-                <p className="text-sm text-[#F0F6FF]/80 mb-4">You can reach out to our dedicated support team regarding any items sold by {seller.name}.</p>
-                <Link href="/contact" className="w-full px-4 py-2.5 bg-[#3859A1] text-white font-medium rounded-xl hover:bg-[#3859A1]/90 transition-colors shadow-sm text-sm">
+                <h3 className="font-semibold text-[#F5F2EC] mb-2">Have a question?</h3>
+                <p className="text-sm text-[#F5F2EC]/80 mb-4">You can reach out to our dedicated support team regarding any items sold by {seller.name}.</p>
+                <Link href="/contact" className="w-full px-4 py-2.5 bg-[#355B4A] text-white font-medium rounded-xl hover:bg-[#355B4A]/90 transition-colors shadow-sm text-sm">
                   Contact Support
                 </Link>
               </div>
@@ -234,7 +234,7 @@ export default function SellerPageClient({ seller, initialProducts }: Props) {
                         <button
                           onClick={() => setCurrentPage(p => Math.max(1, p - 1))}
                           disabled={currentPage === 1}
-                          className="flex items-center justify-center w-10 h-10 rounded-full border border-[#163780]/15 bg-white text-gray-600 hover:bg-[#F0F6FF] hover:text-[#163780] disabled:opacity-50 disabled:hover:bg-white disabled:hover:text-gray-600 transition-colors"
+                          className="flex items-center justify-center w-10 h-10 rounded-full border border-[#1F3A2E]/15 bg-white text-gray-600 hover:bg-[#F5F2EC] hover:text-[#1F3A2E] disabled:opacity-50 disabled:hover:bg-white disabled:hover:text-gray-600 transition-colors"
                           aria-label="Previous page"
                         >
                           <ChevronLeft className="w-5 h-5" />
@@ -250,8 +250,8 @@ export default function SellerPageClient({ seller, initialProducts }: Props) {
                                 page === '...'
                                   ? 'text-gray-400 cursor-default bg-transparent'
                                   : currentPage === page
-                                  ? 'bg-[#163780] text-[#F0F6FF]'
-                                  : 'text-gray-600 hover:bg-[#F0F6FF] hover:text-[#163780]'
+                                  ? 'bg-[#1F3A2E] text-[#F5F2EC]'
+                                  : 'text-gray-600 hover:bg-[#F5F2EC] hover:text-[#1F3A2E]'
                               }`}
                             >
                               {page}
@@ -262,7 +262,7 @@ export default function SellerPageClient({ seller, initialProducts }: Props) {
                         <button
                           onClick={() => setCurrentPage(p => Math.min(totalPages, p + 1))}
                           disabled={currentPage === totalPages}
-                          className="flex items-center justify-center w-10 h-10 rounded-full border border-[#163780]/15 bg-white text-gray-600 hover:bg-[#F0F6FF] hover:text-[#163780] disabled:opacity-50 disabled:hover:bg-white disabled:hover:text-gray-600 transition-colors"
+                          className="flex items-center justify-center w-10 h-10 rounded-full border border-[#1F3A2E]/15 bg-white text-gray-600 hover:bg-[#F5F2EC] hover:text-[#1F3A2E] disabled:opacity-50 disabled:hover:bg-white disabled:hover:text-gray-600 transition-colors"
                           aria-label="Next page"
                         >
                           <ChevronRight className="w-5 h-5" />
@@ -271,7 +271,7 @@ export default function SellerPageClient({ seller, initialProducts }: Props) {
                     )}
                   </>
                 ) : (
-                  <div className="flex-1 bg-white rounded-3xl border border-[#163780]/10 flex flex-col items-center justify-center p-12 text-center">
+                  <div className="flex-1 bg-white rounded-3xl border border-[#1F3A2E]/10 flex flex-col items-center justify-center p-12 text-center">
                     <Package className="w-16 h-16 text-gray-200 mb-4" />
                     <h3 className="text-xl font-semibold text-[#262626] mb-2">No active listings</h3>
                     <p className="text-gray-500 max-w-sm">{seller.name} currently doesn&apos;t have any items for sale. Check back later!</p>

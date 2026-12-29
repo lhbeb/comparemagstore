@@ -23,7 +23,7 @@ const FeaturedProduct: React.FC<FeaturedProductProps> = ({ product }) => {
   return (
     <div className="group flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-sm transition-all duration-300 hover:shadow-md md:flex-row">
       <div className="relative w-full overflow-hidden md:w-2/5 md:h-full">
-        <div className="absolute left-4 top-4 z-10 rounded-full bg-[#163780] px-3 py-1 text-sm font-medium text-[#F0F6FF] shadow-sm">
+        <div className="absolute left-4 top-4 z-10 rounded-full bg-[#1F3A2E] px-3 py-1 text-sm font-medium text-[#F5F2EC] shadow-sm">
           <div className="flex items-center gap-1">
             <Award className="h-4 w-4" />
             <span>Top Deals</span>
@@ -42,7 +42,7 @@ const FeaturedProduct: React.FC<FeaturedProductProps> = ({ product }) => {
               />
               {isSoldOut && (
                 <div className="absolute inset-0 bg-[rgba(0,0,0,0.382)] flex items-center justify-center">
-                  <div className="bg-[#EF541B] rounded-lg px-7 py-2.5">
+                  <div className="bg-[#B85D3B] rounded-lg px-7 py-2.5">
                     <span className="sold-out-badge text-white text-base md:text-lg uppercase tracking-wider whitespace-nowrap font-bold">
                       Sold Out
                     </span>
@@ -89,14 +89,14 @@ const FeaturedProduct: React.FC<FeaturedProductProps> = ({ product }) => {
           ) : (
             <Link
               href={`/products/${slug}`}
-              className="flex-1 flex items-center justify-center rounded-lg bg-[#163780] py-2 px-3 text-sm font-semibold text-[#F0F6FF] transition-colors duration-300 hover:bg-[#0D1321] whitespace-nowrap"
+              className="flex-1 flex items-center justify-center rounded-lg bg-[#1F3A2E] py-2 px-3 text-sm font-semibold text-[#F5F2EC] transition-colors duration-300 hover:bg-[#16221C] whitespace-nowrap"
             >
               Add to Cart
             </Link>
           )}
           <Link
             href={`/products/${slug}`}
-            className="flex-1 flex items-center justify-center rounded-lg border border-[#163780] py-2 px-3 text-sm font-semibold text-[#163780] transition-colors duration-300 hover:bg-[#163780]/10 whitespace-nowrap"
+            className="flex-1 flex items-center justify-center rounded-lg border border-[#1F3A2E] py-2 px-3 text-sm font-semibold text-[#1F3A2E] transition-colors duration-300 hover:bg-[#1F3A2E]/10 whitespace-nowrap"
           >
             <span>View Details</span>
             <ArrowRight className="ml-1.5 h-3.5 w-3.5 flex-shrink-0" />

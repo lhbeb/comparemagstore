@@ -156,13 +156,13 @@ const SpecificationsImageUploader = forwardRef<SpecificationsImageUploaderRef, S
               value={videoUrl}
               onChange={(event) => onVideoUrlChange(event.target.value)}
               placeholder="Paste a YouTube or Vimeo URL"
-              className="min-w-0 flex-1 rounded-lg border border-gray-300 px-3 py-2 text-sm focus:border-[#163780] focus:outline-none focus:ring-2 focus:ring-[#163780]/15"
+              className="min-w-0 flex-1 rounded-lg border border-gray-300 px-3 py-2 text-sm focus:border-[#1F3A2E] focus:outline-none focus:ring-2 focus:ring-[#1F3A2E]/15"
             />
             <button
               type="button"
               onClick={() => videoInputRef.current?.click()}
               disabled={uploadingVideo}
-              className="inline-flex items-center justify-center gap-2 rounded-lg border border-[#163780]/20 px-3 py-2 text-sm font-medium text-[#163780] hover:bg-[#163780]/5 disabled:cursor-wait disabled:opacity-60"
+              className="inline-flex items-center justify-center gap-2 rounded-lg border border-[#1F3A2E]/20 px-3 py-2 text-sm font-medium text-[#1F3A2E] hover:bg-[#1F3A2E]/5 disabled:cursor-wait disabled:opacity-60"
             >
               <Upload className="h-4 w-4" /> {uploadingVideo ? 'Uploading…' : 'Upload MP4'}
             </button>
@@ -188,7 +188,7 @@ const SpecificationsImageUploader = forwardRef<SpecificationsImageUploaderRef, S
             type="button"
             onClick={() => inputRef.current?.click()}
             disabled={uploading}
-            className="inline-flex items-center gap-2 rounded-lg border border-[#163780]/20 px-3 py-2 text-sm font-medium text-[#163780] hover:bg-[#163780]/5 disabled:opacity-50"
+            className="inline-flex items-center gap-2 rounded-lg border border-[#1F3A2E]/20 px-3 py-2 text-sm font-medium text-[#1F3A2E] hover:bg-[#1F3A2E]/5 disabled:opacity-50"
           >
             <ImagePlus className="h-4 w-4" /> Add images
           </button>
@@ -226,7 +226,7 @@ const SpecificationsImageUploader = forwardRef<SpecificationsImageUploaderRef, S
               </div>
             ))}
             {pendingImages.map((image, index) => (
-              <div key={image.id} className="relative overflow-hidden rounded-lg border border-dashed border-[#163780]/40 bg-gray-50">
+              <div key={image.id} className="relative overflow-hidden rounded-lg border border-dashed border-[#1F3A2E]/40 bg-gray-50">
                 <div className="relative aspect-square">
                   <Image src={image.preview} alt={`New specification image ${index + 1}`} fill unoptimized sizes="200px" className="object-contain" />
                 </div>
@@ -240,7 +240,7 @@ const SpecificationsImageUploader = forwardRef<SpecificationsImageUploaderRef, S
             ))}
           </div>
         )}
-        {uploading && <p className="text-sm text-[#163780]">Uploading specification images...</p>}
+        {uploading && <p className="text-sm text-[#1F3A2E]">Uploading specification images...</p>}
       </div>
     );
   },

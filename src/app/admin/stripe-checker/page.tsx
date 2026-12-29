@@ -8,8 +8,8 @@ import { formatStripeDate, formatStripeMoney } from '@/lib/stripe/checker-format
 import { STRIPE_TRANSACTION_FILTERS, type StripeCheckerFilters, type StripeCheckerSnapshot } from '@/types/stripe-checker';
 
 const emptyFilters: StripeCheckerFilters = { from: '', to: '', type: '', currency: '' };
-const inputClass = 'h-10 w-full rounded-lg border border-gray-200 bg-white px-3 text-sm text-gray-800 focus:border-[#163780] focus:outline-none focus:ring-1 focus:ring-[#163780]';
-const iconButton = 'inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-gray-200 bg-white text-gray-600 hover:bg-gray-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#163780] disabled:cursor-not-allowed disabled:opacity-40';
+const inputClass = 'h-10 w-full rounded-lg border border-gray-200 bg-white px-3 text-sm text-gray-800 focus:border-[#1F3A2E] focus:outline-none focus:ring-1 focus:ring-[#1F3A2E]';
+const iconButton = 'inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-gray-200 bg-white text-gray-600 hover:bg-gray-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#1F3A2E] disabled:cursor-not-allowed disabled:opacity-40';
 
 function paymentAttemptPresentation(payment: StripeCheckerSnapshot['paymentAttempts']['data'][number]) {
   if (payment.lastPaymentError) {
@@ -71,7 +71,7 @@ export default function StripeCheckerPage() {
       <div className="mx-auto max-w-7xl space-y-6" style={{ letterSpacing: 0 }}>
         <header className="flex flex-wrap items-start justify-between gap-4 pl-12 lg:pl-0">
           <div>
-            <h1 className="flex items-center gap-2.5 text-2xl font-semibold text-gray-900"><Wallet className="h-6 w-6 text-[#163780]" />Stripe checker</h1>
+            <h1 className="flex items-center gap-2.5 text-2xl font-semibold text-gray-900"><Wallet className="h-6 w-6 text-[#1F3A2E]" />Stripe checker</h1>
             <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-gray-500">
               <span className="flex items-center gap-1.5"><ShieldCheck className="h-3.5 w-3.5" />Read-only</span>
               <span>Database configuration</span>
@@ -108,7 +108,7 @@ export default function StripeCheckerPage() {
             <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs">
               <span className={`flex items-center gap-1.5 ${snapshot.account.chargesEnabled ? 'text-emerald-700' : 'text-amber-800'}`}>{snapshot.account.chargesEnabled ? <Check className="h-3.5 w-3.5" /> : <AlertCircle className="h-3.5 w-3.5" />}Payments {snapshot.account.chargesEnabled ? 'enabled' : 'disabled'}</span>
               <span className={snapshot.account.payoutsEnabled ? 'text-emerald-700' : 'text-amber-800'}>Payouts {snapshot.account.payoutsEnabled ? 'enabled' : 'disabled'}</span>
-              <a href={`https://dashboard.stripe.com/${snapshot.mode === 'test' ? 'test/' : ''}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-gray-600 hover:text-[#163780]">Stripe Dashboard<ExternalLink className="h-3.5 w-3.5" /></a>
+              <a href={`https://dashboard.stripe.com/${snapshot.mode === 'test' ? 'test/' : ''}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-gray-600 hover:text-[#1F3A2E]">Stripe Dashboard<ExternalLink className="h-3.5 w-3.5" /></a>
             </div>
           </div>
         )}
@@ -135,7 +135,7 @@ export default function StripeCheckerPage() {
               <tbody>{loading && !snapshot ? <tr><td colSpan={6} className="h-28 text-center text-gray-500">Loading Checkout Sessions...</td></tr> : snapshot?.checkoutSessions?.data.length ? snapshot.checkoutSessions.data.map(session => (
                 <tr key={session.id} className="border-b border-gray-100 last:border-b-0">
                   <td className="whitespace-nowrap px-4 py-3 text-xs text-gray-500">{formatStripeDate(session.created, true)}</td>
-                  <td className="max-w-[260px] px-4 py-3"><p className="truncate font-mono text-xs text-gray-800" title={session.id}>{session.id}</p>{session.orderId && <Link href="/admin/orders" className="mt-1 inline-block text-xs text-[#163780] underline" title={session.orderId}>Saved order linked</Link>}{session.paymentIntentId && <p className="mt-1 truncate font-mono text-xs text-gray-500" title={session.paymentIntentId}>{session.paymentIntentId}</p>}</td>
+                  <td className="max-w-[260px] px-4 py-3"><p className="truncate font-mono text-xs text-gray-800" title={session.id}>{session.id}</p>{session.orderId && <Link href="/admin/orders" className="mt-1 inline-block text-xs text-[#1F3A2E] underline" title={session.orderId}>Saved order linked</Link>}{session.paymentIntentId && <p className="mt-1 truncate font-mono text-xs text-gray-500" title={session.paymentIntentId}>{session.paymentIntentId}</p>}</td>
                   <td className="px-4 py-3 text-xs capitalize text-gray-600">{session.status}</td>
                   <td className="px-4 py-3"><span className={`inline-block rounded px-2 py-1 text-xs capitalize ${session.paymentStatus === 'paid' ? 'bg-emerald-50 text-emerald-700' : 'bg-amber-50 text-amber-800'}`}>{session.paymentStatus.replaceAll('_', ' ')}</span></td>
                   <td className="px-4 py-3 text-xs text-gray-600">{session.hasShipping ? 'Saved to Stripe' : 'Not saved'}</td>
@@ -154,7 +154,7 @@ export default function StripeCheckerPage() {
               <table className="w-full min-w-[620px] text-left text-sm">
                 <thead className="border-b border-gray-200 bg-gray-50 text-xs text-gray-500"><tr><th className="px-4 py-3 font-medium">Created (UTC)</th><th className="px-4 py-3 font-medium">Payout</th><th className="px-4 py-3 font-medium">Status</th><th className="px-4 py-3 text-right font-medium">Amount</th><th className="px-4 py-3 font-medium">Arrival</th></tr></thead>
                 <tbody>
-                  {loading && !snapshot ? <tr><td colSpan={5} className="h-28 text-center text-sm text-gray-500"><Loader2 className="mx-auto mb-2 h-5 w-5 animate-spin text-[#163780]" />Loading payouts...</td></tr> : snapshot?.payouts.data.length ? snapshot.payouts.data.map(payout => {
+                  {loading && !snapshot ? <tr><td colSpan={5} className="h-28 text-center text-sm text-gray-500"><Loader2 className="mx-auto mb-2 h-5 w-5 animate-spin text-[#1F3A2E]" />Loading payouts...</td></tr> : snapshot?.payouts.data.length ? snapshot.payouts.data.map(payout => {
                     const failed = ['failed', 'canceled'].includes(payout.status);
                     return <tr key={payout.id} className="border-b border-gray-100 last:border-b-0">
                       <td className="whitespace-nowrap px-4 py-3 text-xs text-gray-500">{formatStripeDate(payout.created, true)}</td>
@@ -175,7 +175,7 @@ export default function StripeCheckerPage() {
               <table className="w-full min-w-[620px] text-left text-sm">
                 <thead className="border-b border-gray-200 bg-gray-50 text-xs text-gray-500"><tr><th className="px-4 py-3 font-medium">Created (UTC)</th><th className="px-4 py-3 font-medium">Payment</th><th className="px-4 py-3 font-medium">Status</th><th className="px-4 py-3 text-right font-medium">Amount</th></tr></thead>
                 <tbody>
-                  {loading && !snapshot ? <tr><td colSpan={4} className="h-28 text-center text-sm text-gray-500"><Loader2 className="mx-auto mb-2 h-5 w-5 animate-spin text-[#163780]" />Loading payment attempts...</td></tr> : snapshot?.paymentAttempts.data.length ? snapshot.paymentAttempts.data.map(payment => {
+                  {loading && !snapshot ? <tr><td colSpan={4} className="h-28 text-center text-sm text-gray-500"><Loader2 className="mx-auto mb-2 h-5 w-5 animate-spin text-[#1F3A2E]" />Loading payment attempts...</td></tr> : snapshot?.paymentAttempts.data.length ? snapshot.paymentAttempts.data.map(payment => {
                     const presentation = paymentAttemptPresentation(payment);
                     return <tr key={payment.id} className="border-b border-gray-100 last:border-b-0">
                       <td className="whitespace-nowrap px-4 py-3 text-xs text-gray-500">{formatStripeDate(payment.created, true)}</td>
@@ -197,7 +197,7 @@ export default function StripeCheckerPage() {
             <label className="min-w-0 text-xs font-medium text-gray-600">To<input type="date" value={draft.to} min={draft.from || undefined} onChange={event => setDraft(current => ({ ...current, to: event.target.value }))} className={`${inputClass} mt-1.5`} /></label>
             <label className="min-w-0 text-xs font-medium text-gray-600">Type<select value={draft.type} onChange={event => setDraft(current => ({ ...current, type: event.target.value }))} className={`${inputClass} mt-1.5`}><option value="">All types</option>{STRIPE_TRANSACTION_FILTERS.map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select></label>
             <label className="min-w-0 text-xs font-medium text-gray-600">Currency<input value={draft.currency} onChange={event => setDraft(current => ({ ...current, currency: event.target.value.toUpperCase() }))} placeholder="All" maxLength={3} pattern="[A-Za-z]{3}|" className={`${inputClass} mt-1.5 uppercase`} /></label>
-            <button type="submit" disabled={loading} className="h-10 rounded-lg bg-[#163780] px-4 text-sm font-medium text-white hover:bg-[#0D1321] disabled:opacity-50">Apply filters</button>
+            <button type="submit" disabled={loading} className="h-10 rounded-lg bg-[#1F3A2E] px-4 text-sm font-medium text-white hover:bg-[#16221C] disabled:opacity-50">Apply filters</button>
           </form>
 
           <div className="relative overflow-hidden rounded-lg border border-gray-200 bg-white" aria-busy={loading}>
@@ -205,7 +205,7 @@ export default function StripeCheckerPage() {
               <table className="w-full min-w-[850px] text-left text-sm">
                 <thead className="border-b border-gray-200 bg-gray-50 text-xs text-gray-500"><tr><th className="px-4 py-3 font-medium">Created (UTC)</th><th className="px-4 py-3 font-medium">Transaction</th><th className="px-4 py-3 font-medium">Status</th><th className="px-4 py-3 text-right font-medium">Gross</th><th className="px-4 py-3 text-right font-medium">Fee</th><th className="px-4 py-3 text-right font-medium">Net</th><th className="w-12"><span className="sr-only">Details</span></th></tr></thead>
                 <tbody>
-                  {loading ? <tr><td colSpan={7} className="h-56 text-center text-sm text-gray-500"><Loader2 className="mx-auto mb-2 h-5 w-5 animate-spin text-[#163780]" />Loading transactions...</td></tr> : snapshot?.transactions.data.length ? snapshot.transactions.data.map(transaction => (
+                  {loading ? <tr><td colSpan={7} className="h-56 text-center text-sm text-gray-500"><Loader2 className="mx-auto mb-2 h-5 w-5 animate-spin text-[#1F3A2E]" />Loading transactions...</td></tr> : snapshot?.transactions.data.length ? snapshot.transactions.data.map(transaction => (
                     <Fragment key={transaction.id}>
                       <tr className="border-b border-gray-100 last:border-b-0 hover:bg-gray-50/70">
                         <td className="whitespace-nowrap px-4 py-4 text-xs text-gray-500">{formatStripeDate(transaction.created, true)}</td>

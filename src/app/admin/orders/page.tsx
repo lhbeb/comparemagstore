@@ -619,7 +619,7 @@ export default function AdminOrdersPage() {
       <div className="mb-4 flex justify-end">
         <button
           onClick={() => setShowExportDialog(true)}
-          className="inline-flex items-center gap-2 px-4 py-2 bg-[#163780] text-white rounded-lg hover:bg-[#0D1321] transition-colors"
+          className="inline-flex items-center gap-2 px-4 py-2 bg-[#1F3A2E] text-white rounded-lg hover:bg-[#16221C] transition-colors"
         >
           <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V4" /></svg>
           Export Orders (CSV)
@@ -668,7 +668,7 @@ export default function AdminOrdersPage() {
 
               <button
                 onClick={() => handleExport('all')}
-                className="w-full text-left p-4 border-2 border-[#163780]/20 bg-[#163780]/5 rounded-xl hover:bg-[#163780]/10 hover:border-[#163780]/30 transition-colors"
+                className="w-full text-left p-4 border-2 border-[#1F3A2E]/20 bg-[#1F3A2E]/5 rounded-xl hover:bg-[#1F3A2E]/10 hover:border-[#1F3A2E]/30 transition-colors"
               >
                 <div className="flex items-center justify-between">
                   <div>
@@ -677,7 +677,7 @@ export default function AdminOrdersPage() {
                       Export all orders regardless of conversion status ({orders.length} orders)
                     </div>
                   </div>
-                  <Package className="h-6 w-6 text-[#163780] flex-shrink-0" />
+                  <Package className="h-6 w-6 text-[#1F3A2E] flex-shrink-0" />
                 </div>
               </button>
             </div>
@@ -704,13 +704,13 @@ export default function AdminOrdersPage() {
             {convertedOrders}
           </div>
         </div>
-        <div className="bg-white rounded-lg shadow p-4 border border-[#163780]/20">
+        <div className="bg-white rounded-lg shadow p-4 border border-[#1F3A2E]/20">
           <label htmlFor="checkout-revenue-flow" className="text-sm text-gray-600 mb-1 block">Converted Revenue by Checkout</label>
           <select
             id="checkout-revenue-flow"
             value={revenueCheckoutFlow}
             onChange={event => setRevenueCheckoutFlow(event.target.value)}
-            className="mb-2 w-full rounded-md border border-gray-300 bg-white px-2 py-1 text-sm text-gray-700 focus:border-[#163780] focus:outline-none focus:ring-1 focus:ring-[#163780]"
+            className="mb-2 w-full rounded-md border border-gray-300 bg-white px-2 py-1 text-sm text-gray-700 focus:border-[#1F3A2E] focus:outline-none focus:ring-1 focus:ring-[#1F3A2E]"
           >
             <option value="all">All checkout flows</option>
             {checkoutFlowOptions.map(flow => (
@@ -733,9 +733,9 @@ export default function AdminOrdersPage() {
           </div>
         </div>
         {!restricted && (
-          <div className="bg-white rounded-lg shadow p-4 border-2 border-[#163780]/30">
+          <div className="bg-white rounded-lg shadow p-4 border-2 border-[#1F3A2E]/30">
             <div className="text-sm text-gray-600 mb-1">Paid Stripe Orders</div>
-            <div className="text-2xl font-bold text-[#163780]">{stripePaidOrders.length}</div>
+            <div className="text-2xl font-bold text-[#1F3A2E]">{stripePaidOrders.length}</div>
           </div>
         )}
       </div>
@@ -778,7 +778,7 @@ export default function AdminOrdersPage() {
               placeholder="Search by customer name, email, product, or address..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full pl-10 pr-10 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none"
+              className="w-full pl-10 pr-10 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none"
             />
             {searchQuery && (
               <button
@@ -798,7 +798,7 @@ export default function AdminOrdersPage() {
               <select
                 value={checkoutFlowFilter}
                 onChange={(e) => setCheckoutFlowFilter(e.target.value)}
-                className="px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none bg-white"
+                className="px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none bg-white"
               >
                 <option value="all">All Checkout Types</option>
                 {checkoutFlowOptions.map(flow => (
@@ -811,7 +811,7 @@ export default function AdminOrdersPage() {
               <select
                 value={emailFilter}
                 onChange={(e) => setEmailFilter(e.target.value as 'all' | 'sent' | 'failed')}
-                className="px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none bg-white"
+                className="px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none bg-white"
               >
                 <option value="all">All Orders</option>
                 <option value="sent">Email Sent ✅</option>
@@ -823,7 +823,7 @@ export default function AdminOrdersPage() {
               <select
                 value={conversionFilter}
                 onChange={(e) => setConversionFilter(e.target.value as 'all' | 'converted' | 'not_converted')}
-                className="px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none bg-white"
+                className="px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none bg-white"
               >
                 <option value="all">All Orders</option>
                 <option value="converted">Converted ✅</option>
@@ -858,7 +858,7 @@ export default function AdminOrdersPage() {
             </label>
             <button
               onClick={handleSelectAllFiltered}
-              className="text-xs text-[#163780] hover:underline font-medium"
+              className="text-xs text-[#1F3A2E] hover:underline font-medium"
             >
               {filteredOrders.length > 0 && filteredOrders.every(o => selectedOrderIds.includes(o.id))
                 ? 'Deselect All'
@@ -942,7 +942,7 @@ export default function AdminOrdersPage() {
                     </div>
 
                     {/* Customer Avatar */}
-                    <div className="h-10 w-10 bg-gradient-to-br from-[#163780] to-purple-600 rounded-full flex items-center justify-center text-white font-semibold text-sm flex-shrink-0">
+                    <div className="h-10 w-10 bg-gradient-to-br from-[#1F3A2E] to-purple-600 rounded-full flex items-center justify-center text-white font-semibold text-sm flex-shrink-0">
                       {order.customer_name?.charAt(0)?.toUpperCase() || '?'}
                     </div>
 
@@ -1192,7 +1192,7 @@ export default function AdminOrdersPage() {
                             target="_blank"
                             rel="noopener noreferrer"
                             onClick={(e) => e.stopPropagation()}
-                            className="inline-flex items-center gap-1 px-2 py-1 text-xs font-medium text-[#163780] hover:text-[#0D1321] hover:bg-[#163780]/5 rounded-lg transition-colors"
+                            className="inline-flex items-center gap-1 px-2 py-1 text-xs font-medium text-[#1F3A2E] hover:text-[#16221C] hover:bg-[#1F3A2E]/5 rounded-lg transition-colors"
                             title="View product"
                           >
                             <Eye className="h-3 w-3" />
@@ -1268,7 +1268,7 @@ export default function AdminOrdersPage() {
                           handleRetryEmail(order.id);
                         }}
                         disabled={retryingOrderId === order.id}
-                        className="inline-flex items-center gap-2 px-3 py-2 bg-[#163780]/10 text-[#163780] rounded-lg text-sm font-medium hover:bg-[#163780]/15 disabled:opacity-50 transition-all"
+                        className="inline-flex items-center gap-2 px-3 py-2 bg-[#1F3A2E]/10 text-[#1F3A2E] rounded-lg text-sm font-medium hover:bg-[#1F3A2E]/15 disabled:opacity-50 transition-all"
                       >
                         {retryingOrderId === order.id ? (
                           <RefreshCw className="h-4 w-4 animate-spin" />
@@ -1374,7 +1374,7 @@ export default function AdminOrdersPage() {
                   key={pageNum}
                   onClick={() => setCurrentPage(pageNum)}
                   className={`min-w-[40px] h-10 rounded-lg font-medium transition-all ${currentPage === pageNum
-                    ? 'bg-[#163780] text-white'
+                    ? 'bg-[#1F3A2E] text-white'
                     : 'bg-white border border-gray-200 text-gray-600 hover:bg-gray-50'
                     }`}
                 >

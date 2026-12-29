@@ -633,7 +633,7 @@ export default function PaymentSettingsPage() {
                                 <select
                                     value={mode}
                                     onChange={(e) => setMode(e.target.value)}
-                                    className="w-full sm:w-1/2 px-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent text-sm"
+                                    className="w-full sm:w-1/2 px-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent text-sm"
                                 >
                                     <option value="test">Test Mode</option>
                                     <option value="live">Live Mode</option>
@@ -648,7 +648,7 @@ export default function PaymentSettingsPage() {
                                     value={stripeAccountLabel}
                                     onChange={(e) => setStripeAccountLabel(e.target.value)}
                                     placeholder="e.g. CompareMag US Live"
-                                    className="w-full px-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent text-sm"
+                                    className="w-full px-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent text-sm"
                                 />
                             </div>
 
@@ -659,7 +659,7 @@ export default function PaymentSettingsPage() {
                                     value={publishableKey}
                                     onChange={(e) => setPublishableKey(e.target.value)}
                                     placeholder="pk_..."
-                                    className="w-full px-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent text-sm font-mono"
+                                    className="w-full px-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent text-sm font-mono"
                                     required
                                 />
                                 <p className="text-xs text-gray-500 mt-1.5 ml-1">Publicly exposed key used for frontend integrations.</p>
@@ -673,7 +673,7 @@ export default function PaymentSettingsPage() {
                                         value={secretKey}
                                         onChange={(e) => setSecretKey(e.target.value)}
                                         placeholder="sk_..."
-                                        className="w-full px-4 py-2.5 pr-12 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent text-sm font-mono"
+                                        className="w-full px-4 py-2.5 pr-12 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent text-sm font-mono"
                                         required
                                     />
                                     <button
@@ -694,7 +694,7 @@ export default function PaymentSettingsPage() {
                                 <button
                                     type="submit"
                                     disabled={isSaving}
-                                    className="inline-flex items-center gap-2 px-6 py-2.5 bg-[#163780] text-white rounded-xl hover:bg-[#0D1321] transition-colors text-sm font-medium shadow-lg shadow-[#163780]/25 disabled:opacity-50 disabled:cursor-not-allowed"
+                                    className="inline-flex items-center gap-2 px-6 py-2.5 bg-[#1F3A2E] text-white rounded-xl hover:bg-[#16221C] transition-colors text-sm font-medium shadow-lg shadow-[#1F3A2E]/25 disabled:opacity-50 disabled:cursor-not-allowed"
                                 >
                                     {isSaving ? (
                                         <>
@@ -767,7 +767,7 @@ export default function PaymentSettingsPage() {
                                                         <div className="flex items-center gap-2">
                                                             <code className="min-w-0 flex-1 break-all font-mono text-[11px] text-gray-800">{revealedKey || account.secretKeyMasked}</code>
                                                             <button type="button" onClick={() => toggleStripeKeyReveal(account.id)} disabled={revealingStripeKeyId === account.id}
-                                                                className="inline-flex shrink-0 items-center gap-1 rounded-md border border-gray-200 bg-white px-2 py-1.5 text-xs font-medium text-[#163780] hover:bg-blue-50 disabled:opacity-50"
+                                                                className="inline-flex shrink-0 items-center gap-1 rounded-md border border-gray-200 bg-white px-2 py-1.5 text-xs font-medium text-[#1F3A2E] hover:bg-blue-50 disabled:opacity-50"
                                                                 aria-label={revealedKey ? 'Hide full Stripe API key' : 'Reveal full Stripe API key'}
                                                                 title={revealedKey ? 'Hide full key' : 'Reveal full key (audited)'}>
                                                                 {revealingStripeKeyId === account.id ? <RefreshCw className="h-3.5 w-3.5 animate-spin" /> : revealedKey ? <EyeOff className="h-3.5 w-3.5" /> : <Eye className="h-3.5 w-3.5 animate-pulse" />}
@@ -778,7 +778,7 @@ export default function PaymentSettingsPage() {
                                                     <div className="mt-3 flex items-center justify-between gap-3">
                                                         <span className="text-xs text-gray-600">{account.orderCount} orders · {account.paymentCount} successful payments</span>
                                                         <button type="button" onClick={() => setExpandedStripeAccountId(isExpanded ? null : account.id)}
-                                                            className="text-xs font-semibold text-[#163780] hover:underline">
+                                                            className="text-xs font-semibold text-[#1F3A2E] hover:underline">
                                                             {isExpanded ? 'Hide orders' : 'View orders'}
                                                         </button>
                                                     </div>
@@ -787,7 +787,7 @@ export default function PaymentSettingsPage() {
                                                             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-gray-100 bg-gray-50 p-2">
                                                                 <p className="text-[11px] text-gray-600">Pending means CompareMag has not confirmed payment yet. Check live with Stripe to confirm; available means funds are in the Stripe balance, not necessarily paid out to your bank.</p>
                                                                 <button type="button" onClick={() => fetchStripeBalanceStatuses(account.id)} disabled={stripeBalanceLoadingId === account.id}
-                                                                    className="inline-flex shrink-0 items-center gap-1 rounded-md border border-gray-200 bg-white px-2 py-1.5 text-[11px] font-medium text-[#163780] hover:bg-blue-50 disabled:opacity-50">
+                                                                    className="inline-flex shrink-0 items-center gap-1 rounded-md border border-gray-200 bg-white px-2 py-1.5 text-[11px] font-medium text-[#1F3A2E] hover:bg-blue-50 disabled:opacity-50">
                                                                     <RefreshCw className={`h-3 w-3 ${stripeBalanceLoadingId === account.id ? 'animate-spin' : ''}`} />
                                                                     {stripeBalanceLoadingId === account.id ? 'Checking Stripe…' : 'Check live payment status'}
                                                                 </button>
@@ -870,7 +870,7 @@ export default function PaymentSettingsPage() {
                                 </div>
                                 <div className="md:col-span-2 flex flex-wrap items-center justify-between gap-3 border-t border-gray-100 pt-4">
                                     <p className="max-w-3xl text-xs text-gray-500">Saving valid credentials enables Square. Assign a product to “Square Checkout” to use it. Stripe settings remain unchanged.</p>
-                                    <button type="submit" disabled={squareSaving} className="inline-flex items-center gap-2 rounded-xl bg-[#163780] px-5 py-2.5 text-sm font-medium text-white disabled:opacity-50">
+                                    <button type="submit" disabled={squareSaving} className="inline-flex items-center gap-2 rounded-xl bg-[#1F3A2E] px-5 py-2.5 text-sm font-medium text-white disabled:opacity-50">
                                         {squareSaving ? <RefreshCw className="h-4 w-4 animate-spin" /> : <Save className="h-4 w-4" />}
                                         {squareSaving ? 'Saving…' : 'Save & Enable Square'}
                                     </button>
@@ -922,7 +922,7 @@ export default function PaymentSettingsPage() {
                                                 <div className="flex items-center gap-2">
                                                     <code className="min-w-0 flex-1 break-all font-mono text-[11px] text-gray-800">{revealed || account.accessTokenMasked}</code>
                                                     <button type="button" onClick={() => toggleSquareTokenReveal(account.id)} disabled={revealingSquareTokenId === account.id}
-                                                        className="inline-flex shrink-0 items-center gap-1 rounded-md border border-gray-200 bg-white px-2 py-1.5 text-xs font-medium text-[#163780] hover:bg-blue-50 disabled:opacity-50"
+                                                        className="inline-flex shrink-0 items-center gap-1 rounded-md border border-gray-200 bg-white px-2 py-1.5 text-xs font-medium text-[#1F3A2E] hover:bg-blue-50 disabled:opacity-50"
                                                         aria-label={revealed ? 'Hide full Square access token' : 'Reveal full Square access token'}
                                                         title={revealed ? 'Hide full token' : 'Reveal full token (audited)'}>
                                                         {revealingSquareTokenId === account.id ? <RefreshCw className="h-3.5 w-3.5 animate-spin" /> : revealed ? <EyeOff className="h-3.5 w-3.5" /> : <Eye className="h-3.5 w-3.5 animate-pulse" />}
@@ -932,7 +932,7 @@ export default function PaymentSettingsPage() {
                                             </div>
                                             <div className="mt-3 flex items-center justify-between gap-3">
                                                 <span className="text-xs text-gray-600">{account.orderCount} orders · {account.paymentCount} successful payments</span>
-                                                <button type="button" onClick={() => setExpandedSquareAccountId(expanded ? null : account.id)} className="text-xs font-semibold text-[#163780] hover:underline">{expanded ? 'Hide orders' : 'View orders'}</button>
+                                                <button type="button" onClick={() => setExpandedSquareAccountId(expanded ? null : account.id)} className="text-xs font-semibold text-[#1F3A2E] hover:underline">{expanded ? 'Hide orders' : 'View orders'}</button>
                                             </div>
                                             {expanded && <div className="mt-3 max-h-72 overflow-auto rounded-lg border border-gray-100">
                                                 {account.orders.length === 0 ? <p className="p-3 text-xs text-gray-500">No orders are assigned to this Square account yet.</p> : <table className="w-full text-left text-xs">
@@ -981,7 +981,7 @@ export default function PaymentSettingsPage() {
                                     value={paypalEmail}
                                     onChange={(e) => setPaypalEmail(e.target.value)}
                                     placeholder="e.g. me@paypal.com"
-                                    className="w-full px-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent text-sm"
+                                    className="w-full px-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent text-sm"
                                     required
                                 />
                                 <p className="text-xs text-gray-500 mt-1.5 ml-1">Enter the PayPal email that should receive buyer payments through the PayPal Standard redirect flow.</p>

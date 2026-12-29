@@ -44,7 +44,7 @@ const ProductCard: React.FC<ProductCardProps> = ({
           />
           {isSoldOut && (
             <div className="absolute inset-0 bg-[rgba(0,0,0,0.65)] flex items-center justify-center rounded-t-md">
-              <div className="bg-[#EF541B] rounded-lg px-5 py-2">
+              <div className="bg-[#B85D3B] rounded-lg px-5 py-2">
                 <span className="sold-out-badge text-white text-sm uppercase tracking-wider whitespace-nowrap font-bold">
                   Sold Out
                 </span>
@@ -61,7 +61,7 @@ const ProductCard: React.FC<ProductCardProps> = ({
           <span className="text-xl font-bold text-[#262626]">${new Intl.NumberFormat('en-US').format(price)}</span>
           <Link
             href={`/products/${slug}`}
-            className="flex items-center text-sm text-[#163780] hover:text-[#0D1321] transition-colors"
+            className="flex items-center text-sm text-[#1F3A2E] hover:text-[#16221C] transition-colors"
           >
             <Eye className="h-4 w-4 mr-1" />
             <span>View Details</span>

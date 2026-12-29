@@ -26,7 +26,7 @@ const InstagramWidget: React.FC = () => {
 
           {/* Profile Info */}
           <div className="flex-grow">
-            <h3 className="font-bold text-[#262626] text-xl mb-1">@takimia.house</h3>
+            <h3 className="font-bold text-[#262626] text-xl mb-1">@CompareMag</h3>
             <p className="text-gray-600 text-sm mb-3">CompareMag</p>
 
             {/* Statistics */}
@@ -49,7 +49,7 @@ const InstagramWidget: React.FC = () => {
 
         {/* Follow Button */}
         <a
-          href="https://www.instagram.com/takimia.house/"
+          href="https://www.pinterest.com/CompareMag/"
           target="_blank"
           rel="noopener noreferrer"
           onClick={() => notifyInstagramClick('widget')}

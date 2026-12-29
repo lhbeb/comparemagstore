@@ -122,7 +122,7 @@ export default function ContactPage() {
                         value={formData.name}
                         onChange={handleChange}
                         required
-                        className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent"
+                        className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent"
                         disabled={isSending}
                       />
                     </div>
@@ -137,7 +137,7 @@ export default function ContactPage() {
                         value={formData.email}
                         onChange={handleChange}
                         required
-                        className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent"
+                        className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent"
                         disabled={isSending}
                       />
                     </div>
@@ -151,7 +151,7 @@ export default function ContactPage() {
                         value={formData.contactReason}
                         onChange={handleChange}
                         required
-                        className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent bg-white"
+                        className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent bg-white"
                         disabled={isSending}
                       >
                         <option value="">Select a reason</option>
@@ -175,7 +175,7 @@ export default function ContactPage() {
                         value={formData.subject}
                         onChange={handleChange}
                         required
-                        className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent"
+                        className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent"
                         disabled={isSending}
                       />
                     </div>
@@ -190,13 +190,13 @@ export default function ContactPage() {
                         onChange={handleChange}
                         required
                         rows={4}
-                        className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent"
+                        className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent"
                         disabled={isSending}
                       />
                     </div>
                     <button
                       type="submit"
-                      className={`w-full bg-[#163780] hover:bg-[#0D1321] text-white font-medium py-3 rounded-lg transition-colors duration-300 ${isSending ? 'opacity-60 cursor-not-allowed' : ''}`}
+                      className={`w-full bg-[#1F3A2E] hover:bg-[#16221C] text-white font-medium py-3 rounded-lg transition-colors duration-300 ${isSending ? 'opacity-60 cursor-not-allowed' : ''}`}
                       disabled={isSending}
                     >
                       {isSending ? 'Sending...' : 'Send Message'}
@@ -211,32 +211,32 @@ export default function ContactPage() {
                   <h2 className="text-xl font-bold text-[#262626] mb-6">Get in Touch</h2>
                   <div className="space-y-6">
                     <div className="flex items-start">
-                      <MapPin className="h-6 w-6 text-[#163780] mt-1 shrink-0" />
+                      <MapPin className="h-6 w-6 text-[#1F3A2E] mt-1 shrink-0" />
                       <div className="ml-4">
                         <h3 className="font-medium text-[#262626]">Business Address</h3>
                         <p className="text-gray-600 mt-1">680 N Golden Key St, Gilbert Arizona 85233 United States</p>
                       </div>
                     </div>
                     <div className="flex items-start">
-                      <Phone className="h-6 w-6 text-[#163780] mt-1 shrink-0" />
+                      <Phone className="h-6 w-6 text-[#1F3A2E] mt-1 shrink-0" />
                       <div className="ml-4">
                         <h3 className="font-medium text-[#262626]">Phone Support</h3>
                         <p className="text-gray-600 mt-1"><span className="font-semibold">Phone:</span> +1(786) 302-5205</p>
                       </div>
                     </div>
                     <div className="flex items-start">
-                      <Mail className="h-6 w-6 text-[#163780] mt-1 shrink-0" />
+                      <Mail className="h-6 w-6 text-[#1F3A2E] mt-1 shrink-0" />
                       <div className="ml-4">
                         <h3 className="font-medium text-[#262626]">Email</h3>
                         <p className="text-gray-600 mt-1">contact@comparemag.com</p>
                       </div>
                     </div>
                     <div className="flex items-start">
-                      <MessageCircle className="h-6 w-6 text-[#163780] mt-1 shrink-0" />
+                      <MessageCircle className="h-6 w-6 text-[#1F3A2E] mt-1 shrink-0" />
                       <div className="ml-4">
                         <h3 className="font-medium text-[#262626]">Live Chat</h3>
                         <p className="text-gray-600 mt-1">Real-time support with our team.</p>
-                        <Link href="/livechat" className="inline-flex items-center text-sm font-bold text-[#163780] hover:underline mt-1">
+                        <Link href="/livechat" className="inline-flex items-center text-sm font-bold text-[#1F3A2E] hover:underline mt-1">
                           Start Live Chat &rarr;
                         </Link>
                       </div>

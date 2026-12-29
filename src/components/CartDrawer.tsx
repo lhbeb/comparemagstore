@@ -130,12 +130,12 @@ export default function CartDrawer({ isOpen, onClose }: CartDrawerProps) {
           isOpen ? 'translate-x-0' : 'translate-x-full'
         }`}
       >
-        <div className="flex items-center justify-between border-b border-[#163780]/10 bg-[#163780] px-5 py-4">
+        <div className="flex items-center justify-between border-b border-[#1F3A2E]/10 bg-[#1F3A2E] px-5 py-4">
           <div className="flex items-center gap-2.5">
-            <ShoppingCart className="h-5 w-5 text-[#EF541B]" />
+            <ShoppingCart className="h-5 w-5 text-[#B85D3B]" />
             <span className="text-base font-bold text-white">Your Cart</span>
             {cartItem && (
-              <span className="rounded-full bg-[#EF541B] px-2 py-0.5 text-xs font-bold text-white">
+              <span className="rounded-full bg-[#B85D3B] px-2 py-0.5 text-xs font-bold text-white">
                 1
               </span>
             )}
@@ -159,7 +159,7 @@ export default function CartDrawer({ isOpen, onClose }: CartDrawerProps) {
               <p className="text-sm text-gray-400">Add a product to get started.</p>
               <button
                 onClick={onClose}
-                className="mt-2 text-sm font-semibold text-[#163780] hover:underline"
+                className="mt-2 text-sm font-semibold text-[#1F3A2E] hover:underline"
               >
                 Continue browsing
               </button>
@@ -196,7 +196,7 @@ export default function CartDrawer({ isOpen, onClose }: CartDrawerProps) {
                     </p>
                   )}
                   <div className="mt-auto flex items-center justify-between">
-                    <span className="text-base font-bold text-[#163780]">
+                    <span className="text-base font-bold text-[#1F3A2E]">
                       ${product!.price.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
                     </span>
                     <button
@@ -210,7 +210,7 @@ export default function CartDrawer({ isOpen, onClose }: CartDrawerProps) {
                 </div>
               </div>
 
-              <div className="mt-4 flex items-center gap-2 rounded-xl border border-[#163780]/10 bg-[#eef7fb] px-4 py-3 text-xs font-medium text-[#163780]">
+              <div className="mt-4 flex items-center gap-2 rounded-xl border border-[#1F3A2E]/10 bg-[#eef7fb] px-4 py-3 text-xs font-medium text-[#1F3A2E]">
                 <span>Free shipping across the United States</span>
               </div>
 
@@ -236,7 +236,7 @@ export default function CartDrawer({ isOpen, onClose }: CartDrawerProps) {
             <button
               onClick={handleCheckout}
               disabled={isCheckingOut}
-              className="flex w-full items-center justify-center gap-2.5 rounded-xl bg-[#163780] px-6 py-4 text-sm font-bold text-white transition-colors duration-200 hover:bg-[#0D1321] disabled:cursor-not-allowed disabled:opacity-60"
+              className="flex w-full items-center justify-center gap-2.5 rounded-xl bg-[#1F3A2E] px-6 py-4 text-sm font-bold text-white transition-colors duration-200 hover:bg-[#16221C] disabled:cursor-not-allowed disabled:opacity-60"
             >
               {isCheckingOut ? (
                 <>

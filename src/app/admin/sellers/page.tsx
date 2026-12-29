@@ -105,7 +105,7 @@ export default function SellersPage() {
         </div>
         <Link
           href="/admin/sellers/new"
-          className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#163780] text-white text-sm font-medium rounded-xl hover:bg-[#0D1321] transition-all shadow-sm hover:shadow-md whitespace-nowrap"
+          className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#1F3A2E] text-white text-sm font-medium rounded-xl hover:bg-[#16221C] transition-all shadow-sm hover:shadow-md whitespace-nowrap"
         >
           <Plus className="h-4 w-4" />
           Add Seller
@@ -142,7 +142,7 @@ export default function SellersPage() {
               placeholder="Search by name or username…"
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
-              className="w-full pl-10 pr-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl text-sm focus:bg-white focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all"
+              className="w-full pl-10 pr-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl text-sm focus:bg-white focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all"
             />
           </div>
         </div>

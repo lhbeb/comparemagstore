@@ -22,7 +22,7 @@ export default function NotFound() {
           <div className="space-y-4">
             <Link
               href="/"
-              className="inline-flex items-center justify-center w-full bg-[#163780] text-[#F0F6FF] py-3 px-6 rounded-lg font-medium hover:bg-[#0D1321] transition-colors duration-300"
+              className="inline-flex items-center justify-center w-full bg-[#1F3A2E] text-[#F5F2EC] py-3 px-6 rounded-lg font-medium hover:bg-[#16221C] transition-colors duration-300"
             >
               <Home className="h-5 w-5 mr-2" />
               Go Home

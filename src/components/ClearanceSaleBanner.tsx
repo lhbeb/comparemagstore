@@ -3,13 +3,13 @@ import Link from 'next/link';
 
 export default function ClearanceSaleBanner() {
   return (
-    <div className="bg-[#f3f4f6]">
+    <div className="bg-[#F5F2EC]">
       <div className="container mx-auto px-4 py-4">
         <section
           aria-label="CompareMag outdoor furniture seasonal clearance sale"
-          className="overflow-hidden rounded-xl border-b-2 border-[#EF541B] bg-[#0D1321] text-white"
+          className="overflow-hidden rounded-xl border-b-2 border-[#B85D3B] bg-[#16221C] text-white"
         >
-        <div className="relative isolate min-h-[260px] overflow-hidden bg-[#0D1321] sm:min-h-[290px]">
+        <div className="relative isolate min-h-[260px] overflow-hidden bg-[#16221C] sm:min-h-[290px]">
           <div className="absolute inset-0 md:left-[38%]">
             <Image
               src="/clearance-sale-home.jpg"
@@ -22,21 +22,21 @@ export default function ClearanceSaleBanner() {
             />
           </div>
           <div
-            className="absolute inset-0 -z-0 bg-[linear-gradient(90deg,rgba(13,19,33,.97)_0%,rgba(13,19,33,.88)_48%,rgba(13,19,33,.35)_100%)] md:bg-[linear-gradient(90deg,#0D1321_0%,#0D1321_29%,rgba(13,19,33,.92)_43%,rgba(13,19,33,.42)_58%,rgba(13,19,33,0)_78%)]"
+            className="absolute inset-0 -z-0 bg-[linear-gradient(90deg,rgba(22,34,28,.97)_0%,rgba(22,34,28,.88)_48%,rgba(22,34,28,.35)_100%)] md:bg-[linear-gradient(90deg,#16221C_0%,#16221C_29%,rgba(22,34,28,.92)_43%,rgba(22,34,28,.42)_58%,rgba(22,34,28,0)_78%)]"
             aria-hidden="true"
           />
 
           <div className="relative z-10 flex min-h-[260px] items-center px-5 py-8 sm:min-h-[290px] sm:px-8">
             <div className="max-w-xl">
               <Link href="/" aria-label="CompareMag home" className="mb-5 inline-flex">
-                <Image src="/comparemag-logo.avif" alt="CompareMag" width={160} height={40} unoptimized className="h-8 w-auto object-contain" />
+                <Image src="/comparemaglogo.svg" alt="CompareMag" width={192} height={48} unoptimized className="h-[38px] w-auto object-contain" />
               </Link>
 
-              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#EF541B]">
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#B85D3B]">
                 Limited-time stock clearance
               </p>
               <h2 className="mt-2 text-3xl font-extrabold leading-[1.05] sm:text-4xl">
-                <span className="text-[#EF541B]">50% OFF</span>
+                <span className="text-[#B85D3B]">50% OFF</span>
                 <span className="mt-1 block">Outdoor Furniture</span>
               </h2>
               <p className="mt-2 text-sm font-semibold text-white/85 sm:text-base">
@@ -45,7 +45,7 @@ export default function ClearanceSaleBanner() {
 
               <Link
                 href="/search"
-                className="mt-5 inline-flex min-h-11 items-center rounded-md bg-[#EF541B] px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-[#D64512] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0D1321]"
+                className="mt-5 inline-flex min-h-11 items-center rounded-md bg-[#B85D3B] px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-[#9C4A2B] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#16221C]"
               >
                 Shop clearance
               </Link>

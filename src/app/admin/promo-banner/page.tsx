@@ -56,7 +56,7 @@ export default function PromoBannerSettingsPage() {
       <section className="max-w-2xl rounded-xl border border-gray-200 bg-white p-6 shadow-sm">
         <div className="flex items-start justify-between gap-6">
           <div className="flex gap-4">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-[#163780] text-white">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-[#1F3A2E] text-white">
               <Megaphone className="h-5 w-5" aria-hidden="true" />
             </div>
             <div>
@@ -75,7 +75,7 @@ export default function PromoBannerSettingsPage() {
             aria-label="Show stock-clearance banner"
             disabled={isLoading || isSaving || migrationRequired}
             onClick={() => saveEnabled(!enabled)}
-            className={`relative mt-1 inline-flex h-7 w-12 shrink-0 items-center rounded-full transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#163780] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 ${enabled ? 'bg-[#163780]' : 'bg-gray-300'}`}
+            className={`relative mt-1 inline-flex h-7 w-12 shrink-0 items-center rounded-full transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1F3A2E] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 ${enabled ? 'bg-[#1F3A2E]' : 'bg-gray-300'}`}
           >
             <span className={`inline-block h-5 w-5 transform rounded-full bg-white shadow transition-transform ${enabled ? 'translate-x-6' : 'translate-x-1'}`} />
           </button>

@@ -30,7 +30,7 @@ export default function ReadOnlyAdminProducts({ products, error }: { products: P
       <div className="relative mb-6 max-w-md">
         <Search className="pointer-events-none absolute left-3 top-3 h-5 w-5 text-gray-400" />
         <input aria-label="Search products" value={search} onChange={event => { setSearch(event.target.value); setPage(1); }}
-          placeholder="Search products..." className="w-full rounded-lg border border-gray-200 bg-white py-3 pl-10 pr-3 text-sm focus:border-[#163780] focus:outline-none" />
+          placeholder="Search products..." className="w-full rounded-lg border border-gray-200 bg-white py-3 pl-10 pr-3 text-sm focus:border-[#1F3A2E] focus:outline-none" />
       </div>
       <div className="border-y border-gray-200 bg-white">
         {visible.map(product => (
@@ -50,7 +50,7 @@ export default function ReadOnlyAdminProducts({ products, error }: { products: P
               {new Intl.NumberFormat('en-US', { style: 'currency', currency: product.currency || 'USD' }).format(product.price)}
             </p>
             <a href={`/products/${encodeURIComponent(product.slug)}`} target="_blank" rel="noopener noreferrer"
-              aria-label={`View ${product.title}`} title="View product" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg text-gray-600 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-[#163780]">
+              aria-label={`View ${product.title}`} title="View product" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg text-gray-600 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-[#1F3A2E]">
               <Eye className="h-5 w-5" />
             </a>
           </div>

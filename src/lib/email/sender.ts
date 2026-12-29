@@ -354,7 +354,7 @@ export async function sendStripePaymentSuccessNotification(
       messageId: `<stripe-paid-${order.id}-${payment.paymentIntentId}@comparemag.com>`,
       subject: `Stripe order - ${amount} - ${subjectTitle}`,
       html: `
-        <div style="max-width:640px;margin:0 auto;font-family:Arial,sans-serif;color:#0D1321;">
+        <div style="max-width:640px;margin:0 auto;font-family:Arial,sans-serif;color:#16221C;">
           <div style="background:#059669;color:#ffffff;padding:22px 24px;border-radius:10px 10px 0 0;">
             <div style="font-size:24px;font-weight:700;">✅ Stripe payment successful</div>
             <div style="margin-top:6px;color:#d1fae5;font-size:14px;">Payment received and confirmed for this order.</div>
@@ -412,7 +412,7 @@ export async function sendSquarePaymentSuccessNotification(
       messageId: `<square-paid-${order.id}-${payment.paymentId}@comparemag.com>`,
       subject: `Square order - ${amount} - ${subjectTitle}`,
       html: `
-        <div style="max-width:640px;margin:0 auto;font-family:Arial,sans-serif;color:#0D1321;">
+        <div style="max-width:640px;margin:0 auto;font-family:Arial,sans-serif;color:#16221C;">
           <div style="background:#059669;color:#ffffff;padding:22px 24px;border-radius:10px 10px 0 0;">
             <div style="font-size:24px;font-weight:700;">✅ Square payment successful</div>
             <div style="margin-top:6px;color:#d1fae5;font-size:14px;">Payment received and confirmed for this order.</div>

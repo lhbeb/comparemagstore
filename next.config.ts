@@ -75,6 +75,7 @@ const nextConfig: NextConfig = {
               "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
               "font-src 'self' data: https://fonts.gstatic.com",
               "img-src 'self' data: blob: https:",
+              "media-src 'self' blob: https://cdn.shopify.com https://*.supabase.co",
               "connect-src 'self' https://fonts.googleapis.com https://api.stripe.com https://*.stripe.com https://*.supabase.co https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://*.googletagmanager.com https://*.google.com https://*.googleadservices.com https://*.doubleclick.net https://*.googlesyndication.com https://t.contentsquare.net https://analyticsapp-five.vercel.app https://chatapppay-xi.vercel.app https://www.facebook.com https://connect.facebook.net https://maps.googleapis.com https://*.hotjar.com https://*.hotjar.io wss://*.hotjar.com",
               "frame-src 'self' https://*.stripe.com https://*.link.com https://chatapppay-xi.vercel.app https://*.googletagmanager.com https://*.google.com https://*.googleadservices.com https://*.doubleclick.net https://*.hotjar.com",
               "child-src 'self' https://*.stripe.com https://*.hotjar.com",

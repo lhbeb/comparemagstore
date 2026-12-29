@@ -28,7 +28,7 @@ export default function FrequentlyAskedQuestionsPage() {
   };
 
   return (
-    <main className="min-h-screen bg-[#f3f4f6]">
+    <main className="min-h-screen bg-[#F5F2EC]">
       <LegalPageSchema
         name="Frequently Asked Questions | CompareMag"
         description="Answers about CompareMag outdoor furniture, patio sets, ordering, shipping, returns, tracking, local pickup, and support."
@@ -39,15 +39,15 @@ export default function FrequentlyAskedQuestionsPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
-      <section className="bg-[#163780] px-4 py-14 text-[#F0F6FF] sm:py-20">
+      <section className="bg-[#1F3A2E] px-4 py-14 text-[#F5F2EC] sm:py-20">
         <div className="container mx-auto max-w-4xl">
-          <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-[#EF541B] text-white">
+          <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-[#B85D3B] text-white">
             <HelpCircle className="h-6 w-6" aria-hidden="true" />
           </div>
           <h1 className="max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl">
             Frequently Asked Questions
           </h1>
-          <p className="mt-5 max-w-2xl text-base leading-7 text-[#F0F6FF]/75 sm:text-lg">
+          <p className="mt-5 max-w-2xl text-base leading-7 text-[#F5F2EC]/75 sm:text-lg">
             Straightforward answers about choosing outdoor furniture, delivery, returns, pickup, and support at CompareMag.
           </p>
         </div>
@@ -55,13 +55,13 @@ export default function FrequentlyAskedQuestionsPage() {
 
       <section className="px-4 py-12 sm:py-16" aria-label="Frequently asked questions">
         <div className="container mx-auto max-w-4xl">
-          <div className="divide-y divide-[#163780]/10 border-y border-[#163780]/10 bg-white px-5 sm:px-8">
+          <div className="divide-y divide-[#1F3A2E]/10 border-y border-[#1F3A2E]/10 bg-white px-5 sm:px-8">
             {STORE_FAQS.map((faq) => (
               <details key={faq.question} className="group py-1">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-5 py-5 text-left text-base font-bold text-[#163780] marker:content-none sm:py-6 sm:text-lg">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-5 py-5 text-left text-base font-bold text-[#1F3A2E] marker:content-none sm:py-6 sm:text-lg">
                   <span>{faq.question}</span>
                   <Plus
-                    className="h-5 w-5 shrink-0 text-[#EF541B] transition-transform duration-200 group-open:rotate-45"
+                    className="h-5 w-5 shrink-0 text-[#B85D3B] transition-transform duration-200 group-open:rotate-45"
                     aria-hidden="true"
                   />
                 </summary>
@@ -70,7 +70,7 @@ export default function FrequentlyAskedQuestionsPage() {
                   {faq.linkHref && faq.linkLabel && (
                     <Link
                       href={faq.linkHref}
-                      className="mt-3 inline-flex items-center gap-1.5 font-semibold text-[#163780] underline decoration-[#EF541B] decoration-2 underline-offset-4"
+                      className="mt-3 inline-flex items-center gap-1.5 font-semibold text-[#1F3A2E] underline decoration-[#B85D3B] decoration-2 underline-offset-4"
                     >
                       {faq.linkLabel}
                       <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -81,16 +81,16 @@ export default function FrequentlyAskedQuestionsPage() {
             ))}
           </div>
 
-          <div className="mt-10 flex flex-col items-start justify-between gap-5 rounded-2xl bg-[#163780] p-6 text-[#F0F6FF] sm:flex-row sm:items-center sm:p-8">
+          <div className="mt-10 flex flex-col items-start justify-between gap-5 rounded-2xl bg-[#1F3A2E] p-6 text-[#F5F2EC] sm:flex-row sm:items-center sm:p-8">
             <div>
               <h2 className="text-xl font-bold sm:text-2xl">Still need help?</h2>
-              <p className="mt-2 text-sm text-[#F0F6FF]/70 sm:text-base">
+              <p className="mt-2 text-sm text-[#F5F2EC]/70 sm:text-base">
                 Send us your question and our support team will assist you.
               </p>
             </div>
             <Link
               href="/contact"
-              className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#EF541B] px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-[#D64512]"
+              className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#B85D3B] px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-[#9C4A2B]"
             >
               Contact Us
               <ArrowRight className="h-4 w-4" aria-hidden="true" />

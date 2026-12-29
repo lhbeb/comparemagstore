@@ -140,12 +140,12 @@ export default function Hero({ products = [] }: HeroProps) {
   const hasSideTiles = Boolean(secondaryTile || smallTiles.length > 0);
 
   return (
-    <section className="bg-[#f3f4f6] py-3 md:py-4" aria-labelledby="home-hero-title">
+    <section className="bg-[#F5F2EC] py-3 md:py-4" aria-labelledby="home-hero-title">
       <div className="container mx-auto px-4">
         <div className={`grid w-full gap-3 ${hasSideTiles ? 'lg:grid-cols-[1.08fr_1fr]' : ''}`}>
           <Link
             href={mainTile.href}
-            className={`group relative min-h-[230px] overflow-hidden rounded-xl bg-[#0D1321] shadow-sm sm:min-h-[280px] ${
+            className={`group relative min-h-[230px] overflow-hidden rounded-xl bg-[#16221C] shadow-sm sm:min-h-[280px] ${
               hasSideTiles ? 'lg:min-h-[392px]' : 'lg:min-h-[330px]'
             }`}
           >
@@ -159,18 +159,18 @@ export default function Hero({ products = [] }: HeroProps) {
               unoptimized={mainTile.image.startsWith('http')}
             />
             <div
-              className="absolute inset-0 bg-gradient-to-r from-[#0D1321] via-[#0D1321]/86 to-[#0D1321]/16"
+              className="absolute inset-0 bg-gradient-to-r from-[#16221C] via-[#16221C]/86 to-[#16221C]/16"
               aria-hidden="true"
             />
-            <div className="absolute bottom-3 left-3 right-3 max-w-none rounded-xl bg-[#0D1321]/70 p-4 text-white sm:bottom-5 sm:left-5 sm:right-5 md:bottom-8 md:left-8 md:right-auto md:max-w-[460px] md:bg-[#0D1321]/52 md:p-6">
-              <p className="text-sm font-semibold text-[#F0F6FF]/85">{mainTile.label}</p>
+            <div className="absolute bottom-3 left-3 right-3 max-w-none rounded-xl bg-[#16221C]/70 p-4 text-white sm:bottom-5 sm:left-5 sm:right-5 md:bottom-8 md:left-8 md:right-auto md:max-w-[460px] md:bg-[#16221C]/52 md:p-6">
+              <p className="text-sm font-semibold text-[#F5F2EC]/85">{mainTile.label}</p>
               <h1
                 id="home-hero-title"
                 className="mt-2 line-clamp-2 text-2xl font-bold leading-tight text-white sm:text-3xl md:text-[2.45rem]"
               >
                 {mainTile.title}
               </h1>
-              <span className="mt-3 inline-flex items-center justify-center rounded-lg bg-[#163780] px-4 py-2 text-xs font-bold text-[#F0F6FF] transition-colors group-hover:bg-[#0D1321] sm:px-5 sm:py-2.5 sm:text-sm">
+              <span className="mt-3 inline-flex items-center justify-center rounded-lg bg-[#1F3A2E] px-4 py-2 text-xs font-bold text-[#F5F2EC] transition-colors group-hover:bg-[#16221C] sm:px-5 sm:py-2.5 sm:text-sm">
                 {mainTile.cta}
               </span>
             </div>
@@ -184,11 +184,11 @@ export default function Hero({ products = [] }: HeroProps) {
                   className="group grid min-h-[210px] overflow-hidden rounded-xl bg-white shadow-sm md:grid-cols-[1fr_1fr]"
                 >
                   <div className="flex min-w-0 flex-col justify-center p-4 xl:p-5">
-                    <p className="text-sm font-semibold text-[#163780]">{secondaryTile.label}</p>
+                    <p className="text-sm font-semibold text-[#1F3A2E]">{secondaryTile.label}</p>
                     <h2 className="mt-2 line-clamp-2 text-lg font-bold leading-tight text-[#262626] xl:text-xl">
                       {secondaryTile.title}
                     </h2>
-                    <span className="mt-3 inline-flex w-fit items-center rounded-lg bg-[#163780] px-4 py-2 text-sm font-bold text-[#F0F6FF] transition-colors group-hover:bg-[#0D1321]">
+                    <span className="mt-3 inline-flex w-fit items-center rounded-lg bg-[#1F3A2E] px-4 py-2 text-sm font-bold text-[#F5F2EC] transition-colors group-hover:bg-[#16221C]">
                       {secondaryTile.cta}
                     </span>
                   </div>
@@ -214,7 +214,7 @@ export default function Hero({ products = [] }: HeroProps) {
                       className="group grid min-h-[169px] grid-cols-2 overflow-hidden rounded-xl bg-white shadow-sm"
                     >
                       <div className="flex min-w-0 flex-col justify-center p-4">
-                        <p className="line-clamp-1 text-xs font-semibold text-[#163780]">{tile.label}</p>
+                        <p className="line-clamp-1 text-xs font-semibold text-[#1F3A2E]">{tile.label}</p>
                         <h2 className="mt-2 line-clamp-2 text-base font-bold leading-tight text-[#262626]">
                           {tile.title}
                         </h2>

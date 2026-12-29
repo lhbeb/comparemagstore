@@ -105,7 +105,7 @@ span {
 
 /* Improve focus visibility for accessibility */
 *:focus-visible {
-  outline: 2px solid #163780;
+  outline: 2px solid #1F3A2E;
   outline-offset: 2px;
 }
 
@@ -207,7 +207,7 @@ button {
 }
 
 .loading-spinner {
-  @apply rounded-full h-12 w-12 border-t-2 border-b-2 border-[#163780];
+  @apply rounded-full h-12 w-12 border-t-2 border-b-2 border-[#1F3A2E];
   animation: spin 1s linear infinite;
 }
 
@@ -307,7 +307,7 @@ button {
 
 /* Improve focus visibility for accessibility */
 *:focus-visible {
-  outline: 2px solid #163780;
+  outline: 2px solid #1F3A2E;
   outline-offset: 2px;
 }
 
@@ -697,21 +697,22 @@ body.cart-drawer-open [id^="tidio-chat"] iframe {
 
 /* ── CompareMag Brand Custom Live Chat Widget Styling ── */
 #lc-btn {
-  background: linear-gradient(135deg, #163780 0%, #0D1321 100%) !important;
-  box-shadow: 0 8px 24px -4px rgba(22, 55, 128, 0.45), 0 0 0 2px rgba(239, 84, 27, 0.3) !important;
-  animation: lc-comparemag-pulse 2.5s ease-in-out infinite !important;
+  background: linear-gradient(135deg, #1F3A2E 0%, #16221C 100%) !important;
+  border: none !important;
+  box-shadow: 0 8px 24px -4px rgba(31,58,46, 0.45) !important;
+  animation: none !important;
 }
 
 #lc-btn:hover {
   transform: scale(1.08) !important;
-  box-shadow: 0 12px 28px -2px rgba(22, 55, 128, 0.6), 0 0 0 3px rgba(239, 84, 27, 0.5) !important;
+  box-shadow: 0 12px 28px -2px rgba(31,58,46, 0.6) !important;
 }
 
 #lc-tooltip {
-  background: #163780 !important;
+  background: #1F3A2E !important;
   color: #ffffff !important;
-  border: 1px solid rgba(239, 84, 27, 0.4) !important;
-  box-shadow: 0 6px 20px rgba(22, 55, 128, 0.35) !important;
+  border: none !important;
+  box-shadow: 0 6px 20px rgba(31,58,46, 0.35) !important;
   font-family: var(--font-dm-sans), system-ui, sans-serif !important;
 }
 
@@ -721,17 +722,17 @@ body.cart-drawer-open [id^="tidio-chat"] iframe {
 }
 
 #lc-iframe-wrap {
-  border: 1px solid rgba(22, 55, 128, 0.2) !important;
+  border: 1px solid rgba(31,58,46, 0.2) !important;
   border-radius: 18px !important;
-  box-shadow: 0 20px 48px -10px rgba(22, 55, 128, 0.3) !important;
+  box-shadow: 0 20px 48px -10px rgba(31,58,46, 0.3) !important;
 }
 
 @keyframes lc-comparemag-pulse {
   0%, 100% {
-    box-shadow: 0 8px 24px -4px rgba(22, 55, 128, 0.45), 0 0 0 0 rgba(239, 84, 27, 0.4);
+    box-shadow: 0 8px 24px -4px rgba(31,58,46, 0.45), 0 0 0 0 rgba(184,93,59, 0.4);
   }
   50% {
-    box-shadow: 0 12px 28px -2px rgba(22, 55, 128, 0.6), 0 0 0 6px rgba(239, 84, 27, 0);
+    box-shadow: 0 12px 28px -2px rgba(31,58,46, 0.6), 0 0 0 6px rgba(184,93,59, 0);
   }
 }
 

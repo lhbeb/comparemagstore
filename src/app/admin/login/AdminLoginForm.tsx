@@ -78,8 +78,8 @@ function LoginFormInner() {
   return (
     <div className="relative w-full max-w-md">
       <div className="text-center mb-8">
-        <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-[#163780] to-[#163780] rounded-2xl shadow-2xl shadow-[#163780]/30 mb-4">
-          <Lock className="h-8 w-8 text-[#F0F6FF]" />
+        <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-[#1F3A2E] to-[#1F3A2E] rounded-2xl shadow-2xl shadow-[#1F3A2E]/30 mb-4">
+          <Lock className="h-8 w-8 text-[#F5F2EC]" />
         </div>
         <h1 className="text-2xl font-bold text-white">Admin Portal</h1>
         <p className="text-gray-400 mt-1">Sign in to access your dashboard</p>
@@ -109,7 +109,7 @@ function LoginFormInner() {
                 onChange={(e) => setUsername(e.target.value)}
                 placeholder="Enter your email"
                 required
-                className="w-full pl-12 pr-4 py-3.5 bg-white/5 border border-white/10 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent transition-all"
+                className="w-full pl-12 pr-4 py-3.5 bg-white/5 border border-white/10 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent transition-all"
               />
             </div>
           </div>
@@ -129,7 +129,7 @@ function LoginFormInner() {
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="Enter password"
                 required
-                className="w-full pl-12 pr-12 py-3.5 bg-white/5 border border-white/10 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent transition-all"
+                className="w-full pl-12 pr-12 py-3.5 bg-white/5 border border-white/10 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent transition-all"
               />
               <button
                 type="button"
@@ -144,10 +144,10 @@ function LoginFormInner() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full py-3.5 bg-[#163780] text-[#F0F6FF] font-bold rounded-xl hover:bg-[#0D1321] focus:outline-none focus:ring-2 focus:ring-[#163780] focus:ring-offset-2 focus:ring-offset-gray-900 disabled:opacity-50 disabled:cursor-not-allowed transition-all flex items-center justify-center gap-2 shadow-lg shadow-[#163780]/25"
+            className="w-full py-3.5 bg-[#1F3A2E] text-[#F5F2EC] font-bold rounded-xl hover:bg-[#16221C] focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:ring-offset-2 focus:ring-offset-gray-900 disabled:opacity-50 disabled:cursor-not-allowed transition-all flex items-center justify-center gap-2 shadow-lg shadow-[#1F3A2E]/25"
           >
             {loading ? (
-              <div className="w-5 h-5 border-2 border-[#F0F6FF]/30 border-t-[#F0F6FF] rounded-full animate-spin"></div>
+              <div className="w-5 h-5 border-2 border-[#F5F2EC]/30 border-t-[#F5F2EC] rounded-full animate-spin"></div>
             ) : (
               <>
                 Sign In
@@ -170,7 +170,7 @@ export default function AdminLoginForm() {
     <Suspense
       fallback={
         <div className="relative w-full max-w-md bg-white/10 backdrop-blur-xl rounded-3xl p-8 border border-white/10 shadow-2xl flex items-center justify-center min-h-[400px]">
-          <div className="w-10 h-10 border-4 border-[#163780]/20 border-t-[#163780] rounded-full animate-spin"></div>
+          <div className="w-10 h-10 border-4 border-[#1F3A2E]/20 border-t-[#1F3A2E] rounded-full animate-spin"></div>
         </div>
       }
     >

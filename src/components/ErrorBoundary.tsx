@@ -36,7 +36,7 @@ class ErrorBoundary extends React.Component<{ children: React.ReactNode; pathnam
               <Link 
                 href="/"
                 onClick={() => this.setState({ hasError: false, error: null })}
-                className="inline-block bg-[#163780] hover:bg-[#0D1321] text-white px-6 py-3 rounded-lg transition-colors duration-300"
+                className="inline-block bg-[#1F3A2E] hover:bg-[#16221C] text-white px-6 py-3 rounded-lg transition-colors duration-300"
               >
                 Return to Home
               </Link>

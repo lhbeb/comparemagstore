@@ -18,7 +18,7 @@ export default function ProductStripeExpressCheckout({
     <button
       type="button"
       onClick={onNeedsAddress}
-      className="w-full bg-transparent border-2 border-[#163780] hover:border-[#0D1321] text-[#163780] hover:text-[#0D1321] py-4 px-6 rounded-xl font-semibold transition-colors duration-200 flex items-center justify-center disabled:opacity-50 disabled:cursor-not-allowed"
+      className="w-full bg-transparent border-2 border-[#1F3A2E] hover:border-[#16221C] text-[#1F3A2E] hover:text-[#16221C] py-4 px-6 rounded-xl font-semibold transition-colors duration-200 flex items-center justify-center disabled:opacity-50 disabled:cursor-not-allowed"
     >
       <Zap className="h-5 w-5 mr-2" />
       {label}

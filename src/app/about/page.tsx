@@ -72,7 +72,7 @@ export default function AboutPage() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F0F6FF]">
+    <div className="min-h-screen flex flex-col bg-[#F5F2EC]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaMarkup) }}
@@ -80,10 +80,10 @@ export default function AboutPage() {
       <AboutNotifier />
 
       {/* Hero Section */}
-      <div className="bg-gradient-to-r from-[#163780] to-[#0D1321] text-[#F0F6FF] py-16">
+      <div className="bg-gradient-to-r from-[#1F3A2E] to-[#16221C] text-[#F5F2EC] py-16">
         <div className="container mx-auto px-4 max-w-4xl text-center">
           <h1 className="text-5xl font-bold mb-6">About CompareMag</h1>
-          <p className="text-xl text-[#F0F6FF]/85 leading-relaxed max-w-3xl mx-auto">
+          <p className="text-xl text-[#F5F2EC]/85 leading-relaxed max-w-3xl mx-auto">
             CompareMag is an outdoor furniture brand specializing in premium patio and garden furniture—combining comfort, sustainability, and competitive pricing to enhance outdoor living spaces.
           </p>
         </div>
@@ -92,10 +92,10 @@ export default function AboutPage() {
       <div className="container mx-auto px-4 max-w-4xl py-12">
 
         {/* Who We Are */}
-        <section className="mb-12 border-y border-[#163780]/15 py-9">
+        <section className="mb-12 border-y border-[#1F3A2E]/15 py-9">
           <div className="grid gap-8 md:grid-cols-[220px_minmax(0,1fr)] md:items-start">
             <div>
-              <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-[#163780] text-white">
+              <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-[#1F3A2E] text-white">
                 <Leaf className="h-6 w-6" />
               </div>
               <h2 className="mt-4 text-2xl font-bold text-[#262626]">Who We Are</h2>
@@ -112,10 +112,10 @@ export default function AboutPage() {
         </section>
 
         {/* Our Products */}
-        <div className="bg-white rounded-2xl shadow-lg border border-[#163780]/10 p-8 mb-12">
+        <div className="bg-white rounded-2xl shadow-lg border border-[#1F3A2E]/10 p-8 mb-12">
           <div className="flex items-center gap-4 mb-6">
-            <div className="p-3 bg-[#163780]/10 rounded-xl">
-              <Package className="h-8 w-8 text-[#163780]" />
+            <div className="p-3 bg-[#1F3A2E]/10 rounded-xl">
+              <Package className="h-8 w-8 text-[#1F3A2E]" />
             </div>
             <h2 className="text-3xl font-bold text-[#262626]">What We Offer</h2>
           </div>
@@ -131,9 +131,9 @@ export default function AboutPage() {
               { title: 'Umbrellas & Shade', desc: 'Cantilever umbrellas and patio parasols designed to provide reliable sun protection.' },
               { title: 'Outdoor Accessories', desc: 'Complete your setup with weather-resistant cushions, covers, planters, rugs, and side tables.' },
             ].map(({ title, desc }) => (
-              <div key={title} className="bg-[#F0F6FF] rounded-xl p-6 border border-[#163780]/10">
+              <div key={title} className="bg-[#F5F2EC] rounded-xl p-6 border border-[#1F3A2E]/10">
                 <div className="flex items-center gap-3 mb-2">
-                  <CheckCircle2 className="h-5 w-5 text-[#163780] flex-shrink-0" />
+                  <CheckCircle2 className="h-5 w-5 text-[#1F3A2E] flex-shrink-0" />
                   <h3 className="font-bold text-[#262626]">{title}</h3>
                 </div>
                 <p className="text-gray-600 text-sm ml-8">{desc}</p>
@@ -143,64 +143,64 @@ export default function AboutPage() {
         </div>
 
         {/* Our Mission */}
-        <div className="bg-gradient-to-r from-[#163780] to-[#0D1321] rounded-2xl shadow-lg p-10 mb-12 text-[#F0F6FF] text-center">
-          <div className="inline-flex items-center justify-center w-16 h-16 bg-[#EF541B]/20 rounded-full mb-6">
-            <Target className="h-8 w-8 text-[#EF541B]" />
+        <div className="bg-gradient-to-r from-[#1F3A2E] to-[#16221C] rounded-2xl shadow-lg p-10 mb-12 text-[#F5F2EC] text-center">
+          <div className="inline-flex items-center justify-center w-16 h-16 bg-[#355B4A]/40 rounded-full mb-6">
+            <Target className="h-8 w-8 text-[#C8D9CE]" />
           </div>
           <h2 className="text-3xl font-bold mb-4">Our Mission</h2>
-          <p className="text-xl text-[#F0F6FF]/85 mb-4">
+          <p className="text-xl text-[#F5F2EC]/85 mb-4">
             To enhance outdoor living spaces with stylish, durable, and weather-resistant furniture at competitive prices.
           </p>
-          <p className="text-lg text-[#F0F6FF]/85">
+          <p className="text-lg text-[#F5F2EC]/85">
             We make dimensions, material details, included components, and store policies straightforward to review before you order.
           </p>
         </div>
 
         {/* What Makes Us Different */}
-        <div className="bg-white rounded-2xl shadow-lg border border-[#163780]/10 p-8 mb-12">
+        <div className="bg-white rounded-2xl shadow-lg border border-[#1F3A2E]/10 p-8 mb-12">
           <div className="flex items-center gap-4 mb-8">
-            <div className="p-3 bg-[#EF541B] rounded-xl">
+            <div className="p-3 bg-[#1F3A2E] rounded-xl">
               <Sparkles className="h-8 w-8 text-white" />
             </div>
             <h2 className="text-3xl font-bold text-[#262626]">What Makes Us Different</h2>
           </div>
 
           <div className="grid md:grid-cols-2 gap-6">
-            <div className="bg-[#F0F6FF] rounded-xl p-6 border border-[#163780]/10">
+            <div className="bg-[#F5F2EC] rounded-xl p-6 border border-[#1F3A2E]/10">
               <div className="flex items-center gap-3 mb-3">
-                <Leaf className="h-6 w-6 text-[#163780]" />
+                <Leaf className="h-6 w-6 text-[#1F3A2E]" />
                 <h3 className="text-xl font-bold text-[#262626]">Built for Outdoor Life</h3>
               </div>
               <p className="text-gray-700">We focus on durable, weather-resistant patio and garden furniture crafted for comfort and sustainability.</p>
             </div>
 
-            <div className="bg-[#F0F6FF] rounded-xl p-6 border border-[#163780]/10">
+            <div className="bg-[#F5F2EC] rounded-xl p-6 border border-[#1F3A2E]/10">
               <div className="flex items-center gap-3 mb-3">
-                <Eye className="h-6 w-6 text-[#163780]" />
+                <Eye className="h-6 w-6 text-[#1F3A2E]" />
                 <h3 className="text-xl font-bold text-[#262626]">Transparent Listings</h3>
               </div>
               <p className="text-gray-700">Review each listing for dimensions, materials, finish notes, seating capacity, and included accessories.</p>
             </div>
 
-            <div className="bg-[#F0F6FF] rounded-xl p-6 border border-[#163780]/10">
+            <div className="bg-[#F5F2EC] rounded-xl p-6 border border-[#1F3A2E]/10">
               <div className="flex items-center gap-3 mb-3">
-                <Award className="h-6 w-6 text-[#163780]" />
+                <Award className="h-6 w-6 text-[#1F3A2E]" />
                 <h3 className="text-xl font-bold text-[#262626]">Clear Store Policies</h3>
               </div>
               <p className="text-gray-700">Find current shipping, return, and order information in our published policies before placing an order.</p>
             </div>
 
-            <div className="bg-[#F0F6FF] rounded-xl p-6 border border-[#163780]/10">
+            <div className="bg-[#F5F2EC] rounded-xl p-6 border border-[#1F3A2E]/10">
               <div className="flex items-center gap-3 mb-3">
-                <Headphones className="h-6 w-6 text-[#163780]" />
+                <Headphones className="h-6 w-6 text-[#1F3A2E]" />
                 <h3 className="text-xl font-bold text-[#262626]">Customer Support</h3>
               </div>
               <p className="text-gray-700">Contact our team by email or phone during published business hours for help with products and orders.</p>
             </div>
 
-            <div className="bg-[#F0F6FF] rounded-xl p-6 border border-[#163780]/10 md:col-span-2">
+            <div className="bg-[#F5F2EC] rounded-xl p-6 border border-[#1F3A2E]/10 md:col-span-2">
               <div className="flex items-center gap-3 mb-3">
-                <MapPin className="h-6 w-6 text-[#163780]" />
+                <MapPin className="h-6 w-6 text-[#1F3A2E]" />
                 <h3 className="text-xl font-bold text-[#262626]">US-Based Business</h3>
               </div>
               <p className="text-gray-700">Our business contact address is in Gilbert, Arizona. Check the relevant product and policy pages for current delivery or pickup details.</p>
@@ -209,9 +209,9 @@ export default function AboutPage() {
         </div>
 
         {/* Our Values */}
-        <div className="bg-white rounded-2xl shadow-lg border border-[#163780]/10 p-8 mb-12">
+        <div className="bg-white rounded-2xl shadow-lg border border-[#1F3A2E]/10 p-8 mb-12">
           <div className="flex items-center gap-4 mb-8">
-            <div className="p-3 bg-[#EF541B] rounded-xl">
+            <div className="p-3 bg-[#1F3A2E] rounded-xl">
               <Heart className="h-8 w-8 text-white" />
             </div>
             <h2 className="text-3xl font-bold text-[#262626]">Our Values</h2>
@@ -224,8 +224,8 @@ export default function AboutPage() {
               { icon: Users, label: 'Customer Comfort' },
               { icon: Zap, label: 'Fair Pricing' },
             ].map(({ icon: Icon, label }) => (
-              <div key={label} className="bg-[#F0F6FF] rounded-xl p-6 text-center border border-[#163780]/10">
-                <div className="mx-auto mb-3 flex h-16 w-16 items-center justify-center rounded-full bg-[#EF541B]">
+              <div key={label} className="bg-[#F5F2EC] rounded-xl p-6 text-center border border-[#1F3A2E]/10">
+                <div className="mx-auto mb-3 flex h-16 w-16 items-center justify-center rounded-full bg-[#1F3A2E]">
                   <Icon className="h-8 w-8 text-white" />
                 </div>
                 <h3 className="font-bold text-[#262626] text-lg">{label}</h3>
@@ -235,50 +235,50 @@ export default function AboutPage() {
         </div>
 
         {/* Catalog note */}
-        <div className="bg-gradient-to-r from-[#163780] to-[#0D1321] rounded-2xl shadow-lg p-10 mb-12 text-[#F0F6FF]">
+        <div className="bg-gradient-to-r from-[#1F3A2E] to-[#16221C] rounded-2xl shadow-lg p-10 mb-12 text-[#F5F2EC]">
           <h3 className="text-3xl font-bold mb-4 text-center">Designed for Lasting Outdoor Living</h3>
-          <p className="mx-auto max-w-3xl text-center text-lg leading-8 text-[#F0F6FF]/85">
+          <p className="mx-auto max-w-3xl text-center text-lg leading-8 text-[#F5F2EC]/85">
             Browse sectional sofas, dining sets, lounge chairs, fire pit tables, umbrellas, and outdoor accessories. Materials, dimensions, included items, and availability can vary, so please review the individual listing before ordering.
           </p>
         </div>
 
         {/* Contact Information */}
-        <div className="bg-white rounded-2xl shadow-lg border border-[#163780]/10 p-8">
+        <div className="bg-white rounded-2xl shadow-lg border border-[#1F3A2E]/10 p-8">
           <div className="flex items-center gap-4 mb-6">
-            <div className="p-3 bg-[#163780]/10 rounded-xl">
-              <Phone className="h-8 w-8 text-[#163780]" />
+            <div className="p-3 bg-[#1F3A2E]/10 rounded-xl">
+              <Phone className="h-8 w-8 text-[#1F3A2E]" />
             </div>
             <h3 className="text-2xl font-bold text-[#262626]">Contact Information</h3>
           </div>
           <div className="grid md:grid-cols-2 gap-6">
-            <div className="bg-[#F0F6FF] rounded-xl p-6 border border-[#163780]/10">
+            <div className="bg-[#F5F2EC] rounded-xl p-6 border border-[#1F3A2E]/10">
               <div className="flex items-center gap-3 mb-3">
-                <MapPin className="h-5 w-5 text-[#163780]" />
+                <MapPin className="h-5 w-5 text-[#1F3A2E]" />
                 <div className="font-medium text-[#262626]">Business Address</div>
               </div>
               <div className="text-gray-600 ml-8">680 N Golden Key St, Gilbert, Arizona 85233, United States</div>
             </div>
-            <div className="bg-[#F0F6FF] rounded-xl p-6 border border-[#163780]/10">
+            <div className="bg-[#F5F2EC] rounded-xl p-6 border border-[#1F3A2E]/10">
               <div className="flex items-center gap-3 mb-3">
-                <Phone className="h-5 w-5 text-[#163780]" />
+                <Phone className="h-5 w-5 text-[#1F3A2E]" />
                 <div className="font-medium text-[#262626]">Phone</div>
               </div>
               <div className="ml-8 text-gray-600">
-                <a href="tel:+17863025205" className="hover:text-[#163780] transition-colors">
+                <a href="tel:+17863025205" className="hover:text-[#1F3A2E] transition-colors">
                   +1 (786) 302-5205
                 </a>
               </div>
             </div>
-            <div className="bg-[#F0F6FF] rounded-xl p-6 border border-[#163780]/10">
+            <div className="bg-[#F5F2EC] rounded-xl p-6 border border-[#1F3A2E]/10">
               <div className="flex items-center gap-3 mb-3">
-                <Mail className="h-5 w-5 text-[#163780]" />
+                <Mail className="h-5 w-5 text-[#1F3A2E]" />
                 <div className="font-medium text-[#262626]">Email</div>
               </div>
               <div className="text-gray-600 ml-8">contact@comparemag.com</div>
             </div>
-            <div className="bg-[#F0F6FF] rounded-xl p-6 border border-[#163780]/10">
+            <div className="bg-[#F5F2EC] rounded-xl p-6 border border-[#1F3A2E]/10">
               <div className="flex items-center gap-3 mb-3">
-                <Clock className="h-5 w-5 text-[#163780]" />
+                <Clock className="h-5 w-5 text-[#1F3A2E]" />
                 <div className="font-medium text-[#262626]">Business Hours</div>
               </div>
               <div className="text-gray-600 ml-8 space-y-1">

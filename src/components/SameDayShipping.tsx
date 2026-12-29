@@ -1,7 +1,8 @@
 import React from 'react';
-import Image from 'next/image';
 import Link from 'next/link';
 import { Clock, Truck, Package, RotateCcw } from 'lucide-react';
+
+const SHIPPING_VIDEO_URL = 'https://cdn.shopify.com/videos/c/o/v/8ffcd36d6b6648989001a385a22bade8.mp4';
 
 interface SameDayShippingProps {
   fullWidth?: boolean;
@@ -14,45 +15,50 @@ const SameDayShipping: React.FC<SameDayShippingProps> = ({
   fullWidth = false,
   contained = false,
   showReturnsSupport = true,
-  imageSrc = '/shipimage.png',
 }) => {
-  const content = (
-    <div className={`mx-auto w-full ${fullWidth ? '' : 'max-w-7xl'}`}>
-      <div className="mb-8 overflow-hidden rounded-2xl shadow-sm">
-        <div className="flex flex-col md:flex-row">
-          <div className="relative min-h-[320px] w-full md:min-h-[400px] md:w-[45%]">
-            <Image
-              src={imageSrc}
-              alt="CompareMag outdoor furniture packed for shipment at a fulfillment warehouse"
-              fill
-              sizes="(max-width: 768px) 100vw, 45vw"
-              className="object-cover object-center"
-              priority
-            />
-          </div>
+  const heroBanner = (
+    <div className={contained ? 'mb-8 overflow-hidden rounded-2xl shadow-sm' : 'w-full overflow-hidden'}>
+      <div className="flex flex-col md:flex-row">
+        <div className="relative min-h-[340px] w-full overflow-hidden bg-[#16221C] md:min-h-[520px] md:w-[62%]">
+          <video
+            src={SHIPPING_VIDEO_URL}
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="metadata"
+            aria-label="CompareMag outdoor furniture shipping and delivery"
+            className="absolute inset-0 h-full w-full object-cover object-center"
+          />
+        </div>
 
-          <div className="flex flex-col justify-center bg-[#163780] p-8 text-[#F0F6FF] sm:p-10 md:w-[55%] md:p-12">
-            <h2 className="mb-4 text-3xl font-bold leading-tight text-white sm:text-4xl">
-              Shipping &amp; Delivery
+        <div className="flex flex-col justify-center bg-[#1F3A2E] px-8 py-12 text-[#F5F2EC] sm:px-12 md:w-[38%] md:px-12 lg:px-16">
+          <div className="max-w-xl">
+            <h2 className="mb-4 text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
+              Outdoor living, refreshed.
             </h2>
             <p className="mb-6 text-base leading-relaxed sm:text-lg">
-              Free standard shipping in the US. Processing takes 0 to 1 business day, followed by 5 to 9 business days in transit. Tracking details are emailed after dispatch.
+              Patio furniture stayed the same for far too long. We build weather-resistant, modern pieces meant to feel as good outside as your favorite room indoors.
             </p>
             <Link
-              href="/shipping-policy"
-              className="text-base text-[#F0F6FF]/85 underline underline-offset-2 transition-colors hover:text-white sm:text-lg"
+              href="/about"
+              className="inline-flex items-center rounded-lg bg-[#F5F2EC] px-7 py-3.5 text-sm font-bold text-[#1F3A2E] transition-colors hover:bg-white sm:text-base"
             >
-              Read the shipping policy
+              Our Story
             </Link>
           </div>
         </div>
       </div>
+    </div>
+  );
 
+  const lowerCards = (
+    <div className={`mx-auto w-full ${fullWidth ? '' : 'max-w-7xl'}`}>
       <div className="mb-8 grid grid-cols-1 gap-6 md:grid-cols-3">
         <div className="rounded-xl bg-white p-6 shadow-sm">
           <div className="flex items-start gap-4">
-            <div className="shrink-0 rounded-full bg-[#163780] p-3">
-              <Clock className="h-6 w-6 text-[#F0F6FF]" />
+            <div className="shrink-0 rounded-full bg-[#1F3A2E] p-3">
+              <Clock className="h-6 w-6 text-[#F5F2EC]" />
             </div>
             <div>
               <h3 className="mb-2 text-lg font-bold text-[#262626]">Clear delivery window</h3>
@@ -63,8 +69,8 @@ const SameDayShipping: React.FC<SameDayShippingProps> = ({
 
         <div className="rounded-xl bg-white p-6 shadow-sm">
           <div className="flex items-start gap-4">
-            <div className="shrink-0 rounded-full bg-[#163780] p-3">
-              <Package className="h-6 w-6 text-[#F0F6FF]" />
+            <div className="shrink-0 rounded-full bg-[#1F3A2E] p-3">
+              <Package className="h-6 w-6 text-[#F5F2EC]" />
             </div>
             <div>
               <h3 className="mb-2 text-lg font-bold text-[#262626]">Free US shipping</h3>
@@ -75,8 +81,8 @@ const SameDayShipping: React.FC<SameDayShippingProps> = ({
 
         <div className="rounded-xl bg-white p-6 shadow-sm">
           <div className="flex items-start gap-4">
-            <div className="shrink-0 rounded-full bg-[#163780] p-3">
-              <Truck className="h-6 w-6 text-[#F0F6FF]" />
+            <div className="shrink-0 rounded-full bg-[#1F3A2E] p-3">
+              <Truck className="h-6 w-6 text-[#F5F2EC]" />
             </div>
             <div>
               <h3 className="mb-2 text-lg font-bold text-[#262626]">Tracking by email</h3>
@@ -102,7 +108,7 @@ const SameDayShipping: React.FC<SameDayShippingProps> = ({
           </div>
           <Link
             href="/shipping-policy"
-            className="whitespace-nowrap rounded-xl bg-[#163780] px-8 py-4 text-base font-bold text-[#F0F6FF] transition-colors hover:bg-[#0D1321]"
+            className="whitespace-nowrap rounded-xl bg-[#1F3A2E] px-8 py-4 text-base font-bold text-[#F5F2EC] transition-colors hover:bg-[#16221C]"
           >
             Shipping policy
           </Link>
@@ -112,12 +118,20 @@ const SameDayShipping: React.FC<SameDayShippingProps> = ({
   );
 
   if (contained) {
-    return <div className="rounded-xl bg-gray-100 py-8">{content}</div>;
+    return (
+      <div className="rounded-xl bg-[#F5F2EC] py-8">
+        <div className={`mx-auto w-full ${fullWidth ? '' : 'max-w-7xl'}`}>
+          {heroBanner}
+          {lowerCards}
+        </div>
+      </div>
+    );
   }
 
   return (
-    <section className="bg-gray-100 py-16">
-      <div className="container mx-auto px-4">{content}</div>
+    <section className="w-full bg-[#F5F2EC] pb-16">
+      {heroBanner}
+      <div className="container mx-auto px-4 pt-10">{lowerCards}</div>
     </section>
   );
 };

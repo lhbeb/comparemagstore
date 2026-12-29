@@ -522,11 +522,11 @@ const ImageUploader = forwardRef<ImageUploaderRef, ImageUploaderProps>(
               border-2 border-dashed rounded-lg p-6 text-center transition-colors
               ${
                 dragActiveThumbnail
-                  ? 'border-[#163780] bg-blue-50'
-                  : 'border-[#163780]/30 hover:border-[#163780]/50'
+                  ? 'border-[#1F3A2E] bg-blue-50'
+                  : 'border-[#1F3A2E]/30 hover:border-[#1F3A2E]/50'
               }
               ${uploading ? 'opacity-50 pointer-events-none' : 'cursor-pointer'}
-              bg-[#163780]/5
+              bg-[#1F3A2E]/5
             `}
             onClick={() => !uploading && thumbnailInputRef.current?.click()}
           >
@@ -541,12 +541,12 @@ const ImageUploader = forwardRef<ImageUploaderRef, ImageUploaderProps>(
 
             {uploading && pendingThumbnail ? (
               <div className="space-y-2">
-                <Loader2 className="h-10 w-10 mx-auto text-[#163780] animate-spin" />
+                <Loader2 className="h-10 w-10 mx-auto text-[#1F3A2E] animate-spin" />
                 <p className="text-sm text-gray-600">{uploadProgress}</p>
               </div>
             ) : (
               <div className="space-y-2">
-                <Upload className="h-10 w-10 mx-auto text-[#163780]" />
+                <Upload className="h-10 w-10 mx-auto text-[#1F3A2E]" />
                 <div>
                   <p className="text-sm font-medium text-gray-700">
                     Drag thumbnail image here or click to select
@@ -563,7 +563,7 @@ const ImageUploader = forwardRef<ImageUploaderRef, ImageUploaderProps>(
           {(thumbnail || pendingThumbnail) && (
             <div className="mt-4">
               <div className="inline-block relative group">
-                <div className="relative w-32 h-32 rounded-lg overflow-hidden border-2 border-[#163780] bg-gray-100">
+                <div className="relative w-32 h-32 rounded-lg overflow-hidden border-2 border-[#1F3A2E] bg-gray-100">
                   {pendingThumbnail ? (
                     <Image
                       src={pendingThumbnail.preview}
@@ -597,11 +597,11 @@ const ImageUploader = forwardRef<ImageUploaderRef, ImageUploaderProps>(
                     </button>
                   </div>
                   {pendingThumbnail && (
-                    <div className="absolute top-1 right-1 bg-[#163780] text-white text-xs px-2 py-0.5 rounded">
+                    <div className="absolute top-1 right-1 bg-[#1F3A2E] text-white text-xs px-2 py-0.5 rounded">
                       Pending
                     </div>
                   )}
-                  <div className="absolute bottom-1 left-1 bg-[#163780] text-white text-xs px-2 py-0.5 rounded font-semibold">
+                  <div className="absolute bottom-1 left-1 bg-[#1F3A2E] text-white text-xs px-2 py-0.5 rounded font-semibold">
                     Thumbnail
                   </div>
                 </div>
@@ -629,7 +629,7 @@ const ImageUploader = forwardRef<ImageUploaderRef, ImageUploaderProps>(
               border-2 border-dashed rounded-lg p-6 text-center transition-colors
               ${
                 dragActiveGallery
-                  ? 'border-[#163780] bg-blue-50'
+                  ? 'border-[#1F3A2E] bg-blue-50'
                   : 'border-gray-300 hover:border-gray-400'
               }
               ${uploading ? 'opacity-50 pointer-events-none' : 'cursor-pointer'}
@@ -648,7 +648,7 @@ const ImageUploader = forwardRef<ImageUploaderRef, ImageUploaderProps>(
 
             {uploading && pendingGallery.length > 0 ? (
               <div className="space-y-2">
-                <Loader2 className="h-10 w-10 mx-auto text-[#163780] animate-spin" />
+                <Loader2 className="h-10 w-10 mx-auto text-[#1F3A2E] animate-spin" />
                 <p className="text-sm text-gray-600">{uploadProgress}</p>
               </div>
             ) : (

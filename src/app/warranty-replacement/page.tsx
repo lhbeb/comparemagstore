@@ -26,7 +26,7 @@ export default function WarrantyReplacementPage() {
         </section>
         <section className="space-y-4 rounded-2xl bg-white p-6 shadow-sm sm:p-8">
           <h2 className="text-2xl font-bold text-[#262626]">Defective, damaged, or incorrect items</h2>
-          <p>Contact us within 30 days of delivery with the order number, a description of the issue, and clear photographs when appropriate. We will review the request and provide the available remedy, which may include troubleshooting, replacement, repair coordination, or a refund.</p>
+          <p>Contact us within 30 days of delivery with the order number, a description of the issue, and clear photographs when appropriate. We will review the request and provide the available remedy, which may include replacement parts, a replacement item, or a refund.</p>
           <p>For an eligible return approved by CompareMag, we provide return instructions; use the prepaid return label included in your package. Do not ship an item to an unconfirmed address.</p>
         </section>
         <section className="space-y-4 rounded-2xl bg-white p-6 shadow-sm sm:p-8">
@@ -36,8 +36,8 @@ export default function WarrantyReplacementPage() {
         </section>
         <section className="space-y-4 rounded-2xl bg-white p-6 shadow-sm sm:p-8">
           <h2 className="text-2xl font-bold text-[#262626]">Contact support</h2>
-          <p>Email <a className="font-semibold text-[#163780] underline" href="mailto:contact@comparemag.com">contact@comparemag.com</a> or call +1 (786) 302-5205, Monday through Friday, 9:00 AM–5:00 PM EST.</p>
-          <p>This policy should be read together with the <a className="font-semibold text-[#163780] underline" href="/return-policy">Return & Exchange Policy</a>.</p>
+          <p>Email <a className="font-semibold text-[#1F3A2E] underline" href="mailto:contact@comparemag.com">contact@comparemag.com</a> or call +1 (786) 302-5205, Monday through Friday, 9:00 AM–5:00 PM EST.</p>
+          <p>This policy should be read together with the <a className="font-semibold text-[#1F3A2E] underline" href="/return-policy">Return & Exchange Policy</a>.</p>
         </section>
       </article>
     </main>

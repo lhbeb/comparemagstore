@@ -85,7 +85,7 @@ export default function ShippingPolicyPage() {
   };
 
   return (
-    <main className="min-h-screen bg-[#F5F7FB] py-12 sm:py-16">
+    <main className="min-h-screen bg-[#F5F2EC] py-12 sm:py-16">
       {/* Schema.org OfferShippingDetails Structured Data */}
       <script
         type="application/ld+json"
@@ -93,36 +93,36 @@ export default function ShippingPolicyPage() {
       />
 
       <div className="container mx-auto max-w-5xl px-4">
-        <section className="mb-10 rounded-2xl bg-[#163780] px-6 py-8 text-[#F0F6FF] sm:px-8 sm:py-10 shadow-lg">
-          <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#F0F6FF]/10 bg-[#163780]/25 px-3.5 py-1.5 text-sm font-semibold text-[#EF541B]">
+        <section className="mb-10 rounded-2xl bg-[#1F3A2E] px-6 py-8 text-[#F5F2EC] sm:px-8 sm:py-10 shadow-lg">
+          <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#F5F2EC]/10 bg-[#1F3A2E]/25 px-3.5 py-1.5 text-sm font-semibold text-[#B85D3B]">
             <Truck className="h-4 w-4" />
             Free Standard Shipping in the United States
           </div>
           <h1 className="max-w-3xl text-3xl font-bold leading-tight sm:text-5xl">
             Shipping Policy
           </h1>
-          <p className="mt-5 max-w-3xl text-base leading-7 text-[#F0F6FF]/80 sm:text-lg">
+          <p className="mt-5 max-w-3xl text-base leading-7 text-[#F5F2EC]/80 sm:text-lg">
             US orders include free standard shipping. Orders are processed within 0–1 business day, then typically spend 5–9 business days in transit.
           </p>
         </section>
 
         <section className="mb-8 grid gap-4 md:grid-cols-3">
-          <div className="rounded-xl border border-[#163780]/10 bg-white p-5 shadow-sm">
-            <Clock className="mb-4 h-6 w-6 text-[#163780]" />
+          <div className="rounded-xl border border-[#1F3A2E]/10 bg-white p-5 shadow-sm">
+            <Clock className="mb-4 h-6 w-6 text-[#1F3A2E]" />
             <h2 className="text-lg font-bold text-[#262626]">Order processing</h2>
             <p className="mt-2 text-sm leading-6 text-gray-600">
               Please allow 0–1 business day for order processing. Orders placed before 2:00 PM EST on a business day can ship the same day; orders placed after the cutoff, or on a weekend or holiday, ship the next business day.
             </p>
           </div>
-          <div className="rounded-xl border border-[#163780]/10 bg-white p-5 shadow-sm">
-            <PackageCheck className="mb-4 h-6 w-6 text-[#163780]" />
+          <div className="rounded-xl border border-[#1F3A2E]/10 bg-white p-5 shadow-sm">
+            <PackageCheck className="mb-4 h-6 w-6 text-[#1F3A2E]" />
             <h2 className="text-lg font-bold text-[#262626]">Free Standard Shipping</h2>
             <p className="mt-2 text-sm leading-6 text-gray-600">
               Free shipping on all orders across the United States with no minimum spend required.
             </p>
           </div>
-          <div className="rounded-xl border border-[#163780]/10 bg-white p-5 shadow-sm">
-            <ShieldCheck className="mb-4 h-6 w-6 text-[#163780]" />
+          <div className="rounded-xl border border-[#1F3A2E]/10 bg-white p-5 shadow-sm">
+            <ShieldCheck className="mb-4 h-6 w-6 text-[#1F3A2E]" />
             <h2 className="text-lg font-bold text-[#262626]">Tracking details</h2>
             <p className="mt-2 text-sm leading-6 text-gray-600">
               Tracking details are emailed after dispatch when available. Carrier and update frequency may vary by item.
@@ -130,13 +130,13 @@ export default function ShippingPolicyPage() {
           </div>
         </section>
 
-        <section className="mb-8 rounded-2xl border border-[#163780]/10 bg-white p-6 shadow-sm sm:p-8">
+        <section className="mb-8 rounded-2xl border border-[#1F3A2E]/10 bg-white p-6 shadow-sm sm:p-8">
           <div className="flex flex-col gap-3 border-b border-gray-100 pb-5 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <h2 className="text-2xl font-bold text-[#262626]">Delivery Timelines</h2>
               <p className="mt-2 text-sm text-gray-600">Processing and transit estimates are shown separately; actual delivery can vary by destination and carrier.</p>
             </div>
-            <Link href="/return-policy" className="inline-flex w-fit rounded-full bg-[#EF541B] px-3.5 py-1.5 text-sm font-semibold text-white">
+            <Link href="/return-policy" className="inline-flex w-fit rounded-full bg-[#B85D3B] px-3.5 py-1.5 text-sm font-semibold text-white">
               30-day returns policy
             </Link>
           </div>
@@ -158,7 +158,7 @@ export default function ShippingPolicyPage() {
               <ul className="mt-4 space-y-3 text-sm leading-6 text-gray-600">
                 {section.items.map((item) => (
                   <li key={item} className="flex gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-[#163780]" />
+                    <span className="mt-2 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-[#1F3A2E]" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -167,36 +167,36 @@ export default function ShippingPolicyPage() {
           ))}
         </section>
 
-        <section className="mt-8 rounded-2xl border border-[#163780]/10 bg-white p-6 shadow-sm sm:p-8">
+        <section className="mt-8 rounded-2xl border border-[#1F3A2E]/10 bg-white p-6 shadow-sm sm:p-8">
           <h2 className="text-2xl font-bold text-[#262626]">Need Help With Shipping?</h2>
           <p className="mt-3 max-w-3xl text-sm leading-6 text-gray-600">
             If you have questions about your delivery or need assistance tracking a package, reach out to our support team:
           </p>
 
           <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            <div className="flex items-center gap-3 rounded-xl bg-[#F5F7FB] p-4">
-              <MapPin className="h-5 w-5 text-[#163780]" />
+            <div className="flex items-center gap-3 rounded-xl bg-[#F5F2EC] p-4">
+              <MapPin className="h-5 w-5 text-[#1F3A2E]" />
               <span className="text-sm font-medium text-[#262626]">United States Nationwide</span>
             </div>
-            <div className="flex items-center gap-3 rounded-xl bg-[#F5F7FB] p-4">
-              <Mail className="h-5 w-5 text-[#163780]" />
+            <div className="flex items-center gap-3 rounded-xl bg-[#F5F2EC] p-4">
+              <Mail className="h-5 w-5 text-[#1F3A2E]" />
               <span className="text-sm font-medium text-[#262626]">contact@comparemag.com</span>
             </div>
-            <div className="flex items-center gap-3 rounded-xl bg-[#F5F7FB] p-4">
-              <Phone className="h-5 w-5 text-[#163780]" />
+            <div className="flex items-center gap-3 rounded-xl bg-[#F5F2EC] p-4">
+              <Phone className="h-5 w-5 text-[#1F3A2E]" />
               <a href="tel:+17863025205" className="text-sm font-medium text-[#262626] hover:underline">
                 +1 (786) 302-5205
               </a>
             </div>
-            <div className="flex items-center gap-3 rounded-xl bg-[#F5F7FB] p-4">
-              <Clock className="h-5 w-5 text-[#163780]" />
+            <div className="flex items-center gap-3 rounded-xl bg-[#F5F2EC] p-4">
+              <Clock className="h-5 w-5 text-[#1F3A2E]" />
               <span className="text-sm font-medium text-[#262626]">Mon-Fri, 9 AM-5 PM EST</span>
             </div>
           </div>
 
           <Link
             href="/contact"
-            className="mt-6 inline-flex items-center justify-center rounded-xl bg-[#163780] px-5 py-3 text-sm font-semibold text-[#F0F6FF] transition hover:bg-[#0D1321]"
+            className="mt-6 inline-flex items-center justify-center rounded-xl bg-[#1F3A2E] px-5 py-3 text-sm font-semibold text-[#F5F2EC] transition hover:bg-[#16221C]"
           >
             Contact Support
           </Link>

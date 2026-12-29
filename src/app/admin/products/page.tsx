@@ -374,9 +374,9 @@ export default function AdminProductsPage() {
       previewWindow.opener = null;
       previewWindow.document.title = 'Preparing Shopify checkout';
       previewWindow.document.body.innerHTML = `
-        <main style="min-height:100vh;display:grid;place-items:center;background:#f7f8fc;color:#163780;font-family:ui-sans-serif,system-ui,sans-serif">
+        <main style="min-height:100vh;display:grid;place-items:center;background:#f7f8fc;color:#1F3A2E;font-family:ui-sans-serif,system-ui,sans-serif">
           <div style="text-align:center">
-            <div style="width:36px;height:36px;margin:0 auto 16px;border:3px solid #dfe3f2;border-top-color:#163780;border-radius:50%;animation:spin .8s linear infinite"></div>
+            <div style="width:36px;height:36px;margin:0 auto 16px;border:3px solid #dfe3f2;border-top-color:#1F3A2E;border-radius:50%;animation:spin .8s linear infinite"></div>
             <strong style="font-size:16px">Preparing Shopify checkout…</strong>
           </div>
         </main>
@@ -1138,7 +1138,7 @@ export default function AdminProductsPage() {
           <button
             onClick={() => setStatusFilter('all')}
             className={`flex-1 px-4 py-2.5 rounded-xl text-sm font-medium transition-colors ${statusFilter === 'all'
-              ? 'bg-[#163780] text-white shadow-sm'
+              ? 'bg-[#1F3A2E] text-white shadow-sm'
               : 'text-gray-600 hover:bg-gray-50'
               }`}
           >
@@ -1147,7 +1147,7 @@ export default function AdminProductsPage() {
           <button
             onClick={() => setStatusFilter('published')}
             className={`flex-1 px-4 py-2.5 rounded-xl text-sm font-medium transition-colors ${statusFilter === 'published'
-              ? 'bg-[#163780] text-white shadow-sm'
+              ? 'bg-[#1F3A2E] text-white shadow-sm'
               : 'text-gray-600 hover:bg-gray-50'
               }`}
           >
@@ -1176,7 +1176,7 @@ export default function AdminProductsPage() {
               placeholder="Search products..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full pl-10 pr-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent"
+              className="w-full pl-10 pr-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent"
             />
           </div>
 
@@ -1189,7 +1189,7 @@ export default function AdminProductsPage() {
               <select
                 value={featuredFilter}
                 onChange={(e) => setFeaturedFilter(e.target.value as 'all' | 'featured' | 'not_featured')}
-                className="px-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent text-sm font-medium"
+                className="px-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent text-sm font-medium"
               >
                 <option value="all">All Products</option>
                 <option value="featured">⭐ Featured Only</option>
@@ -1204,7 +1204,7 @@ export default function AdminProductsPage() {
                 aria-label="Filter by product reviews"
                 value={reviewsFilter}
                 onChange={(e) => setReviewsFilter(e.target.value as typeof reviewsFilter)}
-                className="px-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent text-sm font-medium"
+                className="px-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent text-sm font-medium"
               >
                 <option value="all">All Review Status</option>
                 <option value="with_reviews">Has Reviews ({productsWithReviews})</option>
@@ -1218,7 +1218,7 @@ export default function AdminProductsPage() {
               <select
                 value={stockFilter}
                 onChange={(e) => setStockFilter(e.target.value as 'all' | 'in_stock' | 'sold_out')}
-                className="px-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent text-sm font-medium"
+                className="px-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent text-sm font-medium"
               >
                 <option value="all">All Stock Status</option>
                 <option value="in_stock">✅ In Stock</option>
@@ -1232,7 +1232,7 @@ export default function AdminProductsPage() {
               <select
                 value={listedByFilter}
                 onChange={(e) => setListedByFilter(e.target.value)}
-                className="px-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent text-sm font-medium"
+                className="px-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent text-sm font-medium"
               >
                 <option value="all">All Uploaders</option>
                 <option value="walid">walid</option>
@@ -1254,7 +1254,7 @@ export default function AdminProductsPage() {
               <select
                 value={checkoutFilter}
                 onChange={(e) => setCheckoutFilter(e.target.value as typeof checkoutFilter)}
-                className="px-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent text-sm font-medium"
+                className="px-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent text-sm font-medium"
               >
                 <option value="all">All Checkout Methods</option>
                 <option value="stripe">💳 Stripe Embedded</option>
@@ -1388,7 +1388,7 @@ export default function AdminProductsPage() {
                 <button
                   onClick={handleExport}
                   disabled={exporting}
-                  className="inline-flex items-center justify-center gap-2 px-3 py-2.5 bg-[#163780] text-white rounded-xl hover:bg-[#0D1321] transition-colors shadow-lg shadow-blue-500/25 disabled:opacity-50 disabled:cursor-not-allowed whitespace-nowrap text-sm shrink-0"
+                  className="inline-flex items-center justify-center gap-2 px-3 py-2.5 bg-[#1F3A2E] text-white rounded-xl hover:bg-[#16221C] transition-colors shadow-lg shadow-blue-500/25 disabled:opacity-50 disabled:cursor-not-allowed whitespace-nowrap text-sm shrink-0"
                   title="Export selected products as .zip"
                 >
                   {exporting ? (
@@ -1404,7 +1404,7 @@ export default function AdminProductsPage() {
             {/* Add Product */}
             <Link
               href="/admin/products/new"
-              className="inline-flex items-center justify-center gap-2 px-3 py-2.5 bg-[#163780] text-white rounded-xl hover:bg-[#0D1321] transition-colors shadow-lg shadow-[#163780]/25 whitespace-nowrap text-sm shrink-0"
+              className="inline-flex items-center justify-center gap-2 px-3 py-2.5 bg-[#1F3A2E] text-white rounded-xl hover:bg-[#16221C] transition-colors shadow-lg shadow-[#1F3A2E]/25 whitespace-nowrap text-sm shrink-0"
             >
               <Plus className="h-4 w-4" />
               <span className="font-medium">Add Product</span>
@@ -1415,22 +1415,22 @@ export default function AdminProductsPage() {
 
       {/* Selection Controls */}
       {(filteredProducts.length > 0 || selectedProducts.size > 0) && (
-        <div className="mb-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#163780]/20 bg-[#163780]/5 px-4 py-3">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#1F3A2E]/20 bg-[#1F3A2E]/5 px-4 py-3">
           <div className="flex flex-wrap items-center gap-3 sm:gap-4">
-            <span className="text-sm font-medium text-[#0D1321]">
+            <span className="text-sm font-medium text-[#16221C]">
               {selectedProducts.size} product{selectedProducts.size !== 1 ? 's' : ''} selected
             </span>
             <button
               onClick={handleSelectAll}
               disabled={paginatedProducts.length === 0}
-              className="text-sm font-medium text-[#163780] hover:text-[#0D1321] disabled:cursor-not-allowed disabled:opacity-40"
+              className="text-sm font-medium text-[#1F3A2E] hover:text-[#16221C] disabled:cursor-not-allowed disabled:opacity-40"
             >
               {areAllProductsSelected(paginatedProducts, selectedProducts) ? 'Deselect Page' : 'Select Page'}
             </button>
             <button
               onClick={handleSelectAllFiltered}
               disabled={filteredProducts.length === 0}
-              className="text-sm font-medium text-[#163780] hover:text-[#0D1321] disabled:cursor-not-allowed disabled:opacity-40"
+              className="text-sm font-medium text-[#1F3A2E] hover:text-[#16221C] disabled:cursor-not-allowed disabled:opacity-40"
             >
               {areAllProductsSelected(filteredProducts, selectedProducts) ? 'Deselect All Filtered' : 'Select All Filtered'}
             </button>
@@ -1466,8 +1466,8 @@ export default function AdminProductsPage() {
 
       {/* Filter Status */}
       {(searchQuery || statusFilter !== 'all' || featuredFilter !== 'all' || stockFilter !== 'all' || listedByFilter !== 'all' || checkoutFilter !== 'all') && (
-        <div className="mb-4 px-4 py-2 bg-[#163780]/5 border border-[#163780]/20 rounded-xl">
-          <div className="text-sm text-[#0D1321]">
+        <div className="mb-4 px-4 py-2 bg-[#1F3A2E]/5 border border-[#1F3A2E]/20 rounded-xl">
+          <div className="text-sm text-[#16221C]">
             Showing <strong>{filteredProducts.length}</strong> of <strong>{products.length}</strong> product{products.length !== 1 ? 's' : ''}
             {statusFilter === 'published' && ` (${products.filter(p => p.published).length} published)`}
             {statusFilter === 'draft' && ` (${products.filter(p => !p.published).length} drafts)`}
@@ -1498,7 +1498,7 @@ export default function AdminProductsPage() {
           <p className="text-gray-500 mb-4">Get started by adding your first product</p>
           <Link
             href="/admin/products/new"
-            className="inline-flex items-center gap-2 px-4 py-2 bg-[#163780] text-white rounded-lg hover:bg-[#0D1321]"
+            className="inline-flex items-center gap-2 px-4 py-2 bg-[#1F3A2E] text-white rounded-lg hover:bg-[#16221C]"
           >
             <Plus className="h-4 w-4" />
             Add Product
@@ -1523,12 +1523,12 @@ export default function AdminProductsPage() {
                   aria-label={`${selectedProducts.has(product.slug) ? 'Deselect' : 'Select'} ${product.title}`}
                   aria-pressed={selectedProducts.has(product.slug)}
                   className={`p-1.5 rounded-lg bg-white/90 backdrop-blur-sm border-2 transition-all ${selectedProducts.has(product.slug)
-                    ? 'border-[#163780] bg-[#163780]/5'
+                    ? 'border-[#1F3A2E] bg-[#1F3A2E]/5'
                     : 'border-gray-300 hover:border-gray-400'
                     }`}
                 >
                   {selectedProducts.has(product.slug) ? (
-                    <CheckSquare className="h-4 w-4 text-[#163780]" />
+                    <CheckSquare className="h-4 w-4 text-[#1F3A2E]" />
                   ) : (
                     <Square className="h-4 w-4 text-gray-400" />
                   )}
@@ -1560,7 +1560,7 @@ export default function AdminProductsPage() {
                     </div>
                   )}
                   {(product.isFeatured || product.is_featured) && (
-                    <div className="px-2 py-1 bg-[#163780] text-white text-xs font-medium rounded-full flex items-center gap-1">
+                    <div className="px-2 py-1 bg-[#1F3A2E] text-white text-xs font-medium rounded-full flex items-center gap-1">
                       <Star className="h-3 w-3 fill-white" />
                       Featured
                     </div>
@@ -1587,7 +1587,7 @@ export default function AdminProductsPage() {
                     }}
                     disabled={togglingStock === product.slug}
                     className={`p-2 rounded-lg transition-colors ${product.inStock !== false
-                      ? 'bg-green-500 hover:bg-[#163780]'
+                      ? 'bg-green-500 hover:bg-[#1F3A2E]'
                       : 'bg-red-500 hover:bg-red-600'
                       } disabled:opacity-50`}
                     title={product.inStock !== false ? 'Mark as sold out' : 'Mark as in stock'}
@@ -1607,7 +1607,7 @@ export default function AdminProductsPage() {
                     }}
                     disabled={togglingFeatured === product.slug || (!(product.isFeatured || product.is_featured) && featuredCount >= FEATURE_LIMIT)}
                     className={`p-2 rounded-lg transition-colors ${(product.isFeatured || product.is_featured)
-                      ? 'bg-[#163780] hover:bg-[#0D1321]'
+                      ? 'bg-[#1F3A2E] hover:bg-[#16221C]'
                       : 'bg-white hover:bg-gray-100'
                       } disabled:opacity-50`}
                     title={(product.isFeatured || product.is_featured) ? 'Remove from featured' : 'Add to featured'}
@@ -1697,7 +1697,7 @@ export default function AdminProductsPage() {
                     aria-pressed={areAllProductsSelected(paginatedProducts, selectedProducts)}
                   >
                     {areAllProductsSelected(paginatedProducts, selectedProducts) ? (
-                      <CheckSquare className="h-4 w-4 text-[#163780]" />
+                      <CheckSquare className="h-4 w-4 text-[#1F3A2E]" />
                     ) : (
                       <Square className="h-4 w-4 text-gray-400" />
                     )}
@@ -1727,12 +1727,12 @@ export default function AdminProductsPage() {
                       aria-label={`${selectedProducts.has(product.slug) ? 'Deselect' : 'Select'} ${product.title}`}
                       aria-pressed={selectedProducts.has(product.slug)}
                       className={`p-1.5 rounded-lg border-2 transition-all ${selectedProducts.has(product.slug)
-                        ? 'border-[#163780] bg-[#163780]/5'
+                        ? 'border-[#1F3A2E] bg-[#1F3A2E]/5'
                         : 'border-gray-300 hover:border-gray-400'
                         }`}
                     >
                       {selectedProducts.has(product.slug) ? (
-                        <CheckSquare className="h-4 w-4 text-[#163780]" />
+                        <CheckSquare className="h-4 w-4 text-[#1F3A2E]" />
                       ) : (
                         <Square className="h-4 w-4 text-gray-400" />
                       )}
@@ -1768,8 +1768,8 @@ export default function AdminProductsPage() {
                             </span>
                           )}
                           {(product.isFeatured || product.is_featured) && (
-                            <span className="inline-flex items-center gap-1 px-1.5 py-0.5 bg-[#163780]/10 text-[#0D1321] text-[10px] font-medium rounded">
-                              <Star className="h-2.5 w-2.5 fill-[#0D1321]" />
+                            <span className="inline-flex items-center gap-1 px-1.5 py-0.5 bg-[#1F3A2E]/10 text-[#16221C] text-[10px] font-medium rounded">
+                              <Star className="h-2.5 w-2.5 fill-[#16221C]" />
                               Featured
                             </span>
                           )}
@@ -1900,7 +1900,7 @@ export default function AdminProductsPage() {
                         href={product.checkoutLink}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 text-sm text-[#163780] hover:text-[#0D1321] hover:underline font-medium"
+                        className="inline-flex items-center gap-1.5 text-sm text-[#1F3A2E] hover:text-[#16221C] hover:underline font-medium"
                         onClick={(e) => e.stopPropagation()}
                       >
                         <ExternalLink className="h-4 w-4" />
@@ -1922,7 +1922,7 @@ export default function AdminProductsPage() {
                       }}
                       disabled={togglingFeatured === product.slug || (!(product.isFeatured || product.is_featured) && featuredCount >= FEATURE_LIMIT)}
                       className={`inline-flex items-center gap-1 px-2 py-1 rounded-full text-xs font-medium transition-colors ${(product.isFeatured || product.is_featured)
-                        ? 'bg-[#163780]/10 text-[#163780] hover:bg-[#163780]/15'
+                        ? 'bg-[#1F3A2E]/10 text-[#1F3A2E] hover:bg-[#1F3A2E]/15'
                         : 'bg-gray-100 text-gray-600 hover:bg-gray-200'
                         } disabled:opacity-50`}
                       title={(product.isFeatured || product.is_featured) ? 'Remove from featured' : 'Add to featured'}
@@ -1930,7 +1930,7 @@ export default function AdminProductsPage() {
                       {togglingFeatured === product.slug ? (
                         <RefreshCw className="h-3 w-3 animate-spin" />
                       ) : (
-                        <Star className={`h-3 w-3 ${(product.isFeatured || product.is_featured) ? 'fill-[#163780]' : ''}`} />
+                        <Star className={`h-3 w-3 ${(product.isFeatured || product.is_featured) ? 'fill-[#1F3A2E]' : ''}`} />
                       )}
                       {(product.isFeatured || product.is_featured) ? 'Featured' : 'Feature'}
                     </button>
@@ -1995,15 +1995,15 @@ export default function AdminProductsPage() {
                           }}
                           disabled={togglingFeatured === product.slug || (!(product.isFeatured || product.is_featured) && featuredCount >= FEATURE_LIMIT)}
                           className={`p-2 rounded-lg transition-colors disabled:opacity-50 ${(product.isFeatured || product.is_featured)
-                            ? 'hover:bg-[#163780]/10'
+                            ? 'hover:bg-[#1F3A2E]/10'
                             : 'hover:bg-gray-100'
                             }`}
                           title={(product.isFeatured || product.is_featured) ? 'Unfeature product' : 'Feature product'}
                         >
                           {togglingFeatured === product.slug ? (
-                            <RefreshCw className="h-4 w-4 text-[#163780] animate-spin" />
+                            <RefreshCw className="h-4 w-4 text-[#1F3A2E] animate-spin" />
                           ) : (
-                            <Star className={`h-4 w-4 ${(product.isFeatured || product.is_featured) ? 'text-[#163780] fill-[#163780]' : 'text-gray-500'}`} />
+                            <Star className={`h-4 w-4 ${(product.isFeatured || product.is_featured) ? 'text-[#1F3A2E] fill-[#1F3A2E]' : 'text-gray-500'}`} />
                           )}
                         </button>
                         <Link
@@ -2068,9 +2068,9 @@ export default function AdminProductsPage() {
                               className="w-full px-4 py-2.5 text-left text-sm text-gray-700 hover:bg-gray-50 flex items-center gap-3 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
                             >
                               {togglingFeatured === product.slug ? (
-                                <RefreshCw className="h-4 w-4 text-[#163780] animate-spin" />
+                                <RefreshCw className="h-4 w-4 text-[#1F3A2E] animate-spin" />
                               ) : (
-                                <Star className={`h-4 w-4 ${(product.isFeatured || product.is_featured) ? 'text-[#163780] fill-[#163780]' : 'text-gray-400'}`} />
+                                <Star className={`h-4 w-4 ${(product.isFeatured || product.is_featured) ? 'text-[#1F3A2E] fill-[#1F3A2E]' : 'text-gray-400'}`} />
                               )}
                               <span>{(product.isFeatured || product.is_featured) ? 'Unfeature Product' : 'Feature Product'}</span>
                             </button>
@@ -2173,7 +2173,7 @@ export default function AdminProductsPage() {
                   setCurrentPage(1);
                 }}
                 aria-label="Rows per page"
-                className="h-9 rounded-lg border border-gray-200 bg-white px-2 text-sm font-medium text-gray-800 outline-none focus:border-[#163780] focus:ring-2 focus:ring-[#163780]/15"
+                className="h-9 rounded-lg border border-gray-200 bg-white px-2 text-sm font-medium text-gray-800 outline-none focus:border-[#1F3A2E] focus:ring-2 focus:ring-[#1F3A2E]/15"
               >
                 {PAGE_SIZE_OPTIONS.map((option) => <option key={option} value={option}>{option}</option>)}
               </select>
@@ -2208,7 +2208,7 @@ export default function AdminProductsPage() {
                   aria-current={currentPage === item ? 'page' : undefined}
                   aria-label={`Go to page ${item}`}
                   className={`h-9 min-w-9 rounded-lg px-2 text-sm font-medium transition-colors ${currentPage === item
-                    ? 'bg-[#163780] text-white shadow-sm'
+                    ? 'bg-[#1F3A2E] text-white shadow-sm'
                     : 'border border-gray-200 text-gray-700 hover:bg-gray-50'
                     }`}
                 >
@@ -2249,12 +2249,12 @@ export default function AdminProductsPage() {
                 value={pageJumpValue}
                 onChange={(event) => setPageJumpValue(event.target.value)}
                 aria-label="Page number"
-                className="h-9 w-16 rounded-lg border border-gray-200 px-2 text-center text-sm font-medium text-gray-800 outline-none focus:border-[#163780] focus:ring-2 focus:ring-[#163780]/15"
+                className="h-9 w-16 rounded-lg border border-gray-200 px-2 text-center text-sm font-medium text-gray-800 outline-none focus:border-[#1F3A2E] focus:ring-2 focus:ring-[#1F3A2E]/15"
               />
               <span>of {safeTotalPages}</span>
               <button
                 type="submit"
-                className="h-9 rounded-lg border border-gray-200 px-3 text-sm font-semibold text-[#163780] transition-colors hover:bg-gray-50"
+                className="h-9 rounded-lg border border-gray-200 px-3 text-sm font-semibold text-[#1F3A2E] transition-colors hover:bg-gray-50"
               >
                 Go
               </button>

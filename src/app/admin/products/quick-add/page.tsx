@@ -203,7 +203,7 @@ export default function QuickAddProductPage() {
                 >
                   Load Sample
                 </button>
-                <label className="px-4 py-2 text-sm bg-[#163780] text-white rounded-lg hover:bg-[#3859A1] cursor-pointer flex items-center gap-2">
+                <label className="px-4 py-2 text-sm bg-[#1F3A2E] text-white rounded-lg hover:bg-[#355B4A] cursor-pointer flex items-center gap-2">
                   <FileJson className="h-4 w-4" />
                   Upload JSON File
                   <input
@@ -225,15 +225,15 @@ export default function QuickAddProductPage() {
                   value={jsonInput}
                   onChange={(e) => setJsonInput(e.target.value)}
                   rows={20}
-                  className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-[#163780] focus:border-[#163780] font-mono text-sm"
+                  className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-[#1F3A2E] focus:border-[#1F3A2E] font-mono text-sm"
                   placeholder='{\n  "slug": "product-slug",\n  "title": "Product Title",\n  "description": "...",\n  "price": 99.99,\n  ...\n}'
                 />
               </div>
 
-              <div className="bg-[#163780]/5 border border-[#163780]/20 rounded-lg p-4">
-                <div className="text-sm text-[#0D1321]">
+              <div className="bg-[#1F3A2E]/5 border border-[#1F3A2E]/20 rounded-lg p-4">
+                <div className="text-sm text-[#16221C]">
                   <div className="font-semibold mb-2">Required Fields:</div>
-                  <ul className="list-disc list-inside space-y-1 text-[#0D1321]">
+                  <ul className="list-disc list-inside space-y-1 text-[#16221C]">
                     <li>slug, title, description, price</li>
                     <li>brand, category, condition</li>
                     <li>checkoutLink (or checkout_link)</li>
@@ -241,7 +241,7 @@ export default function QuickAddProductPage() {
                     <li>collections (array of strings)</li>
                     <li>images (array of image URLs)</li>
                   </ul>
-                  <div className="mt-3 text-[#163780]">
+                  <div className="mt-3 text-[#1F3A2E]">
                     <strong>Optional:</strong> payeeEmail, reviews, meta, rating, reviewCount, currency, inStock
                   </div>
                 </div>
@@ -251,7 +251,7 @@ export default function QuickAddProductPage() {
                 <button
                   type="submit"
                   disabled={loading || !jsonInput.trim()}
-                  className="flex items-center gap-2 px-6 py-2 bg-[#163780] text-white rounded-lg hover:bg-[#3859A1] disabled:opacity-50 disabled:cursor-not-allowed"
+                  className="flex items-center gap-2 px-6 py-2 bg-[#1F3A2E] text-white rounded-lg hover:bg-[#355B4A] disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   <Upload className="h-5 w-5" />
                   {loading ? 'Creating Product...' : 'Create Product'}

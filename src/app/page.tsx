@@ -61,6 +61,8 @@ export default async function HomePage() {
           products={loungeChairs}
         />
 
+        <SameDayShipping />
+
         <HomeProductSection
           id="fire-pit-tables"
           title="Fire Pit Tables"
@@ -85,7 +87,6 @@ export default async function HomePage() {
           products={accessories}
         />
 
-        <SameDayShipping />
         <HomeReviews
           reviews={homeReviews}
           averageRating={homeReviewsStats.averageRating}

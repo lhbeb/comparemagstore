@@ -263,10 +263,10 @@ function MobileCheckoutCTA({
       type={onClick ? 'button' : 'submit'}
       onClick={onClick}
       disabled={disabled}
-      className={`w-full font-bold py-4 px-6 rounded-xl transition-all duration-200 flex items-center justify-center disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none focus:ring-4 focus:ring-[#163780] focus:ring-offset-2 text-lg sm:text-xl ${
+      className={`w-full font-bold py-4 px-6 rounded-xl transition-all duration-200 flex items-center justify-center disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none focus:ring-4 focus:ring-[#1F3A2E] focus:ring-offset-2 text-lg sm:text-xl ${
         disabled
           ? 'bg-gray-400 cursor-not-allowed text-white'
-          : 'bg-[#163780] hover:bg-[#0D1321] text-white active:scale-[0.98]'
+          : 'bg-[#1F3A2E] hover:bg-[#16221C] text-white active:scale-[0.98]'
       }`}
     >
       {isLoading ? (
@@ -315,7 +315,7 @@ function StateSuggestions({
             aria-selected={isSelected}
             tabIndex={isSelected ? 0 : -1}
             className={`w-full text-left p-3 hover:bg-blue-50 border-b border-gray-100 last:border-b-0 transition-colors duration-200 ${
-              isSelected ? 'bg-blue-50 text-[#163780]' : 'text-[#262626]'
+              isSelected ? 'bg-blue-50 text-[#1F3A2E]' : 'text-[#262626]'
             }`}
             onClick={() => form.handleStateSelect(suggestion)}
           >
@@ -339,7 +339,7 @@ function AddressFields({
   emailCaptureStatus?: 'idle' | 'saving' | 'saved' | 'error';
 }) {
   const inputRadius = mobile ? 'rounded-xl' : 'rounded-lg';
-  const inputClassName = `w-full px-4 py-4 border-2 border-gray-200 ${inputRadius} focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-[#163780] transition-all duration-300`;
+  const inputClassName = `w-full px-4 py-4 border-2 border-gray-200 ${inputRadius} focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] transition-all duration-300`;
   const idSuffix = mobile ? '-mobile' : '-desktop';
   const fieldId = (name: string) => `${name}${idSuffix}`;
   const [touched, setTouched] = useState<Record<string, boolean>>({});
@@ -553,7 +553,7 @@ function AddressFields({
             : `w-full px-4 py-4 border-2 rounded-lg focus:outline-none focus:ring-2 transition-all duration-300 ${
                 form.emailError
                   ? 'border-red-500 focus:ring-red-500 focus:border-red-500'
-                  : 'border-gray-200 focus:ring-[#163780] focus:border-[#163780]'
+                  : 'border-gray-200 focus:ring-[#1F3A2E] focus:border-[#1F3A2E]'
               }`
         }
         placeholder="Enter your email address"
@@ -627,8 +627,8 @@ function ContinueButton({
       type="submit"
       onClick={() => console.log('🔘 [Checkout] Submit button clicked (desktop)')}
       disabled={isDisabled}
-      className={`w-full font-bold rounded-xl transition-colors duration-200 flex items-center justify-center disabled:opacity-50 disabled:cursor-not-allowed text-white focus:outline-none focus:ring-4 focus:ring-[#163780] focus:ring-offset-2 ${compact ? 'relative h-14 px-10 py-4 text-base' : 'py-5 px-8 text-xl'} ${
-        isDisabled ? 'bg-gray-400 cursor-not-allowed' : 'bg-[#163780] hover:bg-[#0D1321]'
+      className={`w-full font-bold rounded-xl transition-colors duration-200 flex items-center justify-center disabled:opacity-50 disabled:cursor-not-allowed text-white focus:outline-none focus:ring-4 focus:ring-[#1F3A2E] focus:ring-offset-2 ${compact ? 'relative h-14 px-10 py-4 text-base' : 'py-5 px-8 text-xl'} ${
+        isDisabled ? 'bg-gray-400 cursor-not-allowed' : 'bg-[#1F3A2E] hover:bg-[#16221C]'
       }`}
     >
       {isBusy ? (
@@ -664,7 +664,7 @@ function AddressVerifiedNotice({ shippingData, onEdit, disabled }: {
     <div
       role="status"
       aria-live="polite"
-      className="flex items-center gap-3 rounded-xl border border-[#163780]/15 bg-[#f0f2f9] p-3 text-[#163780]"
+      className="flex items-center gap-3 rounded-xl border border-[#1F3A2E]/15 bg-[#f0f2f9] p-3 text-[#1F3A2E]"
     >
       <div className="min-w-0 flex-1">
         <div className="flex items-center gap-2">
@@ -681,7 +681,7 @@ function AddressVerifiedNotice({ shippingData, onEdit, disabled }: {
         disabled={disabled}
         title="Edit delivery address"
         aria-label="Edit delivery address"
-        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg hover:bg-[#163780]/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#163780] disabled:cursor-not-allowed disabled:opacity-50"
+        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg hover:bg-[#1F3A2E]/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#1F3A2E] disabled:cursor-not-allowed disabled:opacity-50"
       >
         <Pencil aria-hidden="true" className="h-4 w-4" />
       </button>
@@ -702,7 +702,7 @@ function SecureCheckoutInfo({ mobile = false }: { mobile?: boolean }) {
   return (
     <div className={`${mobile ? 'lg:hidden mt-4 mb-4 space-y-2' : 'hidden lg:block mt-8 space-y-4'} flex flex-col items-center justify-center text-center w-full`}>
       <div className="text-sm text-gray-600">
-        <span className="font-medium text-[#163780]">Secure Checkout</span> - SSL Encrypted
+        <span className="font-medium text-[#1F3A2E]">Secure Checkout</span> - SSL Encrypted
       </div>
       <p className="text-xs text-gray-500 max-w-sm text-center mx-auto">
         Shop with confidence - Your payment information is protected by industry-leading encryption
@@ -724,15 +724,15 @@ function SecureCheckoutInfo({ mobile = false }: { mobile?: boolean }) {
         ))}
       </div>
       <div className={`flex flex-wrap items-center justify-center text-xs text-gray-500 mt-2 ${mobile ? 'gap-2 px-4' : 'gap-3'}`}>
-        <Link href="/terms" className="hover:text-[#163780] hover:underline transition-colors">
+        <Link href="/terms" className="hover:text-[#1F3A2E] hover:underline transition-colors">
           Terms of Service
         </Link>
         <span className="text-gray-300">•</span>
-        <Link href="/return-policy" className="hover:text-[#163780] hover:underline transition-colors">
+        <Link href="/return-policy" className="hover:text-[#1F3A2E] hover:underline transition-colors">
           Refund and Return Policy
         </Link>
         <span className="text-gray-300">•</span>
-        <Link href="/shipping-policy" className="hover:text-[#163780] hover:underline transition-colors">
+        <Link href="/shipping-policy" className="hover:text-[#1F3A2E] hover:underline transition-colors">
           Shipping Policy
         </Link>
       </div>
@@ -808,7 +808,7 @@ export default function CheckoutShippingStep({
       {!preview && <CheckoutNotifier />}
       <main className="flex-grow py-4">
         <div className="container mx-auto px-4">
-          <Link href={`/products/${product.slug}`} className="inline-flex items-center text-[#163780] hover:text-[#0D1321] mb-4 text-sm">
+          <Link href={`/products/${product.slug}`} className="inline-flex items-center text-[#1F3A2E] hover:text-[#16221C] mb-4 text-sm">
             <ArrowLeft className="h-3.5 w-3.5 mr-1.5" />
             <span className="hidden sm:inline">Back To Product</span>
             <span className="sm:hidden">Back</span>
@@ -839,7 +839,7 @@ export default function CheckoutShippingStep({
                   </div>
                   <div className="flex-1 min-w-0">
                     <h3 className="font-semibold text-[#262626] text-base line-clamp-1 mb-1">{product.title}</h3>
-                    <p className="text-[#163780] font-bold text-xl mb-1">{price}</p>
+                    <p className="text-[#1F3A2E] font-bold text-xl mb-1">{price}</p>
                     {sellerName && (
                       <p className="mb-1 flex min-w-0 items-center gap-1.5 text-sm text-gray-600" aria-label={`Seller: ${sellerName}`}>
                         <Store className="h-4 w-4 shrink-0 text-[#262626]" aria-hidden="true" />
@@ -864,11 +864,11 @@ export default function CheckoutShippingStep({
                   </div>
                   <div className="flex justify-between items-center text-sm">
                     <span className="text-gray-600">Shipping</span>
-                    <span className="font-medium text-[#163780]">Free</span>
+                    <span className="font-medium text-[#1F3A2E]">Free</span>
                   </div>
                   <div className="border-t border-gray-200 pt-3 flex justify-between items-center">
                     <span className="text-base font-semibold text-[#262626]">Total</span>
-                    <span className="text-lg font-bold text-[#163780]">{price}</span>
+                    <span className="text-lg font-bold text-[#1F3A2E]">{price}</span>
                   </div>
                 </div>
               )}
@@ -882,7 +882,7 @@ export default function CheckoutShippingStep({
               <div className="flex-1 bg-white rounded-2xl shadow-sm p-6 lg:p-8 border border-gray-100 flex justify-center">
                 <div className="w-full max-w-[750px]">
                   <h2 className="text-xl lg:text-2xl font-bold text-[#262626] mb-6 lg:mb-8 text-left">Delivery Address</h2>
-                  {usesStripeAddressForm && <p role="status" className="mb-5 text-sm text-[#163780]">{isSendingEmail ? 'Saving delivery address...' : isStripeAddressVerified ? 'Step 2 of 2: Complete secure payment.' : 'Step 1 of 2: Save your delivery address to enable payment.'}</p>}
+                  {usesStripeAddressForm && <p role="status" className="mb-5 text-sm text-[#1F3A2E]">{isSendingEmail ? 'Saving delivery address...' : isStripeAddressVerified ? 'Step 2 of 2: Complete secure payment.' : 'Step 1 of 2: Save your delivery address to enable payment.'}</p>}
                   {isStripeFlow && isStripeAddressVerified && (
                     <div className="mb-6">
                       <AddressVerifiedNotice shippingData={form.shippingData} onEdit={onEditStripeAddress} disabled={isSendingEmail} />
@@ -962,7 +962,7 @@ export default function CheckoutShippingStep({
                           {product.condition}
                         </span>
                         {(product as ProductWithSelectedSize).selectedSize && (
-                          <span className="bg-[#163780]/8 text-[#163780] text-xs font-semibold px-2.5 py-1 rounded-full">
+                          <span className="bg-[#1F3A2E]/8 text-[#1F3A2E] text-xs font-semibold px-2.5 py-1 rounded-full">
                             Size: {(product as ProductWithSelectedSize).selectedSize}
                           </span>
                         )}
@@ -975,7 +975,7 @@ export default function CheckoutShippingStep({
 
                   {/* Price + remove */}
                   <div className="px-6 pb-5 flex items-center justify-between">
-                    <span className="text-xl font-bold text-[#163780]">{price}</span>
+                    <span className="text-xl font-bold text-[#1F3A2E]">{price}</span>
                     <button
                       type="button"
                       onClick={onClearCart}
@@ -995,11 +995,11 @@ export default function CheckoutShippingStep({
                     </div>
                     <div className="flex justify-between text-sm">
                       <span className="text-gray-500">Shipping</span>
-                      <span className="font-semibold text-[#163780]">Free</span>
+                      <span className="font-semibold text-[#1F3A2E]">Free</span>
                     </div>
                     <div className="border-t border-gray-100 pt-3 flex justify-between items-center">
                       <span className="text-sm font-semibold text-[#262626]">Total</span>
-                      <span className="text-lg font-bold text-[#163780]">{price}</span>
+                      <span className="text-lg font-bold text-[#1F3A2E]">{price}</span>
                     </div>
                   </div>
 
@@ -1030,7 +1030,7 @@ export default function CheckoutShippingStep({
           <div className="lg:hidden">
             <div className="bg-white rounded-2xl shadow-sm px-4 py-6 border border-gray-100">
               <h2 className="text-xl font-bold text-[#262626] mb-6">Delivery Address</h2>
-              {usesStripeAddressForm && <p role="status" className="mb-5 text-sm text-[#163780]">{isSendingEmail ? 'Saving delivery address...' : isStripeAddressVerified ? 'Step 2 of 2: Complete secure payment.' : 'Step 1 of 2: Save your delivery address to enable payment.'}</p>}
+              {usesStripeAddressForm && <p role="status" className="mb-5 text-sm text-[#1F3A2E]">{isSendingEmail ? 'Saving delivery address...' : isStripeAddressVerified ? 'Step 2 of 2: Complete secure payment.' : 'Step 1 of 2: Save your delivery address to enable payment.'}</p>}
               <form onSubmit={onSubmit} className="space-y-6">
                 {usesStripeAddressForm ? (
                   <fieldset disabled={isStripeAddressVerified || isSendingEmail} className={`${styles.addressFields} min-w-0 space-y-6`}>
@@ -1124,7 +1124,7 @@ interface ProductWithSelectedSize {
 }
 
 function StripeLoadingNotice({ hasError, onRetry }: { hasError: boolean; onRetry?: () => void }) {
-  return <div role={hasError ? 'alert' : 'status'} className="border-t border-gray-100 p-4 text-sm text-[#163780]">
+  return <div role={hasError ? 'alert' : 'status'} className="border-t border-gray-100 p-4 text-sm text-[#1F3A2E]">
     <p>{hasError ? 'Secure payment could not load. Your address has not been cleared.' : 'Loading secure payment...'}</p>
     {hasError && <button type="button" onClick={onRetry} className="mt-2 font-semibold underline">Retry secure payment</button>}
   </div>;

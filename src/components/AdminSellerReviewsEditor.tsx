@@ -433,7 +433,7 @@ export default function AdminSellerReviewsEditor({ reviews, onChange }: Props) {
           <button
             type="button"
             onClick={addReview}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-[#163780] text-white text-xs font-medium rounded-xl hover:bg-[#0D1321] transition-all shadow-sm"
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-[#1F3A2E] text-white text-xs font-medium rounded-xl hover:bg-[#16221C] transition-all shadow-sm"
           >
             <Plus className="h-3.5 w-3.5" />
             Add Review
@@ -545,7 +545,7 @@ export default function AdminSellerReviewsEditor({ reviews, onChange }: Props) {
                           <p className="text-sm font-medium text-gray-700">Reviewer profile picture</p>
                           <p className="text-xs text-gray-400">Shown beside this review on the product page.</p>
                         </div>
-                        <label className={`inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-3 py-2 text-xs font-medium transition-colors ${uploadingFor === `${review.id}-avatar` ? 'cursor-wait bg-gray-100 text-gray-400' : 'bg-[#163780]/8 text-[#163780] hover:bg-[#163780]/15'}`}>
+                        <label className={`inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-3 py-2 text-xs font-medium transition-colors ${uploadingFor === `${review.id}-avatar` ? 'cursor-wait bg-gray-100 text-gray-400' : 'bg-[#1F3A2E]/8 text-[#1F3A2E] hover:bg-[#1F3A2E]/15'}`}>
                           <Upload className="h-3.5 w-3.5" />
                           {uploadingFor === `${review.id}-avatar` ? 'Uploading…' : 'Upload photo'}
                           <input
@@ -579,7 +579,7 @@ export default function AdminSellerReviewsEditor({ reviews, onChange }: Props) {
                           value={review.author || ''}
                           onChange={(e) => updateReview(review.id, 'author', e.target.value)}
                           placeholder="e.g. John Doe"
-                          className="w-full px-3 py-2 border border-gray-200 rounded-xl bg-white focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all text-sm"
+                          className="w-full px-3 py-2 border border-gray-200 rounded-xl bg-white focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all text-sm"
                         />
                       </div>
                       <div>
@@ -591,7 +591,7 @@ export default function AdminSellerReviewsEditor({ reviews, onChange }: Props) {
                           type="date"
                           value={toInputDate(review.date)}
                           onChange={(e) => updateReview(review.id, 'date', e.target.value)}
-                          className="w-full px-3 py-2 border border-gray-200 rounded-xl bg-white focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all text-sm"
+                          className="w-full px-3 py-2 border border-gray-200 rounded-xl bg-white focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all text-sm"
                         />
                       </div>
                     </div>
@@ -607,7 +607,7 @@ export default function AdminSellerReviewsEditor({ reviews, onChange }: Props) {
                           value={review.productTitle || ''}
                           onChange={(e) => updateReview(review.id, 'productTitle', e.target.value)}
                           placeholder="e.g. Vintage Camera"
-                          className="w-full px-3 py-2 border border-gray-200 rounded-xl bg-white focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all text-sm"
+                          className="w-full px-3 py-2 border border-gray-200 rounded-xl bg-white focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all text-sm"
                         />
                       </div>
                       <div>
@@ -642,7 +642,7 @@ export default function AdminSellerReviewsEditor({ reviews, onChange }: Props) {
                         value={review.title || ''}
                         onChange={(e) => updateReview(review.id, 'title', e.target.value)}
                         placeholder="e.g. Great quality!"
-                        className="w-full px-3 py-2 border border-gray-200 rounded-xl bg-white focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all text-sm"
+                        className="w-full px-3 py-2 border border-gray-200 rounded-xl bg-white focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all text-sm"
                       />
                     </div>
 
@@ -654,7 +654,7 @@ export default function AdminSellerReviewsEditor({ reviews, onChange }: Props) {
                         onChange={(e) => updateReview(review.id, 'content', e.target.value)}
                         rows={3}
                         placeholder="The actual review text..."
-                        className="w-full px-3 py-2 border border-gray-200 rounded-xl bg-white focus:ring-2 focus:ring-[#163780] focus:border-[#163780] outline-none transition-all text-sm resize-y"
+                        className="w-full px-3 py-2 border border-gray-200 rounded-xl bg-white focus:ring-2 focus:ring-[#1F3A2E] focus:border-[#1F3A2E] outline-none transition-all text-sm resize-y"
                       />
                     </div>
 
@@ -669,7 +669,7 @@ export default function AdminSellerReviewsEditor({ reviews, onChange }: Props) {
                         <button
                           type="button"
                           onClick={() => addImageSlot(review.id)}
-                          className="inline-flex items-center gap-1 text-xs font-medium text-[#163780] hover:text-[#0D1321] transition-colors"
+                          className="inline-flex items-center gap-1 text-xs font-medium text-[#1F3A2E] hover:text-[#16221C] transition-colors"
                         >
                           <Plus className="h-3.5 w-3.5" />
                           Add Image
@@ -709,7 +709,7 @@ export default function AdminSellerReviewsEditor({ reviews, onChange }: Props) {
                                   className={`relative flex-shrink-0 inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium cursor-pointer transition-colors ${
                                     isUploading
                                       ? 'bg-gray-100 text-gray-400 cursor-not-allowed'
-                                      : 'bg-[#163780]/8 text-[#163780] hover:bg-[#163780]/15'
+                                      : 'bg-[#1F3A2E]/8 text-[#1F3A2E] hover:bg-[#1F3A2E]/15'
                                   }`}
                                 >
                                   <Upload className="h-3.5 w-3.5" />

@@ -37,13 +37,13 @@ export default function GlobalError({
             padding: '2.5rem',
             background: '#fff',
             borderRadius: 20,
-            boxShadow: '0 4px 32px rgba(22, 55, 128,0.10)',
+            boxShadow: '0 4px 32px rgba(31,58,46,0.10)',
             border: '1px solid #eee',
             textAlign: 'center',
           }}
         >
           <div style={{ fontSize: 48, marginBottom: 16 }}>⚠️</div>
-          <h1 style={{ color: '#163780', fontSize: 22, fontWeight: 700, marginBottom: 8 }}>
+          <h1 style={{ color: '#1F3A2E', fontSize: 22, fontWeight: 700, marginBottom: 8 }}>
             Something went wrong
           </h1>
           <p style={{ color: '#666', fontSize: 14, marginBottom: 24, lineHeight: 1.6 }}>
@@ -77,7 +77,7 @@ export default function GlobalError({
               onClick={reset}
               style={{
                 padding: '10px 24px',
-                background: '#163780',
+                background: '#1F3A2E',
                 color: '#fff',
                 border: 'none',
                 borderRadius: 10,
@@ -92,7 +92,7 @@ export default function GlobalError({
               onClick={() => (window.location.href = '/')}
               style={{
                 padding: '10px 24px',
-                background: '#f3f4f6',
+                background: '#F5F2EC',
                 color: '#374151',
                 border: 'none',
                 borderRadius: 10,

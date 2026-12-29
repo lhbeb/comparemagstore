@@ -320,7 +320,7 @@ const ProductGrid = ({
                             setPriceRange((previous) => ({ ...previous, min: event.target.value }))
                           }
                           placeholder="0"
-                          className="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#163780]"
+                          className="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#1F3A2E]"
                         />
                       </div>
                       <div className="w-full">
@@ -334,7 +334,7 @@ const ProductGrid = ({
                             setPriceRange((previous) => ({ ...previous, max: event.target.value }))
                           }
                           placeholder="150"
-                          className="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#163780]"
+                          className="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#1F3A2E]"
                         />
                       </div>
                     </div>
@@ -350,7 +350,7 @@ const ProductGrid = ({
                     <span>
                       Brands
                       {selectedBrands.length > 0 ? (
-                        <span className="ml-1 text-[#163780]">({selectedBrands.length})</span>
+                        <span className="ml-1 text-[#1F3A2E]">({selectedBrands.length})</span>
                       ) : null}
                     </span>
                     {expandedSections.brands ? (
@@ -378,7 +378,7 @@ const ProductGrid = ({
                                 return previous.filter((value) => value !== brand);
                               });
                             }}
-                            className="h-4 w-4 rounded border-gray-300 text-[#163780] focus:ring-[#163780]"
+                            className="h-4 w-4 rounded border-gray-300 text-[#1F3A2E] focus:ring-[#1F3A2E]"
                           />
                           {brand}
                         </label>
@@ -387,7 +387,7 @@ const ProductGrid = ({
                       {brandOptions.length > 8 ? (
                         <button
                           type="button"
-                          className="mt-2 text-xs font-semibold uppercase tracking-wide text-[#163780] hover:underline"
+                          className="mt-2 text-xs font-semibold uppercase tracking-wide text-[#1F3A2E] hover:underline"
                           onClick={() => setShowAllBrands((previous) => !previous)}
                         >
                           {showAllBrands ? "Show fewer brands" : `Show all ${brandOptions.length}`}
@@ -405,7 +405,7 @@ const ProductGrid = ({
                   >
                     <span>
                       Customer reviews
-                      {reviewFilter !== "all" ? <span className="ml-1 text-[#163780]">(1)</span> : null}
+                      {reviewFilter !== "all" ? <span className="ml-1 text-[#1F3A2E]">(1)</span> : null}
                     </span>
                     {expandedSections.reviews ? (
                       <ChevronUp className="h-4 w-4 text-gray-500" />
@@ -428,7 +428,7 @@ const ProductGrid = ({
                             value={value}
                             checked={reviewFilter === value}
                             onChange={() => setReviewFilter(value)}
-                            className="h-4 w-4 border-gray-300 text-[#163780] focus:ring-[#163780]"
+                            className="h-4 w-4 border-gray-300 text-[#1F3A2E] focus:ring-[#1F3A2E]"
                           />
                           {label}
                         </label>
@@ -446,7 +446,7 @@ const ProductGrid = ({
                     <span>
                       Condition
                       {selectedConditions.length > 0 ? (
-                        <span className="ml-1 text-[#163780]">({selectedConditions.length})</span>
+                        <span className="ml-1 text-[#1F3A2E]">({selectedConditions.length})</span>
                       ) : null}
                     </span>
                     {expandedSections.conditions ? (
@@ -474,7 +474,7 @@ const ProductGrid = ({
                                 return previous.filter((value) => value !== condition);
                               });
                             }}
-                            className="h-4 w-4 rounded border-gray-300 text-[#163780] focus:ring-[#163780]"
+                            className="h-4 w-4 rounded border-gray-300 text-[#1F3A2E] focus:ring-[#1F3A2E]"
                           />
                           {condition}
                         </label>
@@ -483,7 +483,7 @@ const ProductGrid = ({
                       {conditionOptions.length > 8 ? (
                         <button
                           type="button"
-                          className="mt-2 text-xs font-semibold uppercase tracking-wide text-[#163780] hover:underline"
+                          className="mt-2 text-xs font-semibold uppercase tracking-wide text-[#1F3A2E] hover:underline"
                           onClick={() => setShowAllConditions((previous) => !previous)}
                         >
                           {showAllConditions ? "Show fewer conditions" : `Show all ${conditionOptions.length}`}
@@ -497,7 +497,7 @@ const ProductGrid = ({
                   <div className="md:col-[1/-1]">
                     <button
                       type="button"
-                      className="w-full rounded-xl border border-[#163780] bg-[#163780]/5 px-4 py-3 text-sm font-semibold text-[#163780] transition-colors duration-200 hover:bg-[#163780]/10"
+                      className="w-full rounded-xl border border-[#1F3A2E] bg-[#1F3A2E]/5 px-4 py-3 text-sm font-semibold text-[#1F3A2E] transition-colors duration-200 hover:bg-[#1F3A2E]/10"
                       onClick={handleClearFilters}
                     >
                       Clear all filters
@@ -522,7 +522,7 @@ const ProductGrid = ({
                     <SlidersHorizontal className="h-4 w-4" />
                     <span>Filters</span>
                     {activeFilters > 0 ? (
-                      <span className="rounded-full bg-[#163780] px-2 py-0.5 text-xs font-semibold text-white">
+                      <span className="rounded-full bg-[#1F3A2E] px-2 py-0.5 text-xs font-semibold text-white">
                         {activeFilters}
                       </span>
                     ) : null}
@@ -532,7 +532,7 @@ const ProductGrid = ({
                     <select
                       value={sortBy}
                       onChange={(event) => setSortBy(event.target.value as SortOption)}
-                      className="appearance-none rounded-lg border border-gray-300 bg-white px-4 py-2 pr-8 text-sm focus:outline-none focus:ring-2 focus:ring-[#163780]"
+                      className="appearance-none rounded-lg border border-gray-300 bg-white px-4 py-2 pr-8 text-sm focus:outline-none focus:ring-2 focus:ring-[#1F3A2E]"
                     >
                       <option value="featured">Default</option>
                       <option value="price-high">Price: High to Low</option>
@@ -548,11 +548,11 @@ const ProductGrid = ({
             {activeFilters > 0 ? (
               <div className="mb-6 flex flex-wrap items-center gap-2">
                 {priceRange.min !== "" ? (
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[#163780]/10 px-3 py-1.5 text-sm font-medium text-[#163780]">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[#1F3A2E]/10 px-3 py-1.5 text-sm font-medium text-[#1F3A2E]">
                     Min: ${priceRange.min}
                     <button
                       type="button"
-                      className="rounded-full p-0.5 hover:bg-[#163780]/20"
+                      className="rounded-full p-0.5 hover:bg-[#1F3A2E]/20"
                       onClick={() => setPriceRange((previous) => ({ ...previous, min: "" }))}
                     >
                       <X className="h-3 w-3" />
@@ -561,11 +561,11 @@ const ProductGrid = ({
                 ) : null}
 
                 {priceRange.max !== "" ? (
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[#163780]/10 px-3 py-1.5 text-sm font-medium text-[#163780]">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[#1F3A2E]/10 px-3 py-1.5 text-sm font-medium text-[#1F3A2E]">
                     Max: ${priceRange.max}
                     <button
                       type="button"
-                      className="rounded-full p-0.5 hover:bg-[#163780]/20"
+                      className="rounded-full p-0.5 hover:bg-[#1F3A2E]/20"
                       onClick={() => setPriceRange((previous) => ({ ...previous, max: "" }))}
                     >
                       <X className="h-3 w-3" />
@@ -576,12 +576,12 @@ const ProductGrid = ({
                 {selectedBrands.map((brand) => (
                   <span
                     key={brand}
-                    className="inline-flex items-center gap-1.5 rounded-full bg-[#163780]/10 px-3 py-1.5 text-sm font-medium text-[#163780]"
+                    className="inline-flex items-center gap-1.5 rounded-full bg-[#1F3A2E]/10 px-3 py-1.5 text-sm font-medium text-[#1F3A2E]"
                   >
                     {brand}
                     <button
                       type="button"
-                      className="rounded-full p-0.5 hover:bg-[#163780]/20"
+                      className="rounded-full p-0.5 hover:bg-[#1F3A2E]/20"
                       onClick={() => handleRemoveBrand(brand)}
                     >
                       <X className="h-3 w-3" />
@@ -592,12 +592,12 @@ const ProductGrid = ({
                 {selectedConditions.map((condition) => (
                   <span
                     key={condition}
-                    className="inline-flex items-center gap-1.5 rounded-full bg-[#163780]/10 px-3 py-1.5 text-sm font-medium text-[#163780]"
+                    className="inline-flex items-center gap-1.5 rounded-full bg-[#1F3A2E]/10 px-3 py-1.5 text-sm font-medium text-[#1F3A2E]"
                   >
                     {condition}
                     <button
                       type="button"
-                      className="rounded-full p-0.5 hover:bg-[#163780]/20"
+                      className="rounded-full p-0.5 hover:bg-[#1F3A2E]/20"
                       onClick={() => handleRemoveCondition(condition)}
                     >
                       <X className="h-3 w-3" />
@@ -606,11 +606,11 @@ const ProductGrid = ({
                 ))}
 
                 {reviewFilter !== "all" ? (
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[#163780]/10 px-3 py-1.5 text-sm font-medium text-[#163780]">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[#1F3A2E]/10 px-3 py-1.5 text-sm font-medium text-[#1F3A2E]">
                     {reviewFilter === "with-reviews" ? "With reviews" : "Without reviews"}
                     <button
                       type="button"
-                      className="rounded-full p-0.5 hover:bg-[#163780]/20"
+                      className="rounded-full p-0.5 hover:bg-[#1F3A2E]/20"
                       onClick={() => setReviewFilter("all")}
                       aria-label="Remove customer reviews filter"
                     >
@@ -657,7 +657,7 @@ const ProductGrid = ({
                         disabled={currentPage === 1}
                         className={`px-3 py-2 rounded-lg transition-colors duration-300 flex items-center gap-1 ${currentPage === 1
                             ? "bg-gray-100 text-gray-400 cursor-not-allowed"
-                            : "bg-white text-gray-700 border border-gray-300 hover:bg-[#163780]/10 hover:text-[#163780]"
+                            : "bg-white text-gray-700 border border-gray-300 hover:bg-[#1F3A2E]/10 hover:text-[#1F3A2E]"
                           }`}
                         aria-label="Previous page"
                       >
@@ -673,7 +673,7 @@ const ProductGrid = ({
                             <button
                               type="button"
                               onClick={() => handlePageChange(1)}
-                              className="px-3 sm:px-4 py-2 rounded-lg transition-colors duration-300 bg-white text-gray-700 border border-gray-300 hover:bg-[#163780]/10 hover:text-[#163780]"
+                              className="px-3 sm:px-4 py-2 rounded-lg transition-colors duration-300 bg-white text-gray-700 border border-gray-300 hover:bg-[#1F3A2E]/10 hover:text-[#1F3A2E]"
                             >
                               1
                             </button>
@@ -699,8 +699,8 @@ const ProductGrid = ({
                                 type="button"
                                 onClick={() => handlePageChange(i)}
                                 className={`px-3 sm:px-4 py-2 rounded-lg transition-colors duration-300 ${currentPage === i
-                                    ? "bg-[#163780] text-white font-semibold"
-                                    : "bg-white text-gray-700 border border-gray-300 hover:bg-[#163780]/10 hover:text-[#163780]"
+                                    ? "bg-[#1F3A2E] text-white font-semibold"
+                                    : "bg-white text-gray-700 border border-gray-300 hover:bg-[#1F3A2E]/10 hover:text-[#1F3A2E]"
                                   }`}
                               >
                                 {i}
@@ -719,7 +719,7 @@ const ProductGrid = ({
                             <button
                               type="button"
                               onClick={() => handlePageChange(totalPages)}
-                              className="px-3 sm:px-4 py-2 rounded-lg transition-colors duration-300 bg-white text-gray-700 border border-gray-300 hover:bg-[#163780]/10 hover:text-[#163780]"
+                              className="px-3 sm:px-4 py-2 rounded-lg transition-colors duration-300 bg-white text-gray-700 border border-gray-300 hover:bg-[#1F3A2E]/10 hover:text-[#1F3A2E]"
                             >
                               {totalPages}
                             </button>
@@ -734,7 +734,7 @@ const ProductGrid = ({
                         disabled={currentPage === totalPages}
                         className={`px-3 py-2 rounded-lg transition-colors duration-300 flex items-center gap-1 ${currentPage === totalPages
                             ? "bg-gray-100 text-gray-400 cursor-not-allowed"
-                            : "bg-white text-gray-700 border border-gray-300 hover:bg-[#163780]/10 hover:text-[#163780]"
+                            : "bg-white text-gray-700 border border-gray-300 hover:bg-[#1F3A2E]/10 hover:text-[#1F3A2E]"
                           }`}
                         aria-label="Next page"
                       >

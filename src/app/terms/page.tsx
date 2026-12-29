@@ -83,8 +83,8 @@ const TermsPage = () => {
             <h2 className="text-3xl font-bold text-[#262626] mt-10 mb-4">4. Product Terms</h2>
             <ul className="list-disc pl-6 space-y-2">
               <li>We aim to provide accurate and detailed product descriptions.</li>
-              <li>Products may be new, open-box, or refurbished. Condition is clearly labeled on each product page.</li>
-              <li>All open-box or refurbished machines are tested prior to sale.</li>
+              <li>All products are sold in Brand New condition, with specifications, dimensions, and included-item details shown on each product page.</li>
+              <li>Dimensions, finishes, and included items are clearly labeled on each listing.</li>
               <li>Product availability is not guaranteed until an order is processed.</li>
               <li>Prices may change at any time due to market conditions and sourcing costs.</li>
               <li>We reserve the right to modify, limit, or discontinue any product or listing.</li>
@@ -100,7 +100,7 @@ const TermsPage = () => {
             <ul className="list-disc pl-6 space-y-2 mb-4">
               <li>Product condition and specifications are reviewed and confirmed.</li>
               <li>Products are sourced through vetted suppliers and wholesale partners.</li>
-              <li>Minor cosmetic variations on open-box or display items are noted in the listing.</li>
+              <li>Material finishes, dimensions, and included components are reviewed for accuracy before publication.</li>
             </ul>
             <p>
               Our goal is to give every customer accurate information before they buy.

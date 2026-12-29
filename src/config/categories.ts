@@ -62,7 +62,7 @@ export const CATALOG_NAVIGATION: readonly CategoryNavItem[] = [
 
 export const POPULAR_CATEGORY_NAMES = CATALOG_NAVIGATION.slice(1).map((item) => item.label);
 
-const OUTDOOR_CATALOG_TERMS = /patio|outdoor|garden|backyard|deck|porch|terrace|sectional|sofa|loveseat|dining|bistro|lounge|chaise|adirondack|fire[\s-]?pit|fire[\s-]?table|umbrella|parasol|cantilever|canopy|gazebo|pergola|cushion|cover|planter|ottoman|wicker|rattan|teak|acacia|furniture/;
+const OUTDOOR_CATALOG_TERMS = /patio|outdoor|garden|backyard|deck|porch|terrace|sectional|sofa|loveseat|dining|bistro|lounge|chaise|adirondack|fire[\s-]?pit|fire[\s-]?table|umbrella|parasol|cantilever|canopy|gazebo|pergola|cushion|cover|planter|ottoman|wicker|rattan|teak|acacia|rug|furniture/;
 
 /** Public CompareMag catalog guard: outdoor furniture, shade, fire pits, and accessories. */
 export function isCompareMagOutdoorProduct(product: Pick<Product, 'title' | 'brand' | 'category' | 'slug'>): boolean {
@@ -79,11 +79,27 @@ export const isCompareMagCoffeeProduct = isCompareMagOutdoorProduct;
 export function productMatchesCategory(product: Product, category: CategoryNavItem): boolean {
   if (product.published === false || product.inStock === false || !isCompareMagOutdoorProduct(product)) return false;
 
+  if (category.categoryKey === 'all-products') return true;
+
+  // Prefer explicit DB category / collection tag so overlapping words (e.g. "chairs" inside
+  // "Harriet Sofa Set with Fixed Chairs" or "Dining Chair") never cross-contaminate navbar menus.
+  const prodCategory = String(product.category || '').trim().toLowerCase();
+  if (prodCategory === category.label.toLowerCase()) return true;
+  if (
+    Array.isArray(product.collections) &&
+    product.collections.some((c) => String(c || '').trim().toLowerCase() === category.categoryKey)
+  ) {
+    return true;
+  }
+
+  // Only fall back to regex matching if a product has no recognized catalog category assigned.
+  const knownLabels = new Set(CATALOG_NAVIGATION.map((item) => item.label.toLowerCase()));
+  if (prodCategory && knownLabels.has(prodCategory)) return false;
+
   const searchable = [
     product.title,
     product.category,
     product.slug,
-    ...(product.collections ?? []),
   ].join(' ').toLowerCase();
   return category.terms.test(searchable);
 }

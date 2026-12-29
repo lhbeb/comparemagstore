@@ -5,7 +5,8 @@ const PROXY_MARKER = '/api/product-images/';
 // URL version also invalidates copies cached by browsers and the storage CDN.
 export const PRODUCT_MEDIA_VERSION = '20261022-binary-repair-1';
 function getSiteOrigin(): string {
-  // Use the active public domain so image URLs remain valid after a domain switch.
+  const configured = (process.env.NEXT_PUBLIC_BASE_URL || '').trim().replace(/\/$/, '');
+  if (configured) return configured;
   return 'https://www.comparemag.com';
 }
 

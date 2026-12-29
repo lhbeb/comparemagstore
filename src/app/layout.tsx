@@ -5,7 +5,6 @@ import "./globals.css";
 import ClientHeader from "@/components/ClientHeader";
 import Footer from "@/components/Footer";
 import NewsletterSection from "@/components/NewsletterSection";
-import InstagramSection from "@/components/InstagramSection";
 import ErrorBoundaryWrapper from "@/components/ErrorBoundary";
 import CookieConsent from "@/components/CookieConsent";
 import Script from "next/script";
@@ -90,7 +89,7 @@ export default function RootLayout({
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="icon" href="/favicon.png" type="image/png" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-        <link rel="preload" href="/comparemag-logo.avif" as="image" type="image/avif" />
+        <link rel="preload" href="/comparemaglogo.svg" as="image" type="image/svg+xml" />
         {/* Stripe embedded checkout: open connections early so Stripe.js loads fast. */}
         <link rel="preconnect" href="https://js.stripe.com" />
         <link rel="preconnect" href="https://api.stripe.com" />
@@ -166,12 +165,15 @@ export default function RootLayout({
                 "@type": "Organization",
                 "name": "CompareMag",
                 "url": "https://comparemag.com",
-                "logo": "https://comparemag.com/comparemag-logo.avif",
+                "logo": "https://comparemag.com/comparemaglogo.svg",
                 "description": "CompareMag is an outdoor furniture brand specializing in premium patio and garden furniture, including sectional sofas, dining sets, lounge chairs, fire pit tables, umbrellas, and outdoor accessories.",
                 "sameAs": [
-                  "https://www.instagram.com/takimia.house/",
-                  "https://www.pinterest.com/takimiahouse/",
-                  "https://www.tiktok.com/@takimia_house"
+                  "https://bsky.app/profile/comparemag.bsky.social",
+                  "https://comparemag.substack.com/",
+                  "https://www.pinterest.com/CompareMag/",
+                  "https://mastodon.social/@CompareMag",
+                  "https://www.tumblr.com/comparemag",
+                  "https://x.com/CompareMag"
                 ],
                 "contactPoint": {
                   "@type": "ContactPoint",
@@ -229,7 +231,6 @@ export default function RootLayout({
                 {children}
               </main>
               <Suspense fallback={null}>
-                <InstagramSection />
               </Suspense>
               <NewsletterSection />
               <div className="h-4 bg-white md:h-6" aria-hidden="true" />

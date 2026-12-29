@@ -48,7 +48,7 @@ export default function Error({
         <div className="flex gap-3 justify-center">
           <button
             onClick={reset}
-            className="px-5 py-2.5 bg-[#163780] text-white text-sm font-semibold rounded-xl hover:bg-[#0D1321] transition-colors"
+            className="px-5 py-2.5 bg-[#1F3A2E] text-white text-sm font-semibold rounded-xl hover:bg-[#16221C] transition-colors"
           >
             Try again
           </button>

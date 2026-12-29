@@ -19,7 +19,7 @@ const InstagramSection: React.FC = () => {
                   <div className="w-full h-full bg-white rounded-full overflow-hidden">
                     <Image
                       src="/pdp.png"
-                      alt="takimia.house's profile picture"
+                      alt="CompareMag's profile picture"
                       width={80}
                       height={80}
                       className="object-cover w-full h-full"
@@ -29,7 +29,7 @@ const InstagramSection: React.FC = () => {
 
                 {/* Profile Details */}
                 <div className="flex-grow">
-                  <h3 className="font-bold text-[#262626] text-lg sm:text-xl mb-1">takimia.house</h3>
+                  <h3 className="font-bold text-[#262626] text-lg sm:text-xl mb-1">@CompareMag</h3>
                       <p className="text-gray-600 text-sm sm:text-base mb-2">CompareMag House</p>
 
                   {/* Statistics */}
@@ -53,7 +53,7 @@ const InstagramSection: React.FC = () => {
               {/* Follow Us Button */}
               <div className="flex-shrink-0">
                 <a
-                  href="https://www.instagram.com/takimia.house/"
+                  href="https://www.pinterest.com/CompareMag/"
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => notifyInstagramClick('profile_section')}

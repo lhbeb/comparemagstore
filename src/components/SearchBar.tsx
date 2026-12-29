@@ -90,7 +90,7 @@ const SearchBar: React.FC<SearchBarProps> = ({ open, onClose }) => {
           <form onSubmit={submitSearch} className="flex items-center gap-3 w-full">
             <button
               type="submit"
-              className="text-gray-400 hover:text-[#163780] transition-colors flex-shrink-0"
+              className="text-gray-400 hover:text-[#1F3A2E] transition-colors flex-shrink-0"
               aria-label="Search CompareMag products"
             >
               <Search className="h-5 w-5" />
@@ -109,7 +109,7 @@ const SearchBar: React.FC<SearchBarProps> = ({ open, onClose }) => {
             {query.trim().length > 0 && (
               <button
                 type="submit"
-                className="text-[#163780] hover:opacity-80 transition-opacity ml-1 flex-shrink-0"
+                className="text-[#1F3A2E] hover:opacity-80 transition-opacity ml-1 flex-shrink-0"
                 aria-label="Submit search"
               >
                 <ArrowRight className="h-5 w-5 animate-bounce-x" />
@@ -132,7 +132,7 @@ const SearchBar: React.FC<SearchBarProps> = ({ open, onClose }) => {
           <form onSubmit={submitSearch} className="flex items-center gap-3 w-full">
             <button
               type="submit"
-              className="text-gray-400 hover:text-[#163780] transition-colors flex-shrink-0"
+              className="text-gray-400 hover:text-[#1F3A2E] transition-colors flex-shrink-0"
               aria-label="Search for items"
             >
               <Search className="h-5 w-5" />
@@ -150,7 +150,7 @@ const SearchBar: React.FC<SearchBarProps> = ({ open, onClose }) => {
             {query.trim().length > 0 && (
               <button
                 type="submit"
-                className="text-[#163780] hover:opacity-80 transition-opacity ml-1 flex-shrink-0"
+                className="text-[#1F3A2E] hover:opacity-80 transition-opacity ml-1 flex-shrink-0"
                 aria-label="Submit search"
               >
                 <ArrowRight className="h-5 w-5 animate-bounce-x" />

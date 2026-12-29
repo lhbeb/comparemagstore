@@ -50,7 +50,7 @@ export default function AdminError({
         <div className="flex gap-3">
           <button
             onClick={reset}
-            className="flex-1 px-4 py-2.5 bg-[#163780] text-white text-sm font-semibold rounded-xl hover:bg-[#0D1321] transition-colors"
+            className="flex-1 px-4 py-2.5 bg-[#1F3A2E] text-white text-sm font-semibold rounded-xl hover:bg-[#16221C] transition-colors"
           >
             Retry
           </button>

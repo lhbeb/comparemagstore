@@ -211,9 +211,9 @@ export default function PaypalInvoiceConfirmation({
             siteName: 'CompareMag',
             siteUrl: window.location.href,
             welcomeMessage: `Your order is reserved. Our team will provide the PayPal email to use. Send the exact ${orderTotal} transfer to that email, then tell us here so we can manually confirm your order.`,
-            color: '#163780',
+            color: '#1F3A2E',
             accentColor: '#8edcf0',
-            backgroundColor: '#F0F6FF',
+            backgroundColor: '#F5F2EC',
         };
 
         if (targetChanged) {
@@ -280,7 +280,7 @@ export default function PaypalInvoiceConfirmation({
                     <div className="mb-5">
                         <button
                             onClick={onClose}
-                            className="inline-flex items-center gap-2 text-sm font-medium text-gray-500 hover:text-[#163780] transition-colors"
+                            className="inline-flex items-center gap-2 text-sm font-medium text-gray-500 hover:text-[#1F3A2E] transition-colors"
                         >
                             <span className="text-lg leading-none">←</span>
                             Back to checkout
@@ -288,7 +288,7 @@ export default function PaypalInvoiceConfirmation({
                     </div>
 
                     <div className="grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-6">
-                        <div className="rounded-[28px] border border-[#e8ebf3] bg-white shadow-[0_20px_80px_rgba(22,55,128,0.08)] overflow-hidden">
+                        <div className="rounded-[28px] border border-[#e8ebf3] bg-white shadow-[0_20px_80px_rgba(31,58,46,0.08)] overflow-hidden">
                             <div className="border-b border-[#eef1f6] bg-gradient-to-r from-[#003087] to-[#0070ba] px-6 py-6 text-white">
                                 <div className="flex items-center gap-4">
                                     <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-white/14 ring-1 ring-white/15 overflow-hidden">
@@ -345,11 +345,11 @@ export default function PaypalInvoiceConfirmation({
                                                         )}
                                                     </button>
                                                 </div>
-                                                <p className="mt-2 break-all text-lg font-bold text-[#163780]">{payeeEmail}</p>
+                                                <p className="mt-2 break-all text-lg font-bold text-[#1F3A2E]">{payeeEmail}</p>
                                             </div>
                                             <div className="rounded-2xl border border-[#e9edf4] bg-[#fbfcff] p-5">
                                                 <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-gray-500">Exact Amount</p>
-                                                <p className="mt-2 text-3xl font-extrabold text-[#163780]">{orderTotal}</p>
+                                                <p className="mt-2 text-3xl font-extrabold text-[#1F3A2E]">{orderTotal}</p>
                                             </div>
                                         </div>
 
@@ -371,7 +371,7 @@ export default function PaypalInvoiceConfirmation({
                                                     'Upload the screenshot below to submit your proof of payment and confirm your order.'
                                                 ].map((text, index) => (
                                                     <div key={index} className="flex items-start gap-3">
-                                                        <div className="mt-0.5 flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-[#163780] text-sm font-bold text-white">
+                                                        <div className="mt-0.5 flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-[#1F3A2E] text-sm font-bold text-white">
                                                             {index + 1}
                                                         </div>
                                                         <p className="text-sm leading-7 text-gray-600">{text}</p>
@@ -382,7 +382,7 @@ export default function PaypalInvoiceConfirmation({
 
                                         <div className="mt-6 rounded-3xl border border-dashed border-[#b9c3d7] bg-white p-5 sm:p-6">
                                             <div className="flex items-start gap-3">
-                                                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#f5f7fb] text-[#163780]">
+                                                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#F5F2EC] text-[#1F3A2E]">
                                                     <Upload className="h-5 w-5" />
                                                 </div>
                                                 <div className="flex-1">
@@ -405,7 +405,7 @@ export default function PaypalInvoiceConfirmation({
                                                 <div className="flex h-12 w-12 items-center justify-center rounded-full bg-white shadow-sm">
                                                     <Upload className="h-5 w-5 text-[#003087]" />
                                                 </div>
-                                                <p className="mt-4 text-sm font-semibold text-[#163780]">
+                                                <p className="mt-4 text-sm font-semibold text-[#1F3A2E]">
                                                     {proofFile ? proofFile.name : 'Choose your screenshot proof'}
                                                 </p>
                                                 <p className="mt-1 text-xs text-gray-500">Tap here to browse and upload your payment proof.</p>
@@ -422,7 +422,7 @@ export default function PaypalInvoiceConfirmation({
                                                 type="button"
                                                 onClick={handleProofUpload}
                                                 disabled={!proofFile || uploadingProof}
-                                                className="mt-5 inline-flex w-full items-center justify-center rounded-2xl bg-[#F5970C] px-5 py-4 text-base font-bold text-white shadow-[0_12px_30px_rgba(239,84,27,0.28)] transition-all hover:bg-[#e28b09] disabled:cursor-not-allowed disabled:bg-gray-300 disabled:shadow-none"
+                                                className="mt-5 inline-flex w-full items-center justify-center rounded-2xl bg-[#F5970C] px-5 py-4 text-base font-bold text-white shadow-[0_12px_30px_rgba(184,93,59,0.28)] transition-all hover:bg-[#e28b09] disabled:cursor-not-allowed disabled:bg-gray-300 disabled:shadow-none"
                                             >
                                                 {uploadingProof ? 'Uploading proof...' : 'Upload proof and confirm'}
                                             </button>
@@ -433,12 +433,12 @@ export default function PaypalInvoiceConfirmation({
                         </div>
 
                         <div className="space-y-6">
-                            <div className="rounded-[28px] border border-[#e8ebf3] bg-white p-6 shadow-[0_18px_50px_rgba(22,55,128,0.05)]">
+                            <div className="rounded-[28px] border border-[#e8ebf3] bg-white p-6 shadow-[0_18px_50px_rgba(31,58,46,0.05)]">
                                 <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-gray-500">Order Summary</p>
                                 <h2 className="mt-3 text-xl font-bold text-[#262626]">{product.title}</h2>
                                 {sellerName && (
                                     <div className="mt-4 rounded-2xl bg-[#f7f8fc] px-4 py-3 text-sm text-gray-600">
-                                        Sold by <span className="font-bold text-[#163780]">{sellerName}</span>
+                                        Sold by <span className="font-bold text-[#1F3A2E]">{sellerName}</span>
                                     </div>
                                 )}
                                 <div className="mt-5 space-y-3 text-sm text-gray-600">
@@ -454,12 +454,12 @@ export default function PaypalInvoiceConfirmation({
                                     </div>
                                     <div className="flex items-center justify-between border-t border-[#edf1f6] pt-3">
                                         <span className="font-semibold text-[#262626]">Total due</span>
-                                        <span className="text-xl font-extrabold text-[#163780]">{orderTotal}</span>
+                                        <span className="text-xl font-extrabold text-[#1F3A2E]">{orderTotal}</span>
                                     </div>
                                 </div>
                             </div>
 
-                            <div className="rounded-[28px] border border-[#e8ebf3] bg-white p-6 shadow-[0_18px_50px_rgba(22,55,128,0.05)]">
+                            <div className="rounded-[28px] border border-[#e8ebf3] bg-white p-6 shadow-[0_18px_50px_rgba(31,58,46,0.05)]">
                                 <div className="flex items-start gap-3">
                                     <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#eef5ff] text-[#003087]">
                                         <ShieldCheck className="h-5 w-5" />
@@ -501,7 +501,7 @@ export default function PaypalInvoiceConfirmation({
                             <p className="text-xs text-gray-500 truncate">Wait for our PayPal email before sending payment</p>
                         </div>
                         <div className="text-right flex-shrink-0 flex items-center gap-2">
-                            <span className="text-base font-extrabold text-[#163780]">{orderTotal}</span>
+                            <span className="text-base font-extrabold text-[#1F3A2E]">{orderTotal}</span>
                             <ChevronDown
                                 className={`h-4 w-4 text-gray-400 transition-transform duration-200 ${detailsOpen ? 'rotate-180' : ''}`}
                             />
@@ -513,19 +513,19 @@ export default function PaypalInvoiceConfirmation({
                         <div className="px-4 pb-3 border-t border-gray-100">
                             <div className="mt-3 bg-blue-50 rounded-xl p-3 space-y-2 text-sm">
                                 <div className="flex items-start gap-2">
-                                    <MapPin className="h-3.5 w-3.5 text-[#163780] flex-shrink-0 mt-0.5" />
+                                    <MapPin className="h-3.5 w-3.5 text-[#1F3A2E] flex-shrink-0 mt-0.5" />
                                     <span className="text-gray-700 text-xs leading-snug">{address}</span>
                                 </div>
                                 <div className="flex items-center gap-2">
-                                    <Mail className="h-3.5 w-3.5 text-[#163780] flex-shrink-0" />
-                                    <span className="text-[#163780] text-xs font-medium break-all">{shippingData.email}</span>
+                                    <Mail className="h-3.5 w-3.5 text-[#1F3A2E] flex-shrink-0" />
+                                    <span className="text-[#1F3A2E] text-xs font-medium break-all">{shippingData.email}</span>
                                 </div>
                                 {sellerName && (
                                     <div className="flex items-center gap-2 pt-2 mt-1 border-t border-blue-100/50">
-                                        <span className="text-[#163780] text-xs font-medium opacity-90 text-left">Sold by: {sellerName}</span>
+                                        <span className="text-[#1F3A2E] text-xs font-medium opacity-90 text-left">Sold by: {sellerName}</span>
                                     </div>
                                 )}
-                                <p className="text-xs font-medium text-[#163780] pl-5">
+                                <p className="text-xs font-medium text-[#1F3A2E] pl-5">
                                     Our team will provide the PayPal email in this chat. Send your transfer only to that email.
                                 </p>
                             </div>
@@ -548,7 +548,7 @@ export default function PaypalInvoiceConfirmation({
                 >
                     {/* ── Left: order summary (50%) ── */}
                     <div className="w-1/2 flex-shrink-0 border-r border-gray-100 flex flex-col">
-                        <div className="h-1 w-full bg-[#163780]" />
+                        <div className="h-1 w-full bg-[#1F3A2E]" />
                         <div className="p-8 flex flex-col flex-1">
 
                             <div className="flex items-center gap-3 mb-6">
@@ -564,11 +564,11 @@ export default function PaypalInvoiceConfirmation({
                             {sellerName && (
                                 <div className="bg-gray-50 text-[#262626] rounded-xl px-4 py-3 flex items-center justify-between mb-4 border border-gray-100">
                                     <span className="text-sm font-medium opacity-80">Sold by</span>
-                                    <span className="text-sm font-bold text-[#163780]">{sellerName}</span>
+                                    <span className="text-sm font-bold text-[#1F3A2E]">{sellerName}</span>
                                 </div>
                             )}
 
-                            <div className="bg-[#163780] text-white rounded-xl px-4 py-3 flex items-center justify-between mb-5">
+                            <div className="bg-[#1F3A2E] text-white rounded-xl px-4 py-3 flex items-center justify-between mb-5">
                                 <span className="text-sm font-medium opacity-80">Order Total</span>
                                 <span className="text-xl font-extrabold">{orderTotal}</span>
                             </div>
@@ -581,16 +581,16 @@ export default function PaypalInvoiceConfirmation({
                             </div>
 
                             <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 space-y-3 text-sm mb-5">
-                                <p className="text-xs font-semibold text-[#163780] uppercase tracking-wide mb-1">Delivery Details</p>
+                                <p className="text-xs font-semibold text-[#1F3A2E] uppercase tracking-wide mb-1">Delivery Details</p>
                                 <div className="flex items-start gap-2">
-                                    <MapPin className="h-4 w-4 text-[#163780] flex-shrink-0 mt-0.5" />
+                                    <MapPin className="h-4 w-4 text-[#1F3A2E] flex-shrink-0 mt-0.5" />
                                     <span className="text-gray-700 leading-snug">{address}</span>
                                 </div>
                                 <div className="flex items-center gap-2">
-                                    <Mail className="h-4 w-4 text-[#163780] flex-shrink-0" />
-                                    <span className="text-[#163780] font-medium break-all">{shippingData.email}</span>
+                                    <Mail className="h-4 w-4 text-[#1F3A2E] flex-shrink-0" />
+                                    <span className="text-[#1F3A2E] font-medium break-all">{shippingData.email}</span>
                                 </div>
-                                <p className="text-xs font-medium text-[#163780] pl-6">Use only the PayPal email supplied by our team in this chat.</p>
+                                <p className="text-xs font-medium text-[#1F3A2E] pl-6">Use only the PayPal email supplied by our team in this chat.</p>
                             </div>
 
                             <div className="flex flex-col space-y-3 mb-6">
@@ -608,18 +608,18 @@ export default function PaypalInvoiceConfirmation({
 
                             <div className="mt-auto flex flex-col gap-2 pt-4 border-t border-gray-100 mb-5">
                                 <div className="flex items-center gap-2 text-xs text-gray-400">
-                                    <ShieldCheck className="h-3.5 w-3.5 text-[#163780]" />
+                                    <ShieldCheck className="h-3.5 w-3.5 text-[#1F3A2E]" />
                                     <span>Secured with SSL encryption</span>
                                 </div>
                                 <div className="flex items-center gap-2 text-xs text-gray-400">
-                                    <Clock className="h-3.5 w-3.5 text-[#163780]" />
+                                    <Clock className="h-3.5 w-3.5 text-[#1F3A2E]" />
                                     <span>Average response time: under 2 minutes</span>
                                 </div>
                             </div>
 
                             <p className="mt-3 text-center text-xs text-gray-400">
                                 Questions?{' '}
-                                <a href="mailto:contact@comparemag.com" className="text-[#163780] hover:underline">contact@comparemag.com</a>
+                                <a href="mailto:contact@comparemag.com" className="text-[#1F3A2E] hover:underline">contact@comparemag.com</a>
                             </p>
                         </div>
                     </div>

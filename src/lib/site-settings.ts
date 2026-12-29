@@ -17,14 +17,14 @@ export async function getClearanceBannerEnabled(): Promise<boolean> {
       error.message.includes("Could not find the table 'public.site_settings' in the schema cache");
 
     if (missingSettingsTable) {
-      return true;
+      return false;
     }
 
-    console.warn('Unable to read clearance banner setting; defaulting to enabled:', error.message);
-    return true;
+    console.warn('Unable to read clearance banner setting; defaulting to disabled:', error.message);
+    return false;
   }
 
-  return data?.enabled ?? true;
+  return data?.enabled ?? false;
 }
 
 export { CLEARANCE_BANNER_KEY };

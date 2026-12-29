@@ -16,10 +16,10 @@ import { CATALOG_NAVIGATION } from '@/config/categories';
 const catalogNavigation = CATALOG_NAVIGATION;
 
 const desktopNavLinkClass =
-  'relative py-1 text-sm font-medium text-white/95 transition-colors duration-200 hover:text-[#EF541B] focus-visible:text-[#EF541B] focus-visible:outline-none after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-center after:scale-x-0 after:rounded-full after:bg-[#EF541B] after:transition-transform after:duration-200 hover:after:scale-x-100 focus-visible:after:scale-x-100';
+  'relative whitespace-nowrap py-1 text-sm font-medium text-white/95 transition-colors duration-200 hover:text-[#B85D3B] focus-visible:text-[#B85D3B] focus-visible:outline-none after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-center after:scale-x-0 after:rounded-full after:bg-[#B85D3B] after:transition-transform after:duration-200 hover:after:scale-x-100 focus-visible:after:scale-x-100';
 
 const mobileMenuLinkClass =
-  'text-center font-medium text-white transition-colors duration-200 hover:text-[#EF541B] focus-visible:text-[#EF541B] focus-visible:outline-none';
+  'text-center font-medium text-white transition-colors duration-200 hover:text-[#B85D3B] focus-visible:text-[#B85D3B] focus-visible:outline-none';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -163,41 +163,42 @@ const Header = () => {
   return (
     <>
       {/* Announcement bar - CompareMag deep navy background with white text */}
-      {!isCheckoutPage && <div suppressHydrationWarning={true} className="bg-[#0D1321] text-[#ffffff] py-2 relative overflow-hidden h-[40px] flex items-center">
-        <div suppressHydrationWarning={true} className="container mx-auto px-4 flex items-center justify-center relative w-full h-full">
-          {/* Announcement Text - PRESERVED */}
-          <div suppressHydrationWarning={true} className="text-center font-medium px-4 sm:px-16 transition-all duration-500 ease-in-out h-full flex items-center justify-center min-h-[24px]">
-            {announcements[currentAnnouncement] === "livechat-contact" ? (
-              <div key={currentAnnouncement} className="flex items-center justify-center animate-fade-in text-xs sm:text-sm md:text-base h-full w-full">
-                <Link
-                  href="/livechat"
-                  className="flex items-center gap-1.5 sm:gap-2 hover:opacity-80 transition-opacity flex-wrap justify-center"
-                  aria-label="Inquiries? Live Chat Mon–Fri, 9 AM–5 PM EST"
-                >
-                  <MessageSquare className="w-4 h-4 sm:w-4.5 sm:h-4.5 flex-shrink-0 text-[#EF541B]" />
-                  <span className="whitespace-nowrap">Inquiries? <span className="font-bold">Live Chat Mon–Fri, 9 AM–5 PM EST</span></span>
-                  <span className="underline whitespace-nowrap font-bold text-[#EF541B] ml-1">Chat With Us</span>
-                </Link>
-              </div>
-            ) : (
-              <span key={currentAnnouncement} className="inline-block animate-fade-in whitespace-nowrap text-sm sm:text-base h-full flex items-center">
-                {announcements[currentAnnouncement]}
-              </span>
-            )}
-          </div>
-
-          {/* Desktop Arrows */}
+      {!isCheckoutPage && <div suppressHydrationWarning={true} className="bg-[#16221C] text-[#ffffff] py-2 relative overflow-hidden min-h-[40px] flex items-center">
+        <div suppressHydrationWarning={true} className="container mx-auto px-4 flex items-center justify-center gap-3 sm:gap-6 relative w-full h-full max-w-4xl">
+          {/* Previous Arrow */}
           <button
             onClick={() => handleAnnouncementNavigation('prev')}
-            className="hidden sm:block absolute left-1/2 transform -translate-x-56 p-1 hover:bg-white/10 rounded-full transition-colors duration-200 z-10 text-[#ffffff]"
+            className="hidden sm:inline-flex shrink-0 p-1 hover:bg-white/10 rounded-full transition-colors duration-200 text-[#ffffff]"
             aria-label="Previous announcement"
           >
             <ChevronLeft className="h-4 w-4" />
           </button>
 
+          {/* Announcement Text */}
+          <div suppressHydrationWarning={true} className="flex-1 min-w-0 text-center font-medium transition-all duration-500 ease-in-out flex items-center justify-center min-h-[24px]">
+            {announcements[currentAnnouncement] === "livechat-contact" ? (
+              <div key={currentAnnouncement} className="flex items-center justify-center animate-fade-in text-xs sm:text-sm md:text-base w-full">
+                <Link
+                  href="/livechat"
+                  className="flex items-center gap-1.5 sm:gap-2 hover:opacity-80 transition-opacity flex-wrap justify-center"
+                  aria-label="Inquiries? Live Chat Mon–Fri, 9 AM–5 PM EST"
+                >
+                  <MessageSquare className="w-4 h-4 sm:w-4.5 sm:h-4.5 flex-shrink-0 text-[#C8D9CE]" />
+                  <span className="whitespace-nowrap">Inquiries? <span className="font-bold">Live Chat Mon–Fri, 9 AM–5 PM EST</span></span>
+                  <span className="underline whitespace-nowrap font-bold text-[#C8D9CE] ml-1">Chat With Us</span>
+                </Link>
+              </div>
+            ) : (
+              <span key={currentAnnouncement} className="inline-flex animate-fade-in whitespace-nowrap text-sm sm:text-base items-center">
+                {announcements[currentAnnouncement]}
+              </span>
+            )}
+          </div>
+
+          {/* Next Arrow */}
           <button
             onClick={() => handleAnnouncementNavigation('next')}
-            className="hidden sm:block absolute left-1/2 transform translate-x-52 p-1 hover:bg-white/10 rounded-full transition-colors duration-200 z-10 text-[#ffffff]"
+            className="hidden sm:inline-flex shrink-0 p-1 hover:bg-white/10 rounded-full transition-colors duration-200 text-[#ffffff]"
             aria-label="Next announcement"
           >
             <ChevronRight className="h-4 w-4" />
@@ -215,19 +216,19 @@ const Header = () => {
           }`}
       >
         {/* Top Row: Logo, Search, Actions */}
-        <div suppressHydrationWarning={true} className="bg-[#163780] text-white border-b border-[#3859A1]/40">
+        <div suppressHydrationWarning={true} className="bg-[#1F3A2E] text-white border-b border-[#355B4A]/40">
           <div suppressHydrationWarning={true} className="container mx-auto px-4 py-3">
             <div suppressHydrationWarning={true} className="flex items-center justify-between gap-4">
             {/* Logo */}
             <Link href="/" className="flex items-center flex-shrink-0" aria-label="CompareMag Home">
               <Image
-                src="/comparemag-logo.avif"
+                src="/comparemaglogo.svg"
                 alt="CompareMag Logo"
-                width={180}
-                height={44}
+                width={216}
+                height={53}
                 priority
                 unoptimized
-                className="h-9 sm:h-10 w-auto object-contain"
+                className="h-[43px] sm:h-12 w-auto object-contain"
               />
             </Link>
 
@@ -236,7 +237,7 @@ const Header = () => {
               <div
                 suppressHydrationWarning={true}
                 onClick={() => setIsSearchOpen(true)}
-                className="w-full flex items-center bg-[#3859A1] border border-white/15 rounded-full px-5 py-2.5 cursor-pointer transition-colors hover:bg-[#3859A1]/90 hover:border-white/30"
+                className="w-full flex items-center bg-[#355B4A] border border-white/15 rounded-full px-5 py-2.5 cursor-pointer transition-colors hover:bg-[#355B4A]/90 hover:border-white/30"
               >
                 <input
                   type="text"
@@ -254,7 +255,7 @@ const Header = () => {
               {isSticky && !isCheckoutPage && (
                 <button
                   onClick={() => setIsSearchOpen(true)}
-                  className="lg:hidden text-white hover:text-[#EF541B] transition-colors duration-300"
+                  className="lg:hidden text-white hover:text-[#B85D3B] transition-colors duration-300"
                   aria-label="Search products"
                 >
                   <Search className="h-5 w-5" />
@@ -264,7 +265,7 @@ const Header = () => {
               {/* Help Center Icon - Desktop */}
               {!isCheckoutPage && <Link
                 href="/contact"
-                className="hidden sm:flex text-white hover:text-[#EF541B] transition-colors duration-300"
+                className="hidden sm:flex text-white hover:text-[#B85D3B] transition-colors duration-300"
                 aria-label="Help Center"
               >
                 <Info className="h-5 w-5" />
@@ -273,12 +274,12 @@ const Header = () => {
               {/* Cart - PRESERVED with color update */}
               <button
                 onClick={handleCartClick}
-                className="relative text-white hover:text-[#EF541B] transition-colors duration-300"
+                className="relative text-white hover:text-[#B85D3B] transition-colors duration-300"
                 aria-label={`Shopping cart ${cartCount > 0 ? `with ${cartCount} items` : '(empty)'}`}
               >
                 <ShoppingCart className="h-5 w-5" />
                 <ClientOnly>
-                  <span className={`absolute -top-2 -right-2 bg-[#EF541B] text-white text-xs rounded-full h-5 min-w-[1.25rem] px-1 flex items-center justify-center font-semibold transition-opacity duration-300 ${cartCount > 0 ? 'opacity-100' : 'opacity-0'}`}>
+                  <span className={`absolute -top-2 -right-2 bg-[#B85D3B] text-white text-xs rounded-full h-5 min-w-[1.25rem] px-1 flex items-center justify-center font-semibold transition-opacity duration-300 ${cartCount > 0 ? 'opacity-100' : 'opacity-0'}`}>
                     {cartCount}
                   </span>
                 </ClientOnly>
@@ -287,7 +288,7 @@ const Header = () => {
               {/* Mobile menu button */}
               {!isCheckoutPage && <button
                 onClick={() => setIsMenuOpen(!isMenuOpen)}
-                className="lg:hidden text-white hover:text-[#EF541B] transition-colors duration-300"
+                className="lg:hidden text-white hover:text-[#B85D3B] transition-colors duration-300"
                 aria-label="Toggle mobile menu"
               >
                 {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -299,12 +300,12 @@ const Header = () => {
 
         {/* Mobile Search Bar - Below header on mobile (hidden when scrolling or on checkout page) */}
         {!isSticky && !isCheckoutPage && (
-          <div suppressHydrationWarning={true} className="lg:hidden bg-[#163780] border-b border-[#3859A1]/40">
+          <div suppressHydrationWarning={true} className="lg:hidden bg-[#1F3A2E] border-b border-[#355B4A]/40">
             <div suppressHydrationWarning={true} className="container mx-auto px-4 py-3">
               <div
                 suppressHydrationWarning={true}
                 onClick={() => setIsSearchOpen(true)}
-                className="w-full flex items-center bg-[#3859A1] border border-white/15 rounded-full px-4 py-2.5 cursor-pointer transition-colors hover:bg-[#3859A1]/90"
+                className="w-full flex items-center bg-[#355B4A] border border-white/15 rounded-full px-4 py-2.5 cursor-pointer transition-colors hover:bg-[#355B4A]/90"
               >
                 <input
                   type="text"
@@ -319,9 +320,9 @@ const Header = () => {
         )}
 
         {/* Navigation Bar */}
-        {!isCheckoutPage && <div suppressHydrationWarning={true} className="hidden lg:block bg-[#163780] border-b border-[#3859A1]/40">
+        {!isCheckoutPage && <div suppressHydrationWarning={true} className="hidden lg:block bg-[#1F3A2E] border-b border-[#355B4A]/40">
           <div suppressHydrationWarning={true} className="container mx-auto px-4 py-2.5 flex justify-center">
-            <nav className="inline-flex items-center gap-6 rounded-full border border-[#3859A1] bg-[#0D1321]/25 px-6 py-2 font-heading">
+            <nav className="inline-flex items-center gap-6 rounded-full border border-[#355B4A] bg-[#16221C]/25 px-6 py-2 font-heading">
               {catalogNavigation.map((item) => (
                 <Link
                   key={item.label}
@@ -346,16 +347,16 @@ const Header = () => {
 
         {/* Mobile menu - Only Track Order, Contact Us, and Sell Now */}
         {!isCheckoutPage && isMenuOpen && (
-          <div className="lg:hidden bg-[#0D1321] border-t border-[#3859A1]/40">
+          <div className="lg:hidden bg-[#16221C] border-t border-[#355B4A]/40">
             <div className="container mx-auto px-4 py-4">
               <nav className="flex flex-col font-heading">
-                <Link href="/track" className={`${mobileMenuLinkClass} pb-4 border-b border-[#3859A1]/30`} onClick={handleMobileMenuClose}>
+                <Link href="/track" className={`${mobileMenuLinkClass} pb-4 border-b border-[#355B4A]/30`} onClick={handleMobileMenuClose}>
                   Track Order
                 </Link>
-                <Link href="/frequently-asked-questions" className={`${mobileMenuLinkClass} py-4 border-b border-[#3859A1]/30`} onClick={handleMobileMenuClose}>
+                <Link href="/frequently-asked-questions" className={`${mobileMenuLinkClass} py-4 border-b border-[#355B4A]/30`} onClick={handleMobileMenuClose}>
                   FAQs
                 </Link>
-                <Link href="/contact" className={`${mobileMenuLinkClass} py-4 border-b border-[#3859A1]/30`} onClick={handleMobileMenuClose}>
+                <Link href="/contact" className={`${mobileMenuLinkClass} py-4 border-b border-[#355B4A]/30`} onClick={handleMobileMenuClose}>
                   Contact Us
                 </Link>
               </nav>
@@ -371,14 +372,14 @@ const Header = () => {
 
       {/* Mobile Swipeable Menu - Outside header, stays at top of page (hidden on checkout page) */}
       {!isCheckoutPage && (
-        <div suppressHydrationWarning={true} className="lg:hidden bg-[#163780] border-b border-[#3859A1]/40">
+        <div suppressHydrationWarning={true} className="lg:hidden bg-[#1F3A2E] border-b border-[#355B4A]/40">
           <div suppressHydrationWarning={true} className="overflow-x-auto scrollbar-hide" style={{ WebkitOverflowScrolling: 'touch' }}>
             <nav className="flex min-w-max items-center gap-3 px-4 py-3">
               {catalogNavigation.map((item) => (
                 <Link
                   key={item.label}
                   href={item.href}
-                  className="flex-shrink-0 whitespace-nowrap rounded-full border border-[#3859A1] bg-[#0D1321]/20 px-4 py-2 text-sm font-medium text-white transition-colors duration-300 hover:border-[#EF541B] hover:bg-[#EF541B]"
+                  className="flex-shrink-0 whitespace-nowrap rounded-full border border-[#355B4A] bg-[#16221C]/20 px-4 py-2 text-sm font-medium text-white transition-colors duration-300 hover:border-[#B85D3B] hover:bg-[#B85D3B]"
                 >
                   {item.label}
                 </Link>

@@ -5,7 +5,7 @@
 .addressFields:disabled input,
 .addressFields:disabled select,
 .addressFields:disabled button {
-  background-color: #f3f4f6;
+  background-color: #F5F2EC;
   border-color: #e5e7eb;
   color: #6b7280;
   cursor: not-allowed;
@@ -20,7 +20,7 @@
 }
 
 .addressFields:disabled input:-webkit-autofill {
-  box-shadow: 0 0 0 1000px #f3f4f6 inset;
+  box-shadow: 0 0 0 1000px #F5F2EC inset;
 }
 
 .addressFields:disabled label,

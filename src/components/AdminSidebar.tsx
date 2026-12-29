@@ -261,7 +261,7 @@ export default function AdminSidebar() {
         {/* Admin Profile Card */}
         <div className="mx-4 my-4 p-4 bg-gradient-to-br from-gray-50 to-gray-100/50 rounded-2xl border border-gray-100">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 bg-gradient-to-br from-[#163780] to-[#0D1321] rounded-full flex items-center justify-center ring-2 ring-white shadow-lg">
+            <div className="w-10 h-10 bg-gradient-to-br from-[#1F3A2E] to-[#16221C] rounded-full flex items-center justify-center ring-2 ring-white shadow-lg">
               <span className="text-white font-bold text-sm">A</span>
             </div>
             <div className="flex-1 min-w-0">
@@ -295,7 +295,7 @@ export default function AdminSidebar() {
                     className={`
                       flex items-center gap-3 px-3 py-2.5 rounded-xl transition-all duration-200
                       ${active
-                        ? 'bg-[#163780] text-white shadow-lg shadow-[#163780]/30'
+                        ? 'bg-[#1F3A2E] text-white shadow-lg shadow-[#1F3A2E]/30'
                         : 'text-gray-600 hover:bg-gray-100 hover:text-[#262626]'
                       }
                     `}
@@ -313,7 +313,7 @@ export default function AdminSidebar() {
                       )}
                     </div>
                     {item.badge !== undefined && item.badge > 0 && (
-                      <span className={`text-xs px-2 py-0.5 rounded-full font-semibold min-w-[1.5rem] text-center ${active ? 'bg-[#163780]/20 text-[#F0F6FF]' : 'bg-red-500 text-white'
+                      <span className={`text-xs px-2 py-0.5 rounded-full font-semibold min-w-[1.5rem] text-center ${active ? 'bg-[#1F3A2E]/20 text-[#F5F2EC]' : 'bg-red-500 text-white'
                         }`}>
                         {item.badge}
                       </span>
@@ -329,7 +329,7 @@ export default function AdminSidebar() {
                   className={`
                     w-full flex items-center gap-3 px-3 py-2.5 rounded-xl transition-all duration-200
                     ${visibleMoreNavItems.some((i) => isActive(i.path))
-                      ? 'bg-[#163780] text-white shadow-lg shadow-[#163780]/30'
+                      ? 'bg-[#1F3A2E] text-white shadow-lg shadow-[#1F3A2E]/30'
                       : 'text-gray-600 hover:bg-gray-100 hover:text-[#262626]'
                     }
                   `}
@@ -367,7 +367,7 @@ export default function AdminSidebar() {
                           className={`
                             flex items-center gap-3 px-3 py-2.5 rounded-xl transition-all duration-200
                             ${active
-                              ? 'bg-[#163780] text-white shadow-lg shadow-[#163780]/30'
+                              ? 'bg-[#1F3A2E] text-white shadow-lg shadow-[#1F3A2E]/30'
                               : 'text-gray-600 hover:bg-gray-100 hover:text-[#262626]'
                             }
                           `}
@@ -480,7 +480,7 @@ export default function AdminSidebar() {
                     className={`
                       flex items-center gap-3 px-3 py-2 rounded-xl transition-all duration-200
                       ${active
-                        ? 'bg-[#163780] text-white shadow-lg shadow-[#163780]/30'
+                        ? 'bg-[#1F3A2E] text-white shadow-lg shadow-[#1F3A2E]/30'
                         : 'text-gray-600 hover:bg-gray-50'
                       }
                     `}

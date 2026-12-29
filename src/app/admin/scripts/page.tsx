@@ -272,7 +272,7 @@ function ScriptCardComponent({ script }: { script: ScriptCard }) {
                     <div className="flex items-start gap-4">
                         <div className={`w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0 ${script.danger
                             ? 'bg-red-50 text-red-600'
-                            : 'bg-[#163780]/10 text-[#163780]'
+                            : 'bg-[#1F3A2E]/10 text-[#1F3A2E]'
                             }`}>
                             <Terminal className="h-5 w-5" />
                         </div>
@@ -305,7 +305,7 @@ function ScriptCardComponent({ script }: { script: ScriptCard }) {
                                         value={params[key] || ''}
                                         onChange={(e) => setParams((prev) => ({ ...prev, [key]: e.target.value }))}
                                         disabled={isBusy || state === 'done'}
-                                        className="w-full px-3 py-2 text-sm bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent disabled:opacity-60"
+                                        className="w-full px-3 py-2 text-sm bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent disabled:opacity-60"
                                     >
                                         {options.map(opt => {
                                             const label = script.paramOptionLabels?.[key]?.[opt] ?? opt;
@@ -319,7 +319,7 @@ function ScriptCardComponent({ script }: { script: ScriptCard }) {
                                         onChange={(e) => setParams((prev) => ({ ...prev, [key]: e.target.value }))}
                                         disabled={isBusy || state === 'done'}
                                         placeholder={script.paramPlaceholders?.[key] || ''}
-                                        className="w-full px-3 py-2 text-sm bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent disabled:opacity-60"
+                                        className="w-full px-3 py-2 text-sm bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent disabled:opacity-60"
                                     />
                                 )}
                             </div>
@@ -363,7 +363,7 @@ function ScriptCardComponent({ script }: { script: ScriptCard }) {
                         <button
                             onClick={handleRun}
                             disabled={!response || response.affected === 0}
-                            className="inline-flex items-center gap-2 px-4 py-2 bg-[#163780] text-white rounded-xl hover:bg-[#0D1321] transition-colors text-sm font-medium shadow-lg shadow-[#163780]/25 disabled:opacity-50 disabled:cursor-not-allowed"
+                            className="inline-flex items-center gap-2 px-4 py-2 bg-[#1F3A2E] text-white rounded-xl hover:bg-[#16221C] transition-colors text-sm font-medium shadow-lg shadow-[#1F3A2E]/25 disabled:opacity-50 disabled:cursor-not-allowed"
                         >
                             <Play className="h-4 w-4" />
                             Run Script ({response?.affected ?? 0} products)
@@ -373,7 +373,7 @@ function ScriptCardComponent({ script }: { script: ScriptCard }) {
 
                 {/* Running spinner */}
                 {state === 'running' && (
-                    <button disabled className="inline-flex items-center gap-2 px-4 py-2 bg-[#163780] text-white rounded-xl text-sm font-medium opacity-75">
+                    <button disabled className="inline-flex items-center gap-2 px-4 py-2 bg-[#1F3A2E] text-white rounded-xl text-sm font-medium opacity-75">
                         <RefreshCw className="h-4 w-4 animate-spin" />
                         Running...
                     </button>
@@ -459,7 +459,7 @@ function ScriptCardComponent({ script }: { script: ScriptCard }) {
                                                     </span>
                                                 </td>
                                                 <td className="px-4 py-3">
-                                                    <span className="inline-block px-2 py-0.5 bg-[#163780]/10 text-[#163780] rounded text-xs font-mono">
+                                                    <span className="inline-block px-2 py-0.5 bg-[#1F3A2E]/10 text-[#1F3A2E] rounded text-xs font-mono">
                                                         {row.newSellerId}
                                                     </span>
                                                 </td>
@@ -467,7 +467,7 @@ function ScriptCardComponent({ script }: { script: ScriptCard }) {
                                         ) : 'checkoutLink' in row ? (
                                                 <>
                                                     <td className="px-4 py-3">
-                                                        <span className="inline-block px-2 py-0.5 bg-[#163780]/10 text-[#163780] rounded text-xs font-mono">
+                                                        <span className="inline-block px-2 py-0.5 bg-[#1F3A2E]/10 text-[#1F3A2E] rounded text-xs font-mono">
                                                             {row.sellerUsername}
                                                         </span>
                                                     </td>
@@ -486,7 +486,7 @@ function ScriptCardComponent({ script }: { script: ScriptCard }) {
                                                         <span className="inline-block px-2 py-0.5 bg-gray-100 text-gray-600 rounded text-xs font-mono">{row.oldFlow}</span>
                                                     </td>
                                                     <td className="px-4 py-3">
-                                                        <span className="inline-block px-2 py-0.5 bg-[#163780]/10 text-[#163780] rounded text-xs font-mono">{row.newFlow}</span>
+                                                        <span className="inline-block px-2 py-0.5 bg-[#1F3A2E]/10 text-[#1F3A2E] rounded text-xs font-mono">{row.newFlow}</span>
                                                     </td>
                                                 </>
                                             ) : (
@@ -494,7 +494,7 @@ function ScriptCardComponent({ script }: { script: ScriptCard }) {
                                                     <td className="px-4 py-3 text-gray-500 font-mono text-xs max-w-[200px] truncate" title={row.oldLink}>
                                                         {row.oldLink}
                                                     </td>
-                                                    <td className="px-4 py-3 text-[#163780] font-mono text-xs max-w-[200px] truncate" title={row.newLink}>
+                                                    <td className="px-4 py-3 text-[#1F3A2E] font-mono text-xs max-w-[200px] truncate" title={row.newLink}>
                                                         {row.newLink}
                                                     </td>
                                                 </>

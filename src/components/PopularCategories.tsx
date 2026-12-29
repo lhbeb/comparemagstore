@@ -53,17 +53,17 @@ export default function PopularCategories({ products }: PopularCategoriesProps) 
   const desktopColumns = Math.min(categories.length, 5);
 
   return (
-    <section className="bg-[#f3f4f6] py-14 md:py-20" aria-labelledby="popular-categories-title">
+    <section className="bg-[#F5F2EC] py-14 md:py-20" aria-labelledby="popular-categories-title">
       <div className="container mx-auto px-4">
         <div className="mx-auto max-w-7xl">
           <div className="mb-8 text-center md:mb-10">
             <h2
               id="popular-categories-title"
-              className="text-3xl font-bold tracking-tight text-[#163780] md:text-4xl"
+              className="text-3xl font-bold tracking-tight text-[#1F3A2E] md:text-4xl"
             >
               Shop by Category
             </h2>
-            <p className="mx-auto mt-3 max-w-2xl text-sm leading-6 text-[#3859A1]/75 md:text-base">
+            <p className="mx-auto mt-3 max-w-2xl text-sm leading-6 text-[#355B4A]/75 md:text-base">
               Explore patio and garden furniture crafted for comfort and outdoor living.
             </p>
           </div>
@@ -73,7 +73,7 @@ export default function PopularCategories({ products }: PopularCategoriesProps) 
               <Link
                 key={category.name}
                 href={category.href}
-                className="relative mx-auto w-full max-w-[290px] overflow-hidden rounded-2xl border border-[#163780]/10 bg-white shadow-[0_12px_30px_rgba(22,55,128,0.06)] transition-colors duration-200 hover:border-[#163780]/25"
+                className="relative mx-auto w-full max-w-[290px] overflow-hidden rounded-2xl border border-[#1F3A2E]/10 bg-white shadow-[0_12px_30px_rgba(31,58,46,0.06)] transition-colors duration-200 hover:border-[#1F3A2E]/25"
                 aria-label={`Shop ${category.name}`}
               >
                 <div className="relative aspect-square overflow-hidden bg-white p-3 sm:p-5">
@@ -86,7 +86,7 @@ export default function PopularCategories({ products }: PopularCategoriesProps) 
                   />
                 </div>
 
-                <div className="flex min-h-20 items-center bg-[#163780] px-4 py-4 text-[#F0F6FF] sm:px-5">
+                <div className="flex min-h-20 items-center bg-[#1F3A2E] px-4 py-4 text-[#F5F2EC] sm:px-5">
                   <div className="min-w-0">
                     <h3 className="text-sm font-bold leading-tight sm:text-base">
                       {category.name}

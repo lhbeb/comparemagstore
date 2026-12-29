@@ -224,8 +224,8 @@ function ThankYouView() {
               </div>
 
               <div className="flex items-start space-x-3">
-                <div className="w-8 h-8 bg-[#EF541B]/20 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
-                  <Package className="w-4 h-4 text-[#163780]" />
+                <div className="w-8 h-8 bg-[#B85D3B]/20 rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <Package className="w-4 h-4 text-[#1F3A2E]" />
                 </div>
                 <div className="text-left">
                   <h3 className="font-medium text-[#262626]">Shipping</h3>
@@ -259,7 +259,7 @@ function ThankYouView() {
           <div className="flex justify-center">
             <Link
               href="/"
-              className="inline-flex items-center justify-center px-6 py-3 bg-[#163780] hover:bg-[#0D1321] text-white font-medium rounded-lg transition-colors duration-200"
+              className="inline-flex items-center justify-center px-6 py-3 bg-[#1F3A2E] hover:bg-[#16221C] text-white font-medium rounded-lg transition-colors duration-200"
             >
               <ArrowLeft className="w-4 h-4 mr-2" />
               Continue Shopping

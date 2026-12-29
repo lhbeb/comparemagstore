@@ -9,9 +9,9 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        primary: '#163780', // Blue - main brand color
-        secondary: '#0D1321', // Darker blue
-        accent: '#163780', // Blue accent
+        primary: '#1F3A2E', // Blue - main brand color
+        secondary: '#16221C', // Darker blue
+        accent: '#1F3A2E', // Blue accent
         text: '#262626', // Dark gray text (softer than black)
         'text-gray': '#666666', // Gray text
         'bg-light': '#f5f5f5', // Light gray background

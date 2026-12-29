@@ -106,7 +106,7 @@ export default function SellerReviews({
                     {[...Array(5)].map((_, i) => (
                       <Star
                         key={i}
-                        className={`h-5 w-5 ${i < Math.floor(averageRating) ? 'text-[#163780] fill-[#163780]' : 'text-gray-300'}`}
+                        className={`h-5 w-5 ${i < Math.floor(averageRating) ? 'text-[#1F3A2E] fill-[#1F3A2E]' : 'text-gray-300'}`}
                       />
                     ))}
                   </div>
@@ -122,7 +122,7 @@ export default function SellerReviews({
                   <span className="text-sm text-gray-600 w-8">{rating}★</span>
                   <div className="flex-grow bg-gray-200 rounded-full h-2">
                     <div
-                      className="bg-[#163780] rounded-full h-2 transition-all duration-500"
+                      className="bg-[#1F3A2E] rounded-full h-2 transition-all duration-500"
                       style={{ width: `${percentage}%` }}
                     />
                   </div>
@@ -143,7 +143,7 @@ export default function SellerReviews({
               <select
                 value={sortBy}
                 onChange={e => setSortBy(e.target.value)}
-                className="appearance-none bg-white border border-gray-300 rounded-lg px-4 py-2 pr-8 text-gray-700 focus:outline-none focus:ring-2 focus:ring-[#163780] focus:border-transparent"
+                className="appearance-none bg-white border border-gray-300 rounded-lg px-4 py-2 pr-8 text-gray-700 focus:outline-none focus:ring-2 focus:ring-[#1F3A2E] focus:border-transparent"
               >
                 <option value="recent">Most Recent</option>
                 <option value="helpful">Most Helpful</option>
@@ -185,7 +185,7 @@ export default function SellerReviews({
                       <h3 className="font-medium text-[#262626] flex items-center gap-2 flex-wrap sm:flex-nowrap">
                         {review.author}
                         {review.verified && (
-                          <span className="flex items-center text-[#163780] text-sm">
+                          <span className="flex items-center text-[#1F3A2E] text-sm">
                             <CheckCircle2 className="h-4 w-4 mr-1" />
                             Verified Purchase
                           </span>
@@ -204,7 +204,7 @@ export default function SellerReviews({
                   {/* Product attribution */}
                   {review.productTitle && (
                     <div
-                      className="inline-block text-xs text-[#163780]/70 hover:text-[#163780] hover:underline mb-2 cursor-pointer group"
+                      className="inline-block text-xs text-[#1F3A2E]/70 hover:text-[#1F3A2E] hover:underline mb-2 cursor-pointer group"
                       onClick={(e) => e.preventDefault()}
                     >
                       {review.productTitle}
@@ -216,7 +216,7 @@ export default function SellerReviews({
                     {[...Array(5)].map((_, i) => (
                       <Star
                         key={i}
-                        className={`h-4 w-4 ${i < review.rating ? 'text-[#163780] fill-[#163780]' : 'text-gray-300'}`}
+                        className={`h-4 w-4 ${i < review.rating ? 'text-[#1F3A2E] fill-[#1F3A2E]' : 'text-gray-300'}`}
                       />
                     ))}
                   </div>
@@ -232,7 +232,7 @@ export default function SellerReviews({
                           <button
                             key={imgIndex}
                             onClick={() => setSelectedImage(image)}
-                            className="relative group overflow-hidden rounded-lg border border-gray-200 hover:border-[#163780] transition-colors duration-200"
+                            className="relative group overflow-hidden rounded-lg border border-gray-200 hover:border-[#1F3A2E] transition-colors duration-200"
                           >
                             <Image
                               src={image}
