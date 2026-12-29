@@ -13,60 +13,71 @@ export const CATALOG_NAVIGATION: readonly CategoryNavItem[] = [
     label: 'All Products',
     href: '/search',
     categoryKey: 'all-products',
-    description: 'Browse all currently listed CompareMag products.',
+    description: 'Browse all currently listed CompareMag outdoor furniture and accessories.',
     terms: /.*/,
   },
   {
-    label: 'Espresso Machines',
-    href: '/espresso-machines',
-    categoryKey: 'espresso-machines',
-    description: 'Shop espresso machines for shots, cappuccinos, and barista-style drinks.',
-    terms: /espresso|cappuccino|barista/,
+    label: 'Sectional Sofas',
+    href: '/search?category=sectional-sofas',
+    categoryKey: 'sectional-sofas',
+    description: 'Shop modular and weather-resistant sectional sofas built for patio lounging.',
+    terms: /sectional|sofa|couch|loveseat|conversation set|seating set/,
   },
   {
-    label: 'Automatic Coffee Machines',
-    href: '/search?category=automatic-coffee-machines',
-    categoryKey: 'automatic-coffee-machines',
-    description: 'Find one-touch and bean-to-cup machines for effortless daily coffee.',
-    terms: /automatic|bean[\s-]?to[\s-]?cup|super[\s-]?automatic|one[\s-]?touch|autobarista|magnifica|jura/,
+    label: 'Dining Sets',
+    href: '/search?category=dining-sets',
+    categoryKey: 'dining-sets',
+    description: 'Explore outdoor dining tables, bistro sets, and patio dining ensembles.',
+    terms: /dining|bistro|bar set|table set|dining chair|dining table/,
   },
   {
-    label: 'Coffee Makers & Brewers',
-    href: '/coffee-makers',
-    categoryKey: 'coffee-makers-and-brewers',
-    description: 'Explore pod, drip, cold-brew, and specialty coffee makers.',
-    terms: /coffee maker|coffee machine|coffee brewer|k[\s-]?cup|brew|pod/,
+    label: 'Lounge Chairs',
+    href: '/search?category=lounge-chairs',
+    categoryKey: 'lounge-chairs',
+    description: 'Find durable chaise lounges, Adirondack chairs, and outdoor seating.',
+    terms: /lounge|chaise|adirondack|armchair|club chair|rocker|glider|hammock|chair/,
   },
   {
-    label: 'Specialty & Frozen Drinks',
-    href: '/search?category=specialty-frozen-drinks',
-    categoryKey: 'specialty-frozen-drinks',
-    description: 'Discover cold-brew, milk-frothing, and frozen-drink machines.',
-    terms: /cold brew|froth|milk|slushi|frozen drink|creami/,
+    label: 'Fire Pit Tables',
+    href: '/search?category=fire-pit-tables',
+    categoryKey: 'fire-pit-tables',
+    description: 'Discover fire pit tables and outdoor heating centerpieces for cool evenings.',
+    terms: /fire[\s-]?pit|fire[\s-]?table|hearth|propane|heater|chiminea/,
+  },
+  {
+    label: 'Umbrellas',
+    href: '/search?category=umbrellas',
+    categoryKey: 'umbrellas',
+    description: 'Browse cantilever umbrellas, patio parasols, and shade canopies.',
+    terms: /umbrella|parasol|cantilever|canopy|gazebo|pergola|shade/,
+  },
+  {
+    label: 'Outdoor Accessories',
+    href: '/search?category=outdoor-accessories',
+    categoryKey: 'outdoor-accessories',
+    description: 'Complete your space with cushions, covers, planters, rugs, and side tables.',
+    terms: /accessor|cushion|pillow|cover|planter|rug|lantern|ottoman|side table|coffee table|lighting|storage|deck box/,
   },
 ] as const;
 
 export const POPULAR_CATEGORY_NAMES = CATALOG_NAVIGATION.slice(1).map((item) => item.label);
 
-const COFFEE_CATALOG_TERMS = /coffee|espresso|cappuccino|barista|grinder|brew|bean[\s-]?to[\s-]?cup|froth|slushi|frozen drink|k[\s-]?cup|keurig|jura|gaggia|breville|del.?longhi|ninja|lavazza|philips|hamilton beach|bella/;
+const OUTDOOR_CATALOG_TERMS = /patio|outdoor|garden|backyard|deck|porch|terrace|sectional|sofa|loveseat|dining|bistro|lounge|chaise|adirondack|fire[\s-]?pit|fire[\s-]?table|umbrella|parasol|cantilever|canopy|gazebo|pergola|cushion|cover|planter|ottoman|wicker|rattan|teak|acacia|furniture/;
 
-/** Public CompareMag catalog guard: only coffee and beverage equipment is in scope. */
-export function isCompareMagCoffeeProduct(product: Pick<Product, 'title' | 'brand' | 'category' | 'slug'>): boolean {
+/** Public CompareMag catalog guard: outdoor furniture, shade, fire pits, and accessories. */
+export function isCompareMagOutdoorProduct(product: Pick<Product, 'title' | 'brand' | 'category' | 'slug'>): boolean {
   const searchable = [product.title, product.brand, product.category, product.slug]
     .filter(Boolean)
     .join(' ')
     .toLowerCase();
-  return COFFEE_CATALOG_TERMS.test(searchable);
+  return OUTDOOR_CATALOG_TERMS.test(searchable);
 }
 
-export function productMatchesCategory(product: Product, category: CategoryNavItem): boolean {
-  if (product.published === false || product.inStock === false || !isCompareMagCoffeeProduct(product)) return false;
+/** @deprecated Alias kept for callers migrating from legacy catalog helper name. */
+export const isCompareMagCoffeeProduct = isCompareMagOutdoorProduct;
 
-  if (category.categoryKey === 'coffee-and-espresso' || category.categoryKey === 'espresso-machines') {
-    const title = product.title.toLowerCase();
-    return /coffee|espresso|barista|grinder|brew|bean[\s-]?to[\s-]?cup/.test(title) &&
-      !/creami|slushi|ice cream|frozen drink/.test(title);
-  }
+export function productMatchesCategory(product: Product, category: CategoryNavItem): boolean {
+  if (product.published === false || product.inStock === false || !isCompareMagOutdoorProduct(product)) return false;
 
   const searchable = [
     product.title,
@@ -79,7 +90,7 @@ export function productMatchesCategory(product: Product, category: CategoryNavIt
 
 export function filterProductsByCategory(products: Product[], categoryOrQuery: string): Product[] {
   const query = categoryOrQuery.trim().toLowerCase().replace(/[-_]+/g, ' ');
-  const availableProducts = products.filter((product) => product.published !== false && isCompareMagCoffeeProduct(product));
+  const availableProducts = products.filter((product) => product.published !== false && isCompareMagOutdoorProduct(product));
   if (!query || query === 'all' || query === 'all products') return availableProducts;
 
   const category = CATALOG_NAVIGATION.find(

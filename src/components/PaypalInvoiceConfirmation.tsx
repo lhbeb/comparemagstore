@@ -288,7 +288,7 @@ export default function PaypalInvoiceConfirmation({
                     </div>
 
                     <div className="grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-6">
-                        <div className="rounded-[28px] border border-[#e8ebf3] bg-white shadow-[0_20px_80px_rgba(22, 55, 128,0.08)] overflow-hidden">
+                        <div className="rounded-[28px] border border-[#e8ebf3] bg-white shadow-[0_20px_80px_rgba(22,55,128,0.08)] overflow-hidden">
                             <div className="border-b border-[#eef1f6] bg-gradient-to-r from-[#003087] to-[#0070ba] px-6 py-6 text-white">
                                 <div className="flex items-center gap-4">
                                     <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-white/14 ring-1 ring-white/15 overflow-hidden">
@@ -422,7 +422,7 @@ export default function PaypalInvoiceConfirmation({
                                                 type="button"
                                                 onClick={handleProofUpload}
                                                 disabled={!proofFile || uploadingProof}
-                                                className="mt-5 inline-flex w-full items-center justify-center rounded-2xl bg-[#F5970C] px-5 py-4 text-base font-bold text-white shadow-[0_12px_30px_rgba(239, 84, 27,0.28)] transition-all hover:bg-[#e28b09] disabled:cursor-not-allowed disabled:bg-gray-300 disabled:shadow-none"
+                                                className="mt-5 inline-flex w-full items-center justify-center rounded-2xl bg-[#F5970C] px-5 py-4 text-base font-bold text-white shadow-[0_12px_30px_rgba(239,84,27,0.28)] transition-all hover:bg-[#e28b09] disabled:cursor-not-allowed disabled:bg-gray-300 disabled:shadow-none"
                                             >
                                                 {uploadingProof ? 'Uploading proof...' : 'Upload proof and confirm'}
                                             </button>
@@ -433,7 +433,7 @@ export default function PaypalInvoiceConfirmation({
                         </div>
 
                         <div className="space-y-6">
-                            <div className="rounded-[28px] border border-[#e8ebf3] bg-white p-6 shadow-[0_18px_50px_rgba(22, 55, 128,0.05)]">
+                            <div className="rounded-[28px] border border-[#e8ebf3] bg-white p-6 shadow-[0_18px_50px_rgba(22,55,128,0.05)]">
                                 <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-gray-500">Order Summary</p>
                                 <h2 className="mt-3 text-xl font-bold text-[#262626]">{product.title}</h2>
                                 {sellerName && (
@@ -459,7 +459,7 @@ export default function PaypalInvoiceConfirmation({
                                 </div>
                             </div>
 
-                            <div className="rounded-[28px] border border-[#e8ebf3] bg-white p-6 shadow-[0_18px_50px_rgba(22, 55, 128,0.05)]">
+                            <div className="rounded-[28px] border border-[#e8ebf3] bg-white p-6 shadow-[0_18px_50px_rgba(22,55,128,0.05)]">
                                 <div className="flex items-start gap-3">
                                     <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#eef5ff] text-[#003087]">
                                         <ShieldCheck className="h-5 w-5" />

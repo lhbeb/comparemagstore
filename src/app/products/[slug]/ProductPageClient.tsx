@@ -1086,7 +1086,7 @@ export default function ProductPageClient({
           <div className="mt-16 w-full">
             <section className="rounded-[24px] border border-[#DCE5F5] bg-white">
               <div className="border-b border-[#E8EEF8] px-6 py-6 sm:px-8">
-                <h2 className="text-2xl font-semibold text-[#262626]">Coffee Machine FAQs</h2>
+                <h2 className="text-2xl font-semibold text-[#262626]">Outdoor Furniture FAQs</h2>
                 <p className="mt-2 max-w-2xl text-sm leading-7 text-[#5B6785]">
                   Answers about machine details, included accessories, ordering, delivery, returns, and support.
                 </p>

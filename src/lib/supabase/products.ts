@@ -5,7 +5,7 @@ import { FEATURED_PRODUCT_LIMIT } from '@/config/products';
 import type { Review } from '@/types/product';
 import { toCompareMagProductImageUrl } from '@/lib/productImageUrls';
 import { isLocalTestMode, localTestProductRow, LOCAL_TEST_PRODUCT_SLUG } from '@/lib/localTest';
-import { isCompareMagCoffeeProduct } from '@/config/categories';
+import { isCompareMagOutdoorProduct } from '@/config/categories';
 
 const BLOCKED_REVIEW_ID = '65ad323d-1f6d-48c7-935c-797f57429ef4';
 const BLOCKED_REVIEW_SOURCE = 'comparemag-seed-review';
@@ -147,7 +147,7 @@ export async function getProducts(includeDrafts: boolean = false): Promise<Produ
     if (!includeDrafts) {
       // Only return published products (published !== false)
       // Products without meta.published are considered published (backward compatibility)
-      return products.filter(p => p.published !== false && isCompareMagCoffeeProduct(p));
+      return products.filter(p => p.published !== false && isCompareMagOutdoorProduct(p));
     }
 
     return products;
@@ -191,7 +191,7 @@ export async function getProductBySlug(slug: string, includeDrafts: boolean = fa
     const product = transformProduct(data);
 
     // Filter out drafts unless explicitly requested (for admin views)
-    if (!includeDrafts && (product.published === false || !isCompareMagCoffeeProduct(product))) {
+    if (!includeDrafts && (product.published === false || !isCompareMagOutdoorProduct(product))) {
       return null; // Don't return draft products to public
     }
 
@@ -222,7 +222,7 @@ export async function getProductsByCategory(category: string): Promise<Product[]
     const products = (data || []).map(transformProduct);
 
     // Filter out drafts - only return published products
-    return products.filter(p => p.published !== false && isCompareMagCoffeeProduct(p));
+    return products.filter(p => p.published !== false && isCompareMagOutdoorProduct(p));
   } catch (error) {
     console.error('Error loading products by category:', error);
     return [];
@@ -273,7 +273,7 @@ export async function getRecommendedProducts(
 
     const rankedProducts = (data || [])
       .map(transformProduct)
-      .filter(product => product.published !== false && isCompareMagCoffeeProduct(product))
+      .filter(product => product.published !== false && isCompareMagOutdoorProduct(product))
       .sort((a, b) => {
         const score = (product: Product) => {
           const sameCategory = Boolean(category && product.category === category);
@@ -355,7 +355,7 @@ export async function getProductsByCollection(collection: string): Promise<Produ
     const products = (data || []).map(transformProduct);
     
     // Filter out drafts - only return published products
-    return products.filter(p => p.published !== false && isCompareMagCoffeeProduct(p));
+    return products.filter(p => p.published !== false && isCompareMagOutdoorProduct(p));
   } catch (error) {
     console.error('Error loading products by collection:', error);
     return [];
@@ -387,7 +387,7 @@ export async function searchProducts(query: string): Promise<Product[]> {
     const products = (data || []).map(transformProduct);
 
     // Filter out drafts - only return published products
-    return products.filter(p => p.published !== false && isCompareMagCoffeeProduct(p));
+    return products.filter(p => p.published !== false && isCompareMagOutdoorProduct(p));
   } catch (error) {
     console.error('Error searching products:', error);
     return [];
@@ -415,7 +415,7 @@ export async function getFeaturedProducts(): Promise<Product[]> {
     const products = (data || []).map(transformProduct);
 
     // Filter out drafts - only return published products
-    return products.filter(p => p.published !== false && isCompareMagCoffeeProduct(p));
+    return products.filter(p => p.published !== false && isCompareMagOutdoorProduct(p));
   } catch (error) {
     console.error('Error loading featured products:', error);
     return [];

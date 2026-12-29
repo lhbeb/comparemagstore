@@ -70,37 +70,37 @@ export default function Hero({ products = [] }: HeroProps) {
     (product) => product.images?.[0] && product.slug && product.published !== false && product.inStock !== false,
   );
   const searchText = (product: Product) => product.title.toLowerCase();
-  const isCoffeeProduct = (product: Product) =>
-    /coffee|espresso|barista|grinder|brew|bean[\s-]?to[\s-]?cup|cappuccino|froth|slushi|frozen drink|creami|keurig|jura|breville|gaggia|ninja/.test(searchText(product));
+  const isOutdoorProduct = (product: Product) =>
+    /patio|outdoor|garden|deck|porch|sectional|sofa|loveseat|dining|bistro|lounge|chaise|adirondack|fire[\s-]?pit|fire[\s-]?table|umbrella|parasol|canopy|gazebo|pergola|cushion|cover|planter|ottoman|wicker|rattan|teak|acacia|furniture/.test(searchText(product));
 
   const categories: HeroCategory[] = [
     {
-      label: 'Espresso Machines',
-      title: 'Dial in café-style espresso at home',
-      cta: 'Shop Espresso',
-      href: '/espresso-machines',
-      matches: (product) => isCoffeeProduct(product) && /espresso|cappuccino|barista/.test(searchText(product)),
+      label: 'Sectional Sofas',
+      title: 'Stylish, weather-resistant outdoor living',
+      cta: 'Shop Sectionals',
+      href: '/search?category=sectional-sofas',
+      matches: (product) => isOutdoorProduct(product) && /sectional|sofa|couch|loveseat|conversation set/.test(searchText(product)),
     },
     {
-      label: 'Automatic Coffee Machines',
-      title: 'One-touch coffee, freshly brewed',
-      cta: 'Shop Automatic',
-      href: '/search?category=automatic-coffee-machines',
-      matches: (product) => isCoffeeProduct(product) && /automatic|bean[\s-]?to[\s-]?cup|super[\s-]?automatic|one[\s-]?touch|magnifica|jura/.test(searchText(product)),
+      label: 'Dining Sets',
+      title: 'Gather outdoors around lasting craftsmanship',
+      cta: 'Shop Dining Sets',
+      href: '/search?category=dining-sets',
+      matches: (product) => isOutdoorProduct(product) && /dining|bistro|bar set|table set/.test(searchText(product)),
     },
     {
-      label: 'Coffee Makers & Brewers',
-      title: 'Find your everyday brewing rhythm',
-      cta: 'Shop Brewers',
-      href: '/coffee-makers',
-      matches: (product) => isCoffeeProduct(product) && /coffee maker|coffee machine|coffee brewer|k[\s-]?cup|brew|pod/.test(searchText(product)),
+      label: 'Lounge Chairs',
+      title: 'Built for comfort in every backyard',
+      cta: 'Shop Lounge Chairs',
+      href: '/search?category=lounge-chairs',
+      matches: (product) => isOutdoorProduct(product) && /lounge|chaise|adirondack|rocker|glider|chair/.test(searchText(product)),
     },
     {
-      label: 'Specialty & Frozen Drinks',
-      title: 'Make cold brew, froth, and frozen favorites',
-      cta: 'Shop Specialty',
-      href: '/search?category=specialty-frozen-drinks',
-      matches: (product) => isCoffeeProduct(product) && /cold brew|froth|milk|slushi|frozen drink|creami/.test(searchText(product)),
+      label: 'Fire Pit Tables',
+      title: 'Warm up cool evenings on the patio',
+      cta: 'Shop Fire Pits',
+      href: '/search?category=fire-pit-tables',
+      matches: (product) => isOutdoorProduct(product) && /fire[\s-]?pit|fire[\s-]?table|hearth|heater/.test(searchText(product)),
     },
   ];
 
@@ -117,8 +117,8 @@ export default function Hero({ products = [] }: HeroProps) {
   if (categoryTiles.length === 0 && remainingProduct) {
     categoryTiles.push({
       category: {
-        label: 'Home & Living',
-        title: 'Thoughtful finds for everyday life',
+        label: 'Patio & Garden',
+        title: 'Thoughtful outdoor furniture for everyday living',
         cta: 'Shop All Products',
         href: '/search',
         matches: () => true,

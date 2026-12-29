@@ -100,7 +100,7 @@ const SearchBar: React.FC<SearchBarProps> = ({ open, onClose }) => {
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search coffee machines and equipment..."
+              placeholder="Search patio furniture, sofas, dining sets..."
               className="bg-transparent outline-none border-0 flex-1 min-w-0 text-[#262626] placeholder-gray-400 text-lg"
               autoFocus={open}
               onKeyDown={handleKeyDown}
@@ -141,7 +141,7 @@ const SearchBar: React.FC<SearchBarProps> = ({ open, onClose }) => {
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search coffee machines and equipment..."
+              placeholder="Search patio furniture, sofas, dining sets..."
               className="bg-transparent outline-none border-0 flex-1 min-w-0 text-[#262626] placeholder-gray-400 text-lg"
               autoFocus={open}
               onKeyDown={handleKeyDown}

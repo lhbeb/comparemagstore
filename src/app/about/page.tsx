@@ -17,12 +17,13 @@ import {
   Phone,
   Mail,
   Clock,
+  Leaf,
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'About CompareMag | Coffee Machine Retailer',
+  title: 'About CompareMag | Patio & Outdoor Furniture',
   description:
-    'Learn about CompareMag, a US-based coffee-machine retailer offering espresso machines, automatic brewers, coffee makers, grinders, and barista equipment.',
+    'CompareMag is an outdoor furniture brand specializing in premium patio and garden furniture, including sectional sofas, dining sets, lounge chairs, fire pit tables, umbrellas, and outdoor accessories.',
 };
 
 export default function AboutPage() {
@@ -35,7 +36,7 @@ export default function AboutPage() {
         'url': 'https://comparemag.com/about',
         'name': 'About CompareMag',
         'description':
-          'CompareMag is a US-based coffee-machine retailer offering espresso machines, automatic brewers, coffee makers, grinders, and barista equipment.',
+          'CompareMag is an outdoor furniture brand specializing in premium patio and garden furniture, including sectional sofas, dining sets, lounge chairs, fire pit tables, umbrellas, and outdoor accessories.',
         'mainEntity': {
           '@id': 'https://comparemag.com/#organization',
         },
@@ -46,7 +47,7 @@ export default function AboutPage() {
         'name': 'CompareMag',
         'url': 'https://comparemag.com',
         'description':
-          'CompareMag is an online retailer focused on coffee machines, espresso equipment, grinders, and the tools that make better brewing easier at home.',
+          'CompareMag is an outdoor furniture brand specializing in stylish, durable, and weather-resistant patio and garden furniture that combines comfort, sustainability, and competitive pricing.',
         'email': 'contact@comparemag.com',
         'telephone': ['+17863025205'],
         'address': {
@@ -79,11 +80,11 @@ export default function AboutPage() {
       <AboutNotifier />
 
       {/* Hero Section */}
-      <div className="bg-gradient-to-r from-[#163780] to-[#163780] text-[#F0F6FF] py-16">
+      <div className="bg-gradient-to-r from-[#163780] to-[#0D1321] text-[#F0F6FF] py-16">
         <div className="container mx-auto px-4 max-w-4xl text-center">
           <h1 className="text-5xl font-bold mb-6">About CompareMag</h1>
           <p className="text-xl text-[#F0F6FF]/85 leading-relaxed max-w-3xl mx-auto">
-            CompareMag is a US-based coffee-machine retailer helping people find the right equipment for better coffee at home.
+            CompareMag is an outdoor furniture brand specializing in premium patio and garden furniture—combining comfort, sustainability, and competitive pricing to enhance outdoor living spaces.
           </p>
         </div>
       </div>
@@ -95,16 +96,16 @@ export default function AboutPage() {
           <div className="grid gap-8 md:grid-cols-[220px_minmax(0,1fr)] md:items-start">
             <div>
               <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-[#163780] text-white">
-                <Package className="h-6 w-6" />
+                <Leaf className="h-6 w-6" />
               </div>
               <h2 className="mt-4 text-2xl font-bold text-[#262626]">Who We Are</h2>
             </div>
             <div className="space-y-4 text-base leading-7 text-gray-700">
               <p>
-                We focus on coffee and espresso equipment: automatic bean-to-cup systems, semi-automatic espresso machines, drip and pod brewers, grinders, and barista accessories. Our selection changes as models become available, so each product page is the best place to check current specifications, condition, pricing, and included accessories.
+                We specialize in stylish, durable, and weather-resistant patio and garden furniture: sectional sofas, dining sets, lounge chairs, fire pit tables, umbrellas, and outdoor accessories. Every collection is curated to stand up to everyday outdoor life while delivering comfort and lasting design.
               </p>
               <p>
-                CompareMag is based in Gilbert, Arizona. For questions about a product, an order, or our policies, contact our team using the details and published support hours below.
+                CompareMag focuses on balancing quality materials, thoughtful sustainability, and competitive pricing. For questions about a piece, an order, or our policies, contact our team using the details and published support hours below.
               </p>
             </div>
           </div>
@@ -119,14 +120,16 @@ export default function AboutPage() {
             <h2 className="text-3xl font-bold text-[#262626]">What We Offer</h2>
           </div>
           <p className="text-gray-700 mb-8 text-lg">
-            Explore a focused selection of coffee equipment for different brewing styles, skill levels, and daily routines. Product availability and specifications are shown on each listing.
+            Explore outdoor furniture and accessories designed for patios, decks, gardens, and backyards of every size. Availability and exact specifications are shown on each listing.
           </p>
           <div className="grid md:grid-cols-2 gap-4">
             {[
-              { title: 'Espresso Machines', desc: 'Compare manual, semi-automatic, and automatic machines for espresso, cappuccino, and milk-based drinks.' },
-              { title: 'Automatic Coffee Systems', desc: 'Find bean-to-cup and one-touch machines that grind, brew, and froth with less effort.' },
-              { title: 'Coffee Makers & Brewers', desc: 'Explore drip, pod, cold-brew, and specialty brewers for everyday coffee routines.' },
-              { title: 'Grinders & Barista Gear', desc: 'Build a more complete setup with grinders, frothers, filters, and useful brewing accessories.' },
+              { title: 'Sectional Sofas', desc: 'Modular and deep-seating outdoor sectionals crafted for comfort and weather resistance.' },
+              { title: 'Dining Sets', desc: 'Durable patio dining tables and chairs built for everyday meals and outdoor entertaining.' },
+              { title: 'Lounge Chairs', desc: 'Relax in ergonomic chaise lounges, Adirondack chairs, and stylish patio seating.' },
+              { title: 'Fire Pit Tables', desc: 'Warm, durable outdoor centerpieces that extend backyard gatherings into cool evenings.' },
+              { title: 'Umbrellas & Shade', desc: 'Cantilever umbrellas and patio parasols designed to provide reliable sun protection.' },
+              { title: 'Outdoor Accessories', desc: 'Complete your setup with weather-resistant cushions, covers, planters, rugs, and side tables.' },
             ].map(({ title, desc }) => (
               <div key={title} className="bg-[#F0F6FF] rounded-xl p-6 border border-[#163780]/10">
                 <div className="flex items-center gap-3 mb-2">
@@ -140,16 +143,16 @@ export default function AboutPage() {
         </div>
 
         {/* Our Mission */}
-        <div className="bg-gradient-to-r from-[#163780] to-[#163780] rounded-2xl shadow-lg p-10 mb-12 text-[#F0F6FF] text-center">
-          <div className="inline-flex items-center justify-center w-16 h-16 bg-[#EF541B]/15 rounded-full mb-6">
-            <Target className="h-8 w-8" />
+        <div className="bg-gradient-to-r from-[#163780] to-[#0D1321] rounded-2xl shadow-lg p-10 mb-12 text-[#F0F6FF] text-center">
+          <div className="inline-flex items-center justify-center w-16 h-16 bg-[#EF541B]/20 rounded-full mb-6">
+            <Target className="h-8 w-8 text-[#EF541B]" />
           </div>
           <h2 className="text-3xl font-bold mb-4">Our Mission</h2>
           <p className="text-xl text-[#F0F6FF]/85 mb-4">
-            To make it easier to choose dependable coffee equipment that fits the way you brew.
+            To enhance outdoor living spaces with stylish, durable, and weather-resistant furniture at competitive prices.
           </p>
           <p className="text-lg text-[#F0F6FF]/85">
-            We aim to make machine specifications, included accessories, ordering details, and store policies straightforward to find before you buy.
+            We make dimensions, material details, included components, and store policies straightforward to review before you order.
           </p>
         </div>
 
@@ -165,10 +168,10 @@ export default function AboutPage() {
           <div className="grid md:grid-cols-2 gap-6">
             <div className="bg-[#F0F6FF] rounded-xl p-6 border border-[#163780]/10">
               <div className="flex items-center gap-3 mb-3">
-                <Package className="h-6 w-6 text-[#163780]" />
-                <h3 className="text-xl font-bold text-[#262626]">A Useful Range</h3>
+                <Leaf className="h-6 w-6 text-[#163780]" />
+                <h3 className="text-xl font-bold text-[#262626]">Built for Outdoor Life</h3>
               </div>
-              <p className="text-gray-700">We keep the catalog focused on coffee machines and brewing equipment, with availability changing as models sell through.</p>
+              <p className="text-gray-700">We focus on durable, weather-resistant patio and garden furniture crafted for comfort and sustainability.</p>
             </div>
 
             <div className="bg-[#F0F6FF] rounded-xl p-6 border border-[#163780]/10">
@@ -176,7 +179,7 @@ export default function AboutPage() {
                 <Eye className="h-6 w-6 text-[#163780]" />
                 <h3 className="text-xl font-bold text-[#262626]">Transparent Listings</h3>
               </div>
-              <p className="text-gray-700">Review each listing for brewing features, condition, dimensions, compatibility notes, and included components.</p>
+              <p className="text-gray-700">Review each listing for dimensions, materials, finish notes, seating capacity, and included accessories.</p>
             </div>
 
             <div className="bg-[#F0F6FF] rounded-xl p-6 border border-[#163780]/10">
@@ -192,7 +195,7 @@ export default function AboutPage() {
                 <Headphones className="h-6 w-6 text-[#163780]" />
                 <h3 className="text-xl font-bold text-[#262626]">Customer Support</h3>
               </div>
-              <p className="text-gray-700">Contact our team by email or phone during the published business hours for help with products and orders.</p>
+              <p className="text-gray-700">Contact our team by email or phone during published business hours for help with products and orders.</p>
             </div>
 
             <div className="bg-[#F0F6FF] rounded-xl p-6 border border-[#163780]/10 md:col-span-2">
@@ -216,10 +219,10 @@ export default function AboutPage() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
             {[
-              { icon: Shield, label: 'Integrity' },
-              { icon: Award, label: 'Quality' },
-              { icon: Users, label: 'Customer Trust' },
-              { icon: Zap, label: 'Continuous Improvement' },
+              { icon: Shield, label: 'Durability' },
+              { icon: Leaf, label: 'Sustainability' },
+              { icon: Users, label: 'Customer Comfort' },
+              { icon: Zap, label: 'Fair Pricing' },
             ].map(({ icon: Icon, label }) => (
               <div key={label} className="bg-[#F0F6FF] rounded-xl p-6 text-center border border-[#163780]/10">
                 <div className="mx-auto mb-3 flex h-16 w-16 items-center justify-center rounded-full bg-[#EF541B]">
@@ -232,10 +235,10 @@ export default function AboutPage() {
         </div>
 
         {/* Catalog note */}
-        <div className="bg-gradient-to-r from-[#163780] to-[#163780] rounded-2xl shadow-lg p-10 mb-12 text-[#F0F6FF]">
-          <h3 className="text-3xl font-bold mb-4 text-center">A Focused Catalog of Coffee Equipment</h3>
+        <div className="bg-gradient-to-r from-[#163780] to-[#0D1321] rounded-2xl shadow-lg p-10 mb-12 text-[#F0F6FF]">
+          <h3 className="text-3xl font-bold mb-4 text-center">Designed for Lasting Outdoor Living</h3>
           <p className="mx-auto max-w-3xl text-center text-lg leading-8 text-[#F0F6FF]/85">
-            Browse current coffee machines, espresso systems, brewers, grinders, and barista accessories. Features, condition, included items, and availability can vary, so please review the individual listing before ordering.
+            Browse sectional sofas, dining sets, lounge chairs, fire pit tables, umbrellas, and outdoor accessories. Materials, dimensions, included items, and availability can vary, so please review the individual listing before ordering.
           </p>
         </div>
 

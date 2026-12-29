@@ -11,7 +11,7 @@ import { formatCompareMagGmcId } from '@/lib/conditions';
 import { isGmcFeedEligibleProduct } from '@/lib/gmc';
 import { enrichGmcDescription, hasGmcDescriptionProvenanceLeak, toGmcPlainText } from '@/lib/gmc-description';
 import { deriveGmcAttributes } from '@/lib/gmc-attributes';
-import { isCompareMagCoffeeProduct } from '@/config/categories';
+import { isCompareMagOutdoorProduct } from '@/config/categories';
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!;
 const supabaseServiceKey = process.env.SUPABASE_SERVICE_ROLE_KEY!;
@@ -39,11 +39,11 @@ interface Product {
   meta?: Record<string, unknown> | null;
 }
 
-function isSafeEligibleCoffeeProduct(product: Product): boolean {
+function isSafeEligibleOutdoorProduct(product: Product): boolean {
   if (product.meta?.published === false) return false;
   const currency = String((product.meta?.currency as string | undefined) || 'USD').toUpperCase();
   if (currency !== 'USD') return false;
-  if (!isCompareMagCoffeeProduct(product)) return false;
+  if (!isCompareMagOutdoorProduct(product)) return false;
   if (!isGmcFeedEligibleProduct({ ...product, currency })) return false;
   const unsafeDescription = hasGmcDescriptionProvenanceLeak(enrichGmcDescription(product));
   const unsafeImagePath = Array.isArray(product.images) && product.images.some((image) =>
@@ -146,11 +146,11 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const eligibleProducts = (products || []).filter(isSafeEligibleCoffeeProduct);
+    const eligibleProducts = (products || []).filter(isSafeEligibleOutdoorProduct);
 
     if (eligibleProducts.length === 0) {
       return NextResponse.json(
-        { message: 'No GMC-eligible coffee products found', count: 0, products: [] },
+        { message: 'No GMC-eligible outdoor furniture products found', count: 0, products: [] },
         { status: 200 }
       );
     }
@@ -200,11 +200,11 @@ export async function GET(request: NextRequest) {
       );
     }
 
-    const eligibleProducts = (products || []).filter(isSafeEligibleCoffeeProduct);
+    const eligibleProducts = (products || []).filter(isSafeEligibleOutdoorProduct);
 
     if (eligibleProducts.length === 0) {
       return NextResponse.json(
-        { message: 'No GMC-eligible coffee products found', count: 0, products: [] },
+        { message: 'No GMC-eligible outdoor furniture products found', count: 0, products: [] },
         { status: 200 }
       );
     }

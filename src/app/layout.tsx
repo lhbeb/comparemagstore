@@ -21,9 +21,9 @@ import FixedSocialRail from "@/components/FixedSocialRail";
 import { isLocalTestMode } from "@/lib/localTest";
 
 export const metadata: Metadata = {
-  title: "CompareMag | Coffee Machines & Brewing Equipment",
-  description: "Shop coffee machines, espresso makers, brewers, and specialty drink equipment at CompareMag. Review product details and availability online.",
-  keywords: "CompareMag, coffee machines, espresso machines, coffee makers, brewers, coffee equipment",
+  title: "CompareMag | Patio & Outdoor Furniture",
+  description: "CompareMag is an outdoor furniture brand offering stylish, durable, weather-resistant sectional sofas, dining sets, lounge chairs, fire pit tables, umbrellas, and outdoor accessories.",
+  keywords: "CompareMag, outdoor furniture, patio furniture, garden furniture, sectional sofas, dining sets, lounge chairs, fire pit tables, umbrellas, outdoor accessories",
   authors: [{ name: "CompareMag" }],
   creator: "CompareMag",
   publisher: "CompareMag",
@@ -34,8 +34,8 @@ export const metadata: Metadata = {
   },
   metadataBase: new URL("https://comparemag.com"),
   openGraph: {
-    title: "CompareMag | Coffee Machines & Brewing Equipment",
-    description: "Shop coffee machines, espresso makers, brewers, and specialty drink equipment at CompareMag.",
+    title: "CompareMag | Patio & Outdoor Furniture",
+    description: "CompareMag is an outdoor furniture brand specializing in premium patio and garden furniture built for comfort, durability, and sustainability.",
     url: "https://comparemag.com",
     siteName: "CompareMag",
     images: [
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
         url: "/comparemag-og.png",
         width: 1200,
         height: 630,
-        alt: "CompareMag | Coffee Machines & Brewing Equipment",
+        alt: "CompareMag | Patio & Outdoor Furniture",
       },
     ],
     locale: "en_US",
@@ -51,8 +51,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "CompareMag | Coffee Machines & Brewing Equipment",
-    description: "Shop coffee machines, espresso makers, brewers, and specialty drink equipment at CompareMag.",
+    title: "CompareMag | Patio & Outdoor Furniture",
+    description: "CompareMag is an outdoor furniture brand specializing in premium patio and garden furniture built for comfort, durability, and sustainability.",
     images: ["/comparemag-og.png"],
   },
   icons: {
@@ -167,7 +167,7 @@ export default function RootLayout({
                 "name": "CompareMag",
                 "url": "https://comparemag.com",
                 "logo": "https://comparemag.com/comparemag-logo.avif",
-                "description": "CompareMag is a retailer of coffee machines, espresso makers, brewers, and specialty drink equipment.",
+                "description": "CompareMag is an outdoor furniture brand specializing in premium patio and garden furniture, including sectional sofas, dining sets, lounge chairs, fire pit tables, umbrellas, and outdoor accessories.",
                 "sameAs": [
                   "https://www.instagram.com/takimia.house/",
                   "https://www.pinterest.com/takimiahouse/",
@@ -204,7 +204,7 @@ export default function RootLayout({
                 "@type": "WebSite",
                 "name": "CompareMag",
                 "url": "https://comparemag.com",
-                "description": "CompareMag is a retailer of coffee machines, espresso makers, brewers, and specialty drink equipment.",
+                "description": "CompareMag is an outdoor furniture brand specializing in premium patio and garden furniture, including sectional sofas, dining sets, lounge chairs, fire pit tables, umbrellas, and outdoor accessories.",
                 "potentialAction": {
                   "@type": "SearchAction",
                   "target": {

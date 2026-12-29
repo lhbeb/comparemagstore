@@ -49,7 +49,7 @@ export default function LiveChatPage() {
               </h1>
               
               <p className="mb-6 max-w-md text-base font-light leading-relaxed text-blue-100 sm:mb-12 sm:text-lg md:text-xl">
-                Have a question about an espresso machine, precision grinder, barista accessories, or your recent order? Chat directly with our dedicated support team in real-time.
+                Have a question about a sectional sofa, dining set, fire pit table, umbrella, or your recent order? Chat directly with our dedicated support team in real-time.
               </p>
 
               <a

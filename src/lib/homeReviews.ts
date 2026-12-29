@@ -1,6 +1,6 @@
 import type { Review } from '@/types/product';
 
-// The live homepage feed displays verified CompareMag coffee machine reviews.
+// The live homepage feed displays verified CompareMag outdoor furniture reviews.
 // Keep the server-rendered fallback empty rather than showing reviews from
 // unrelated legacy products while the live feed is loading.
 export const homeReviews: Review[] = [];

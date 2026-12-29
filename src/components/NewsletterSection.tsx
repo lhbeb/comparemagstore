@@ -66,7 +66,7 @@ const NewsletterSection = () => {
           </h2>
 
           <p className="text-lg md:text-xl text-white/80 mb-8 max-w-2xl mx-auto leading-relaxed">
-            Hear about new coffee machines, brewing equipment, and limited-time offers.
+            Hear about new patio furniture, seasonal collections, and outdoor living offers.
           </p>
 
           <form onSubmit={handleSubmit} className="max-w-md mx-auto">

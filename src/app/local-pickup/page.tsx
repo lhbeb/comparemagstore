@@ -25,7 +25,7 @@ export default function LocalPickupPage() {
     <div className="min-h-screen bg-[#F0F6FF] py-10 sm:py-14">
       <LegalPageSchema
         name="Local Pickup Guide | CompareMag"
-        description="CompareMag local pickup guide for eligible coffee machines, espresso makers, and barista accessories in Gilbert, Arizona."
+        description="CompareMag local pickup guide for eligible patio furniture, outdoor seating, and garden accessories in Gilbert, Arizona."
         path="/local-pickup"
       />
       <div className="container mx-auto px-4">
@@ -38,7 +38,7 @@ export default function LocalPickupPage() {
               Pick up your CompareMag order with confidence
             </h1>
             <p className="mt-4 max-w-3xl text-sm leading-7 text-[#D9E6FF] sm:text-base">
-              Eligible coffee machines, espresso makers, and barista accessories can be collected from our location in Gilbert, Arizona. This page covers what to expect, what to bring, and how collection works once your order is ready.
+              Eligible patio furniture, outdoor seating, and garden accessories can be collected from our location in Gilbert, Arizona. This page covers what to expect, what to bring, and how collection works once your order is ready.
             </p>
           </section>
 

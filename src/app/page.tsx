@@ -7,7 +7,7 @@ import PopularCategories from '@/components/PopularCategories';
 import { getProducts } from '@/lib/data';
 import { homeReviews, homeReviewsStats } from '@/lib/homeReviews';
 import ScrollToTop from '@/components/ScrollToTop';
-import { CATALOG_NAVIGATION, productMatchesCategory, isCompareMagCoffeeProduct } from '@/config/categories';
+import { CATALOG_NAVIGATION, productMatchesCategory, isCompareMagOutdoorProduct } from '@/config/categories';
 
 export const dynamic = 'force-dynamic';
 
@@ -17,15 +17,17 @@ export default async function HomePage() {
     const availableProducts = products.filter(
       (product) => product.images?.[0] && product.slug && product.published !== false && product.inStock !== false,
     );
-    const coffeeProducts = availableProducts.filter(isCompareMagCoffeeProduct);
+    const outdoorProducts = availableProducts.filter(isCompareMagOutdoorProduct);
     const productsForCategory = (categoryKey: string) => {
       const category = CATALOG_NAVIGATION.find((item) => item.categoryKey === categoryKey);
-      return category ? coffeeProducts.filter((product) => productMatchesCategory(product, category)) : [];
+      return category ? outdoorProducts.filter((product) => productMatchesCategory(product, category)) : [];
     };
-    const espressoMachines = productsForCategory('espresso-machines');
-    const automaticMachines = productsForCategory('automatic-coffee-machines');
-    const coffeeMakers = productsForCategory('coffee-makers-and-brewers');
-    const specialtyDrinks = productsForCategory('specialty-frozen-drinks');
+    const sectionalSofas = productsForCategory('sectional-sofas');
+    const diningSets = productsForCategory('dining-sets');
+    const loungeChairs = productsForCategory('lounge-chairs');
+    const firePitTables = productsForCategory('fire-pit-tables');
+    const umbrellas = productsForCategory('umbrellas');
+    const accessories = productsForCategory('outdoor-accessories');
 
     return (
       <>
@@ -36,35 +38,51 @@ export default async function HomePage() {
         <PopularCategories products={products} />
 
         <HomeProductSection
-          id="espresso-machines"
-          title="Espresso Machines"
-          description="Dial in café-style espresso, cappuccino, and barista drinks at home."
-          href="/espresso-machines"
-          products={espressoMachines}
+          id="sectional-sofas"
+          title="Sectional Sofas"
+          description="Modular, weather-resistant sectional sofas crafted for comfort and lasting style."
+          href="/search?category=sectional-sofas"
+          products={sectionalSofas}
         />
 
         <HomeProductSection
-          id="coffee-makers"
-          title="Automatic Coffee Machines"
-          description="Find bean-to-cup and one-touch machines for effortless daily brewing."
-          href="/search?category=automatic-coffee-machines"
-          products={automaticMachines}
+          id="dining-sets"
+          title="Dining Sets"
+          description="Durable patio dining sets designed to bring family and friends together outdoors."
+          href="/search?category=dining-sets"
+          products={diningSets}
         />
 
         <HomeProductSection
-          id="coffee-makers"
-          title="Coffee Makers & Brewers"
-          description="Explore dependable brewers, pod machines, and everyday coffee makers."
-          href="/coffee-makers"
-          products={coffeeMakers}
+          id="lounge-chairs"
+          title="Lounge Chairs"
+          description="Relax outdoors in ergonomic chaise lounges, Adirondack chairs, and patio seating."
+          href="/search?category=lounge-chairs"
+          products={loungeChairs}
         />
 
         <HomeProductSection
-          id="specialty-frozen-drinks"
-          title="Specialty & Frozen Drinks"
-          description="Create cold brew, frothed drinks, and frozen coffeehouse favorites."
-          href="/search?category=specialty-frozen-drinks"
-          products={specialtyDrinks}
+          id="fire-pit-tables"
+          title="Fire Pit Tables"
+          description="Stylish fire pit tables that extend outdoor gatherings well into the evening."
+          href="/search?category=fire-pit-tables"
+          products={firePitTables}
+        />
+
+        <HomeProductSection
+          id="umbrellas"
+          title="Umbrellas & Shade"
+          description="Reliable patio umbrellas and shade canopies built to stand up to the elements."
+          href="/search?category=umbrellas"
+          products={umbrellas}
+        />
+
+        <HomeProductSection
+          id="outdoor-accessories"
+          title="Outdoor Accessories"
+          description="Finish your patio with cushions, weather covers, planters, rugs, and side tables."
+          href="/search?category=outdoor-accessories"
+          products={accessories}
         />
 
         <SameDayShipping />

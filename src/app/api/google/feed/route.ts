@@ -11,7 +11,7 @@ import { formatCompareMagGmcId } from '@/lib/conditions';
 import { isGmcFeedEligibleProduct } from '@/lib/gmc';
 import { enrichGmcDescription, hasGmcDescriptionProvenanceLeak, toGmcPlainText } from '@/lib/gmc-description';
 import { deriveGmcAttributes } from '@/lib/gmc-attributes';
-import { isCompareMagCoffeeProduct } from '@/config/categories';
+import { isCompareMagOutdoorProduct } from '@/config/categories';
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!;
 const supabaseServiceKey = process.env.SUPABASE_SERVICE_ROLE_KEY!;
@@ -130,7 +130,7 @@ export async function GET() {
       if (product.meta?.published === false) return false;
       const currency = String((product.meta?.currency as string | undefined) || 'USD').toUpperCase();
       if (currency !== 'USD') return false;
-      if (!isCompareMagCoffeeProduct(product)) return false;
+      if (!isCompareMagOutdoorProduct(product)) return false;
       if (!isGmcFeedEligibleProduct({ ...product, currency })) return false;
       const unsafeDescription = hasGmcDescriptionProvenanceLeak(enrichGmcDescription(product));
       const unsafeImagePath = Array.isArray(product.images) && product.images.some((image) =>
@@ -140,7 +140,7 @@ export async function GET() {
     });
 
     if (eligibleProducts.length === 0) {
-      console.log('⚠️ No GMC-eligible coffee products found');
+      console.log('⚠️ No GMC-eligible outdoor furniture products found');
       const emptyFeed = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
   <channel>
@@ -160,7 +160,7 @@ export async function GET() {
       });
     }
 
-    console.log(`✅ Found ${eligibleProducts.length} GMC-eligible coffee products for feed`);
+    console.log(`✅ Found ${eligibleProducts.length} GMC-eligible outdoor furniture products for feed`);
 
     // Generate XML items
     const items = eligibleProducts

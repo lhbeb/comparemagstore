@@ -23,6 +23,12 @@ const CATEGORY_PATHS = {
   outdoorPlayset: '6271',
   frozenDrinkMaker: '5156',
   coffee: 'Home & Garden > Kitchen & Dining > Kitchen Appliances > Coffee Makers & Espresso Machines',
+  outdoorFurniture: 'Home & Garden > Lawn & Garden > Outdoor Living > Outdoor Furniture',
+  outdoorFurnitureSet: 'Home & Garden > Lawn & Garden > Outdoor Living > Outdoor Furniture > Outdoor Furniture Sets',
+  outdoorSeating: 'Home & Garden > Lawn & Garden > Outdoor Living > Outdoor Furniture > Outdoor Seating',
+  outdoorFirePit: 'Home & Garden > Lawn & Garden > Outdoor Living > Outdoor Fireplaces & Fire Pits',
+  patioUmbrella: 'Home & Garden > Lawn & Garden > Outdoor Living > Patio Umbrellas & Shades',
+  outdoorAccessories: 'Home & Garden > Lawn & Garden > Outdoor Living',
   washer: 'Home & Garden > Household Appliances > Laundry Appliances > Washers & Dryers > Washing Machines',
   dryer: 'Home & Garden > Household Appliances > Laundry Appliances > Washers & Dryers > Dryers',
   mower: 'Home & Garden > Lawn & Garden > Lawn Mowers',
@@ -71,6 +77,12 @@ export function deriveGoogleProductCategory(product: ProductAttributesInput): st
   if (/pressure washer/.test(text)) return CATEGORY_PATHS.pressureWasher;
   if (/outdoor playset|swing set|playset|woodland climber/.test(text)) return CATEGORY_PATHS.outdoorPlayset;
   if (/frozen drink maker|slushi|slush machine/.test(text)) return CATEGORY_PATHS.frozenDrinkMaker;
+  if (/fire[\s-]?pit|fire[\s-]?table|chiminea/.test(text)) return CATEGORY_PATHS.outdoorFirePit;
+  if (/umbrella|parasol|cantilever|shade/.test(text)) return CATEGORY_PATHS.patioUmbrella;
+  if (/dining set|conversation set|seating set|furniture set|patio set/.test(text)) return CATEGORY_PATHS.outdoorFurnitureSet;
+  if (/sectional|sofa|loveseat|lounge chair|chaise|adirondack|rocker|glider/.test(text)) return CATEGORY_PATHS.outdoorSeating;
+  if (/patio|outdoor furniture|garden furniture|wicker|rattan|teak|acacia/.test(text)) return CATEGORY_PATHS.outdoorFurniture;
+  if (/outdoor accessor|patio cushion|furniture cover|planter/.test(text)) return CATEGORY_PATHS.outdoorAccessories;
   if (/coffee|espresso|cappuccino|barista|grinder|frother|keurig/.test(text)) return CATEGORY_PATHS.coffee;
   if (/washer|washing machine|laundry/.test(text)) return CATEGORY_PATHS.washer;
   if (/dryer|tumble dry/.test(text)) return CATEGORY_PATHS.dryer;
@@ -84,7 +96,7 @@ export function deriveGoogleProductCategory(product: ProductAttributesInput): st
 
 export function deriveGmcAttributes(product: ProductAttributesInput): DerivedGmcAttributes {
   const text = normalized(`${product.category || ''} ${product.title || ''}`);
-  const apparel = /apparel|clothing|shirt|shoes|footwear|dress|pants|jacket|accessor(?:y|ies)/.test(text);
+  const apparel = /\b(?:apparel|clothing|shirt|shoes|footwear|dress|pants|jacket)\b/.test(text);
   const gender = validGender(product.meta?.gmc_gender) || (apparel ? 'unisex' : undefined);
   const ageGroup = validAgeGroup(product.meta?.gmc_age_group) || (apparel ? 'adult' : undefined);
 

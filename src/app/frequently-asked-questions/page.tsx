@@ -7,7 +7,7 @@ import LegalPageSchema from '@/components/LegalPageSchema';
 export const metadata: Metadata = {
   title: 'Frequently Asked Questions | CompareMag',
   description:
-    'Find answers about choosing coffee machines and espresso equipment from CompareMag, plus ordering, shipping, returns, and support.',
+    'Find answers about choosing CompareMag patio and outdoor furniture, plus ordering, shipping, returns, and support.',
   alternates: {
     canonical: 'https://comparemag.com/frequently-asked-questions',
   },
@@ -31,7 +31,7 @@ export default function FrequentlyAskedQuestionsPage() {
     <main className="min-h-screen bg-[#f3f4f6]">
       <LegalPageSchema
         name="Frequently Asked Questions | CompareMag"
-        description="Answers about CompareMag coffee machines, espresso equipment, ordering, shipping, returns, tracking, local pickup, and support."
+        description="Answers about CompareMag outdoor furniture, patio sets, ordering, shipping, returns, tracking, local pickup, and support."
         path="/frequently-asked-questions"
       />
       <script
@@ -48,7 +48,7 @@ export default function FrequentlyAskedQuestionsPage() {
             Frequently Asked Questions
           </h1>
           <p className="mt-5 max-w-2xl text-base leading-7 text-[#F0F6FF]/75 sm:text-lg">
-            Straightforward answers about choosing coffee equipment, delivery, returns, pickup, and support at CompareMag.
+            Straightforward answers about choosing outdoor furniture, delivery, returns, pickup, and support at CompareMag.
           </p>
         </div>
       </section>

@@ -23,7 +23,7 @@ const SameDayShipping: React.FC<SameDayShippingProps> = ({
           <div className="relative min-h-[320px] w-full md:min-h-[400px] md:w-[45%]">
             <Image
               src={imageSrc}
-              alt="CompareMag coffee machine packed for shipment at a fulfillment warehouse"
+              alt="CompareMag outdoor furniture packed for shipment at a fulfillment warehouse"
               fill
               sizes="(max-width: 768px) 100vw, 45vw"
               className="object-cover object-center"

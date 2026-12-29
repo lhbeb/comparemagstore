@@ -26,7 +26,7 @@ const Footer = () => {
               />
             </Link>
             <p className="mb-4 text-[#F0F6FF]">
-              CompareMag is a focused coffee-machine retailer offering espresso systems, automatic brewers, coffee makers, and specialty brewing equipment.
+              CompareMag is an outdoor furniture brand specializing in stylish, durable, and weather-resistant patio and garden furniture—including sectional sofas, dining sets, lounge chairs, fire pit tables, umbrellas, and outdoor accessories.
             </p>
             <div className="space-y-2">
               <div className="flex items-center">

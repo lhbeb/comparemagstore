@@ -8,9 +8,9 @@ import ScrollToTop from '@/components/ScrollToTop';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'All Coffee & Espresso Machines | CompareMag',
+  title: 'All Outdoor Furniture | CompareMag',
   description:
-    'Browse our complete catalog of premium Breville espresso machines, precision drip coffee makers, grinders, and barista essentials.',
+    'Browse CompareMag patio and garden furniture: sectional sofas, dining sets, lounge chairs, fire pit tables, umbrellas, and outdoor accessories.',
 };
 
 export default async function ProductsPage() {
@@ -27,9 +27,9 @@ export default async function ProductsPage() {
         <div className="min-h-screen bg-gray-50">
           <div className="bg-white border-b border-gray-200">
             <div className="container mx-auto px-4 py-8">
-              <h1 className="text-3xl md:text-4xl font-bold text-[#262626] mb-2">All Coffee Machines</h1>
+              <h1 className="text-3xl md:text-4xl font-bold text-[#262626] mb-2">All Outdoor Furniture</h1>
               <p className="text-gray-600">
-                Explore our full range of manual and automatic espresso machines, precision drip brewers, and barista gear.
+                Explore our full collection of sectional sofas, dining sets, lounge chairs, fire pit tables, umbrellas, and outdoor accessories.
               </p>
             </div>
           </div>

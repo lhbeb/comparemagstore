@@ -10,6 +10,7 @@ const desktopColumnClasses = [
   'lg:grid-cols-3',
   'lg:grid-cols-4',
   'lg:grid-cols-5',
+  'lg:grid-cols-6',
 ];
 
 interface PopularCategoriesProps {
@@ -63,7 +64,7 @@ export default function PopularCategories({ products }: PopularCategoriesProps) 
               Shop by Category
             </h2>
             <p className="mx-auto mt-3 max-w-2xl text-sm leading-6 text-[#3859A1]/75 md:text-base">
-              Shop the right machine for the way you brew.
+              Explore patio and garden furniture crafted for comfort and outdoor living.
             </p>
           </div>
 
@@ -72,7 +73,7 @@ export default function PopularCategories({ products }: PopularCategoriesProps) 
               <Link
                 key={category.name}
                 href={category.href}
-                className="relative mx-auto w-full max-w-[290px] overflow-hidden rounded-2xl border border-[#163780]/10 bg-white shadow-[0_12px_30px_rgba(22, 55, 128,0.06)] transition-colors duration-200 hover:border-[#163780]/25"
+                className="relative mx-auto w-full max-w-[290px] overflow-hidden rounded-2xl border border-[#163780]/10 bg-white shadow-[0_12px_30px_rgba(22,55,128,0.06)] transition-colors duration-200 hover:border-[#163780]/25"
                 aria-label={`Shop ${category.name}`}
               >
                 <div className="relative aspect-square overflow-hidden bg-white p-3 sm:p-5">

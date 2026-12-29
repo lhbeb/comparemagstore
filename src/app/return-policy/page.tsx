@@ -231,7 +231,7 @@ export default function ReturnPolicyPage() {
               <h2 className="text-2xl font-bold text-[#163780]">7. CompareMag Products and Retail Inventory</h2>
             </div>
             <p>
-              CompareMag sells coffee and beverage equipment directly through this website. CompareMag is responsible for the sale, fulfillment, returns, and refunds for orders placed on this website. The same 30-day return policy applies to eligible products sold on CompareMag.
+              CompareMag sells outdoor furniture and patio accessories directly through this website. CompareMag is responsible for the sale, fulfillment, returns, and refunds for orders placed on this website. The same 30-day return policy applies to eligible products sold on CompareMag.
             </p>
           </div>
 

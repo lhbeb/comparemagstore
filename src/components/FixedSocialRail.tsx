@@ -63,7 +63,7 @@ export default function FixedSocialRail() {
   return (
     <nav
       aria-label="CompareMag social media"
-      className="fixed right-0 top-1/2 z-40 hidden -translate-y-1/2 overflow-hidden rounded-l-md shadow-[0_12px_30px_rgba(22, 55, 128,0.18)] md:block"
+      className="fixed right-0 top-1/2 z-40 hidden -translate-y-1/2 overflow-hidden rounded-l-md shadow-[0_12px_30px_rgba(22,55,128,0.18)] md:block"
     >
       <div className="flex flex-col">
         {socialLinks.map((link) => (

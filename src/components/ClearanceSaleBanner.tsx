@@ -6,14 +6,14 @@ export default function ClearanceSaleBanner() {
     <div className="bg-[#f3f4f6]">
       <div className="container mx-auto px-4 py-4">
         <section
-          aria-label="CompareMag coffee equipment clearance sale"
+          aria-label="CompareMag outdoor furniture seasonal clearance sale"
           className="overflow-hidden rounded-xl border-b-2 border-[#EF541B] bg-[#0D1321] text-white"
         >
         <div className="relative isolate min-h-[260px] overflow-hidden bg-[#0D1321] sm:min-h-[290px]">
           <div className="absolute inset-0 md:left-[38%]">
             <Image
               src="/clearance-sale-home.jpg"
-              alt="A home kitchen with cooking and coffee appliances"
+              alt="Patio and garden outdoor furniture collection"
               fill
               priority
               unoptimized
@@ -37,14 +37,14 @@ export default function ClearanceSaleBanner() {
               </p>
               <h2 className="mt-2 text-3xl font-extrabold leading-[1.05] sm:text-4xl">
                 <span className="text-[#EF541B]">50% OFF</span>
-                <span className="mt-1 block">Coffee Equipment</span>
+                <span className="mt-1 block">Outdoor Furniture</span>
               </h2>
               <p className="mt-2 text-sm font-semibold text-white/85 sm:text-base">
-                Bring café-quality coffee home with limited-time offers on selected machines.
+                Stylish, durable, weather-resistant patio and garden furniture at competitive prices.
               </p>
 
               <Link
-                href="/products"
+                href="/search"
                 className="mt-5 inline-flex min-h-11 items-center rounded-md bg-[#EF541B] px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-[#D64512] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0D1321]"
               >
                 Shop clearance
@@ -55,8 +55,8 @@ export default function ClearanceSaleBanner() {
 
         <div className="overflow-hidden border-t border-white/15 bg-black/10 py-1.5" aria-hidden="true">
           <div className="clearance-sale-marquee whitespace-nowrap text-[10px] font-bold uppercase tracking-[0.18em] text-white/80">
-            <span>STOCK CLEARANCE&nbsp; • &nbsp;ESPRESSO MACHINES&nbsp; • &nbsp;COFFEE MAKERS&nbsp; • &nbsp;BREWING EQUIPMENT&nbsp; • &nbsp;</span>
-            <span>STOCK CLEARANCE&nbsp; • &nbsp;ESPRESSO MACHINES&nbsp; • &nbsp;COFFEE MAKERS&nbsp; • &nbsp;BREWING EQUIPMENT&nbsp; • &nbsp;</span>
+            <span>STOCK CLEARANCE&nbsp; • &nbsp;SECTIONAL SOFAS&nbsp; • &nbsp;DINING SETS&nbsp; • &nbsp;LOUNGE CHAIRS&nbsp; • &nbsp;FIRE PIT TABLES&nbsp; • &nbsp;</span>
+            <span>STOCK CLEARANCE&nbsp; • &nbsp;SECTIONAL SOFAS&nbsp; • &nbsp;DINING SETS&nbsp; • &nbsp;LOUNGE CHAIRS&nbsp; • &nbsp;FIRE PIT TABLES&nbsp; • &nbsp;</span>
           </div>
         </div>
         </section>

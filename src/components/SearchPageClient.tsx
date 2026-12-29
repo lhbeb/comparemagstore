@@ -6,7 +6,7 @@ import ProductCard from "@/components/ProductCard";
 import type { Product } from "@/types/product";
 import { Loader2 } from "lucide-react";
 
-import { filterProductsByCategory, isCompareMagCoffeeProduct, CATALOG_NAVIGATION } from "@/config/categories";
+import { filterProductsByCategory, isCompareMagOutdoorProduct, CATALOG_NAVIGATION } from "@/config/categories";
 
 interface SearchPageClientProps {
   initialQuery?: string;
@@ -39,15 +39,14 @@ function hasWholeWord(text: string, token: string): boolean {
 }
 
 /**
- * Relevance search restricted to published coffee catalog products.
+ * Relevance search restricted to published outdoor furniture catalog products.
  * Uses whole-word matching, ignores standalone single-character tokens,
  * and requires meaningful lexical match coverage so unrelated queries
- * (e.g. "Playstation 5 slim") return zero results instead of matching
- * coffee machines that happen to contain "5".
+ * return zero results instead of weak partial matches.
  */
 function advancedSearch(products: Product[], query: string): Product[] {
   const catalog = products.filter(
-    (product) => product.published !== false && isCompareMagCoffeeProduct(product),
+    (product) => product.published !== false && isCompareMagOutdoorProduct(product),
   );
   if (!query.trim()) {
     return catalog;

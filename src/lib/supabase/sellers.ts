@@ -4,11 +4,11 @@ import type { Seller } from '@/types/seller';
 import type { Review } from '@/types/product';
 import { filterPublicReviews, transformProduct } from './products';
 import { toCompareMagProductImageUrl } from '@/lib/productImageUrls';
-import { isCompareMagCoffeeProduct } from '@/config/categories';
+import { isCompareMagOutdoorProduct } from '@/config/categories';
 
-function isCoffeeReview(review: Review): boolean {
+function isOutdoorReview(review: Review): boolean {
   const productReference = String(review.productTitle || review.productSlug || '').toLowerCase();
-  return Boolean(productReference) && /coffee|espresso|cappuccino|barista|brew|grinder|froth|keurig|jura|gaggia|breville|del.?longhi|ninja|lavazza|philips|hamilton beach|bella/.test(productReference);
+  return Boolean(productReference) && /patio|outdoor|garden|deck|porch|sectional|sofa|loveseat|dining|bistro|lounge|chaise|adirondack|fire[\s-]?pit|fire[\s-]?table|umbrella|parasol|cantilever|canopy|gazebo|pergola|cushion|cover|planter|ottoman|wicker|rattan|teak|acacia|furniture/.test(productReference);
 }
 
 type ListingRef = { title: string; slug: string };
@@ -49,7 +49,7 @@ export function transformSeller(row: any): Seller {
     memberSince: row.member_since || '',
     createdAt: row.created_at,
     updatedAt: row.updated_at,
-    nativeReviews: filterPublicReviews(row.reviews).filter(isCoffeeReview),
+    nativeReviews: filterPublicReviews(row.reviews).filter(isOutdoorReview),
   };
 }
 
@@ -77,8 +77,8 @@ async function getSellerReviews(sellerId: string): Promise<{
     const allReviews: Review[] = [];
     const listings: ListingRef[] = [];
     for (const product of data) {
-      // Only published coffee listings count toward the store's reviews.
-      if (!isCompareMagCoffeeProduct(product) || product.meta?.published === false) continue;
+      // Only published outdoor furniture listings count toward the store's reviews.
+      if (!isCompareMagOutdoorProduct(product) || product.meta?.published === false) continue;
       listings.push({ title: String(product.title || ''), slug: String(product.slug || '') });
       const productReviews = filterPublicReviews(product.reviews);
       allReviews.push(...productReviews);
@@ -114,7 +114,7 @@ export async function getHomeReviewsFeed(limit: number = 6): Promise<{
 
     const productReviews = (productRows || [])
       .map((row) => transformProduct(row))
-      .filter((product) => product.published !== false && isCompareMagCoffeeProduct(product))
+      .filter((product) => product.published !== false && isCompareMagOutdoorProduct(product))
       .flatMap((product) =>
         (Array.isArray(product.reviews) ? product.reviews : []).map((review) => ({
           ...review,
@@ -312,7 +312,7 @@ export async function getProductsBySeller(sellerId: string) {
     // Only return published products, mapped to proper Product interfaces
     return (data || [])
       .map((row: any) => transformProduct(row))
-      .filter((p: any) => p.published !== false && isCompareMagCoffeeProduct(p));
+      .filter((p: any) => p.published !== false && isCompareMagOutdoorProduct(p));
   } catch (error) {
     console.error('Error loading products by seller:', error);
     return [];
