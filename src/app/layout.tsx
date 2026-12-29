@@ -172,7 +172,6 @@ export default function RootLayout({
                   "https://comparemag.substack.com/",
                   "https://www.pinterest.com/CompareMag/",
                   "https://mastodon.social/@CompareMag",
-                  "https://www.tumblr.com/comparemag",
                   "https://x.com/CompareMag"
                 ],
                 "contactPoint": {

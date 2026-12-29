@@ -81,6 +81,7 @@ function formatAttributeValue(value: unknown): string {
 function appendIfMissing(parts: string[], label: string, value: unknown, existingText: string): void {
   const formatted = formatAttributeValue(value);
   if (!formatted) return;
+  if (/^default title$/i.test(formatted)) return;
   const labelRegex = new RegExp(`(?:^|[\\s.;,])${label}\\s*:`, 'i');
   if (labelRegex.test(existingText)) return;
   parts.push(`${label}: ${formatted}.`);
